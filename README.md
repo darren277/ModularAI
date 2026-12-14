@@ -1,5 +1,57 @@
 # ModularAI
 
+## Persistent workspace with Docker Compose
+
+Run from this directory with Docker Desktop in Linux mode. Build the shared
+image once before starting the stack. The API binds to 127.0.0.1:18080
+(override with WORKSPACE_PORT). Kafka and PostgreSQL stay inside Compose.
+
+~~~powershell
+docker compose build api
+docker compose up -d --no-build
+docker compose exec -T api python smoke.py
+~~~
+
+The smoke test creates a unique synthetic workspace, checks HTTP retries,
+conflicts and validation, reads a selected event from Kafka, replays it and
+checks that a lower priority observation is deferred. Test rows persist.
+Use docker compose down to stop while keeping the named volumes.
+
+Open [API docs](http://127.0.0.1:18080/docs) or try this example.
+
+~~~powershell
+$base = 'http://127.0.0.1:18080'
+$item = @{
+    id = [guid]::NewGuid().ToString()
+    workspace_id = 'demo'
+    source = 'sensor'
+    type = 'observation.v1'
+    data = @{content = @{text = 'Excess vibration'}; relevance = 0.9; salience = 0.7}
+} | ConvertTo-Json -Depth 6
+Invoke-RestMethod "$base/items" -Method Post -Body $item -ContentType application/json
+Invoke-RestMethod "$base/workspaces/demo/items" | ConvertTo-Json -Depth 8
+~~~
+
+POST stores an immutable event and outgoing candidate in one PostgreSQL
+transaction. An identical retry returns current status. Changing the payload
+under the same workspace and UUID returns 409. Use a new UUID and reference
+earlier IDs in data.derived_from for revisions. data.content is an object.
+Optional data.probability is independent of attention. Keep events under
+512 KiB including defaults. GET returns the newest 50 items (limit up to 200).
+
+The worker consumes candidates and direct observations with the same schema.
+It stores the mean of relevance and salience (each defaults to 0.5), selects
+scores at least 0.5 and retains lower scores as deferred. Selection publishes
+the normalized event unchanged on the selected topic. Delivery is at least
+once. Deduplicate by workspace and ID within each topic. Invalid records and
+conflicting replays are logged by offset and skipped. Inspect with
+docker compose logs worker. The single worker retries unsent rows after
+restart. Sent outbox rows remain available for inspection.
+
+Local development only. No authentication, automatic pruning, or integration
+with reasoning services yet. The Helm chart below runs a separate broker.
+
+## Kafka on Kubernetes
 The first milestone is a local Kafka bus for independently deployed cognitive
 modules. The chart runs one combined KRaft broker/controller, provisions topics
 after install and upgrade, and provides an isolated round-trip test.
