@@ -1,0 +1,66 @@
+name: modularai
+x-service: &service
+  image: modularai-workspace:local
+  build: services/workspace
+  environment:
+    DATABASE_URL: postgresql://workspace:local@db/workspace
+    KAFKA_BOOTSTRAP: kafka:9092
+  depends_on:
+    migrate: {condition: service_completed_successfully}
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: workspace
+      POSTGRES_PASSWORD: local
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "workspace"]
+      interval: 2s
+      retries: 30
+  kafka:
+    image: apache/kafka:3.9.1
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@localhost:9093
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://localhost:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
+    volumes: [events:/var/lib/kafka/data]
+  topics:
+    image: apache/kafka:3.9.1
+    depends_on: [kafka]
+    restart: on-failure
+    entrypoint: ["/bin/bash", "-ec"]
+    command:
+      - |
+        for t in observations workspace.candidates workspace.selected; do
+          /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --create --if-not-exists --topic modularai.$$t.v1 --partitions 1 --replication-factor 1
+        done
+  migrate:
+    image: modularai-workspace:local
+    build: services/workspace
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      DATABASE_URL: postgresql://workspace:local@db/workspace
+    command: ["python", "workspace.py"]
+  api:
+    <<: *service
+    ports: ["127.0.0.1:${WORKSPACE_PORT:-18080}:8000"]
+  worker:
+    <<: *service
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      topics: {condition: service_completed_successfully}
+    command: ["python", "worker.py"]
+    restart: on-failure
+volumes:
+  pgdata:
+  events:
