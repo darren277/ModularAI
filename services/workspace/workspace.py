@@ -1,0 +1,105 @@
+import json
+import os
+from pathlib import Path
+from typing import Annotated, Literal
+from uuid import UUID
+
+import psycopg
+from psycopg.types.json import Jsonb
+from fastapi import FastAPI, HTTPException, Query
+from pydantic import BaseModel, ConfigDict, Field, JsonValue, model_validator
+
+app = FastAPI(title="ModularAI workspace")
+CANDIDATES = "modularai.workspace.candidates.v1"
+SELECTED = "modularai.workspace.selected.v1"
+OBSERVATIONS = "modularai.observations.v1"
+Unit = Annotated[float, Field(ge=0, le=1, strict=True)]
+
+
+class Data(BaseModel):
+    model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
+    content: dict[str, JsonValue]
+    probability: Unit | None = None
+    relevance: Unit = 0.5
+    salience: Unit = 0.5
+    derived_from: list[UUID] = Field(default_factory=list)
+
+
+class Item(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    id: UUID
+    workspace_id: str = Field(pattern=r"^[a-zA-Z0-9_-]{1,100}$")
+    source: str = Field(min_length=1, max_length=128)
+    type: Literal["observation.v1", "fact.v1", "belief.v1", "hypothesis.v1",
+                  "goal.v1", "constraint.v1", "question.v1", "prediction.v1",
+                  "plan.v1", "action.v1", "outcome.v1", "reflection.v1"]
+    data: Data
+
+
+    @model_validator(mode="after")
+    def check_storage(self):
+        encoded = json.dumps(self.model_dump(mode="json"), ensure_ascii=False, allow_nan=False)
+        if len(encoded.encode()) > 524288 or "\\u0000" in encoded:
+            raise ValueError("Item exceeds 512 KiB or contains a null character")
+        return self
+
+
+def connect():
+    return psycopg.connect(os.environ["DATABASE_URL"])
+
+
+def enqueue(db, topic, event):
+    db.execute("INSERT INTO outbox(topic,event) VALUES (%s,%s)", (topic, Jsonb(event)))
+
+
+class Conflict(Exception):
+    pass
+
+
+def store(db, item, publish):
+    event = item.model_dump(mode="json")
+    key = (item.workspace_id, item.id)
+    inserted = db.execute(
+        "INSERT INTO items(workspace_id,id,event) VALUES (%s,%s,%s) ON CONFLICT DO NOTHING",
+        (*key, Jsonb(event))).rowcount
+    if inserted and publish:
+        enqueue(db, CANDIDATES, event)
+    row = db.execute("SELECT event,status FROM items WHERE workspace_id=%s AND id=%s FOR UPDATE",
+                     key).fetchone()
+    if row[0] != event:
+        raise Conflict()
+    return row[1]
+
+
+def decide(db, item):
+    if store(db, item, publish=False) != "pending":
+        return
+    score = (item.data.relevance + item.data.salience) / 2
+    status = "selected" if score >= 0.5 else "deferred"
+    db.execute("UPDATE items SET score=%s,status=%s WHERE workspace_id=%s AND id=%s",
+               (score, status, item.workspace_id, item.id))
+    if status == "selected":
+        enqueue(db, SELECTED, item.model_dump(mode="json"))
+
+
+@app.post("/items")
+def submit(item: Item):
+    try:
+        with connect() as db:
+            return {"id": item.id, "status": store(db, item, publish=True)}
+    except Conflict:
+        raise HTTPException(409, "ID already used for different content")
+
+
+@app.get("/workspaces/{workspace_id}/items")
+def items(workspace_id: str, limit: int = Query(50, ge=1, le=200)):
+    with connect() as db:
+        rows = db.execute("""
+            SELECT event,status,score,created_at FROM items WHERE workspace_id=%s
+            ORDER BY created_at DESC,id LIMIT %s""", (workspace_id, limit))
+        return [dict(event=e, status=s, score=p, created_at=t) for e,s,p,t in rows]
+
+
+if __name__ == "__main__":
+    with connect() as db:
+        db.execute(Path(__file__).with_name("schema.sql").read_text())
