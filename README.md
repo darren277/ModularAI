@@ -84,13 +84,13 @@ kubectl --context minikube -n modularai logs mai-kafka-0
 helm uninstall mai --kube-context minikube -n modularai
 ~~~
 
-## Proposed module contract
+## Module contract
 
 Use the UTF-8 workspace_id as the Kafka key and UTF-8 JSON as the value.
 For example, publish this observation with key demo.
 
 ~~~json
-{"id":"da277e68-5cd5-49af-96e2-53038524e473","workspace_id":"demo","source":"sensor","type":"observation.v1","data":{"text":"The meeting moved to Friday."}}
+{"id":"da277e68-5cd5-49af-96e2-53038524e473","workspace_id":"demo","source":"sensor","type":"observation.v1","data":{"content":{"text":"The meeting moved to Friday."}}}
 ~~~
 
 | Topic | Intended flow |
@@ -106,10 +106,4 @@ retry and deduplicate by ID before applying side effects. Kafka does not
 enforce this contract. The topic job creates missing topics and leaves
 existing topics and their settings intact.
 
-## Next milestone
-
-Implement a coordinator that selects candidates, persists workspace state
-and an outbox in one PostgreSQL transaction, then publishes selected updates.
-Keep symbolic reasoning in ontological_memory. Its current SurrealDB storage
-can evolve independently behind the adapter. No database, reasoning service,
-MCP server or selection policy is deployed by this chart.
+See the [Bayesian inference prototype](services/bayesian/README.md) for a standalone local API. It runs independently of Kafka.
