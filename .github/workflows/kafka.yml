@@ -1,0 +1,18 @@
+name: Kafka integration
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  roundtrip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: helm lint --strict charts/coordination
+      - uses: helm/kind-action@v1
+      - run: helm upgrade --install mai charts/coordination -n modularai --create-namespace --wait --timeout 5m
+      - run: helm test mai -n modularai --logs
+      - if: failure()
+        run: |
+          kubectl -n modularai get pods,pvc,events
+          kubectl -n modularai logs mai-kafka-0
