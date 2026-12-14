@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: {{ .Release.Name }}-roundtrip
+  annotations:
+    helm.sh/hook: test
+    helm.sh/hook-delete-policy: before-hook-creation,hook-succeeded
+spec:
+  restartPolicy: Never
+  activeDeadlineSeconds: 120
+  automountServiceAccountToken: false
+  containers:
+    - name: roundtrip
+      image: {{ .Values.image | quote }}
+      command: ["/bin/bash", "-ec"]
+      args:
+        - |
+          cd /opt/kafka/bin
+          broker={{ .Release.Name }}-kafka:9092
+          topics=$(./kafka-topics.sh --bootstrap-server "$broker" --list)
+          {{- range .Values.topics }}
+          grep -Fxq '{{ . }}' <<< "$topics"
+          {{- end }}
+          id=$(cat /proc/sys/kernel/random/uuid)
+          event='{"id":"'"$id"'","source":"helm","type":"smoke.v1","workspace_id":"test","data":{}}'
+          printf 'test|%s\n' "$event" | ./kafka-console-producer.sh --bootstrap-server "$broker" --topic modularai.smoke.v1 --property parse.key=true --property 'key.separator=|'
+          ./kafka-console-consumer.sh --bootstrap-server "$broker" --topic modularai.smoke.v1 --partition 0 --offset earliest --property print.key=true --property 'key.separator=|' --timeout-ms 10000 | grep -Fx "test|$event"

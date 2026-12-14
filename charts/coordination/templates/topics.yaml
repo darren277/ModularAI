@@ -1,0 +1,25 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{ .Release.Name }}-topics
+  annotations:
+    helm.sh/hook: post-install,post-upgrade
+    helm.sh/hook-delete-policy: before-hook-creation,hook-succeeded
+spec:
+  activeDeadlineSeconds: 240
+  backoffLimit: 3
+  template:
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      containers:
+        - name: topics
+          image: {{ .Values.image | quote }}
+          command: ["/bin/bash", "-ec"]
+          args:
+            - |
+              cd /opt/kafka/bin
+              {{- range .Values.topics }}
+              {{- if not (regexMatch "^modularai[.][a-z.]+[.]v[0-9]+$" .) }}{{ fail "Invalid ModularAI topic" }}{{ end }}
+              ./kafka-topics.sh --bootstrap-server {{ $.Release.Name }}-kafka:9092 --create --if-not-exists --topic {{ . }} --partitions 1 --replication-factor 1
+              {{- end }}
