@@ -142,3 +142,6 @@ def items(workspace_id: str, limit: int = Query(50, ge=1, le=200)):
 if __name__ == "__main__":
     with connect() as db:
         db.execute(Path(__file__).with_name("schema.sql").read_text())
+else:
+    from episodes import register
+    register(app)

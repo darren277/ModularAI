@@ -9,6 +9,7 @@ from uuid import NAMESPACE_URL, uuid5
 
 from confluent_kafka import Consumer, KafkaException
 
+from learning import forecast_inputs
 from composition import network, prepare
 from registry import invoke, discover, post
 from workspace import SELECTED, Conflict, Item, connect, store
@@ -148,12 +149,15 @@ def imagine(item):
     key = pending(item, "simulation")
     if key is None:
         return
-    scenario = observation.data.content["simulation"]["scenario"]
+    with connect() as db:
+        scenario, audit = forecast_inputs(db, observation)
     provider = "forward_simulation"
     if "intervention.v1" not in discover(provider)["models"]:
         raise ValueError("Simulation unavailable")
     try:
         output = post(provider, "/simulate", scenario)
+        if audit:
+            output["learning"] = audit
         kind = "prediction.v1"
     except HTTPError as error:
         if error.code != 422:
