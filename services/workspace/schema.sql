@@ -83,3 +83,16 @@ CREATE TABLE IF NOT EXISTS meta_attempts (
 );
 CREATE INDEX IF NOT EXISTS meta_by_goal ON meta_attempts(workspace_id,goal_id);
 ALTER TABLE meta_attempts ADD COLUMN IF NOT EXISTS disposition text;
+
+CREATE TABLE IF NOT EXISTS conversation_turns (
+    workspace_id text NOT NULL,
+    conversation_id text NOT NULL,
+    request_id uuid NOT NULL,
+    revision bigint NOT NULL,
+    question jsonb NOT NULL,
+    focus jsonb NOT NULL,
+    result jsonb NOT NULL,
+    pending boolean NOT NULL,
+    PRIMARY KEY(workspace_id, request_id),
+    UNIQUE(workspace_id, conversation_id, revision)
+);
