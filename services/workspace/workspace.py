@@ -103,9 +103,12 @@ def decide(db, item):
     if store(db, item, publish=False) != "pending":
         return
     score = (item.data.relevance + item.data.salience) / 2
+    attention = goals.attention(db, item, score)
+    if attention:
+        score += attention["boost"]
     status = "selected" if score >= 0.5 else "deferred"
-    db.execute("UPDATE items SET score=%s,status=%s WHERE workspace_id=%s AND id=%s",
-               (score, status, item.workspace_id, item.id))
+    db.execute("UPDATE items SET score=%s,status=%s,attention=%s WHERE workspace_id=%s AND id=%s",
+               (score, status, Jsonb(attention) if attention else None, item.workspace_id, item.id))
     if status == "selected":
         enqueue(db, SELECTED, item.model_dump(mode="json"))
 
