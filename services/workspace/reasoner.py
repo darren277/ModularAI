@@ -114,10 +114,53 @@ def recall(item):
         store(db, answer, publish=True)
 
 
+def selected_parent(db, item):
+    if not item.data.derived_from:
+        return None
+    row = db.execute(
+        "SELECT event FROM items WHERE workspace_id=%s AND id=%s AND status='selected'",
+        (item.workspace_id, item.data.derived_from[0])).fetchone()
+    return Item.model_validate(row[0]) if row else None
+
+
+def recommend(item):
+    if item.type != "belief.v1" or item.source != "bayesian" or "ranking" not in item.data.content:
+        return
+    ws = item.workspace_id
+    plan_id = pending(item, "decision")
+    if plan_id is None:
+        return
+    # Follow the immutable chain, never the most recent observation in the workspace.
+    with connect() as db:
+        reflection = selected_parent(db, item)
+        if not reflection or reflection.type != "reflection.v1" or reflection.source != "ontological_memory":
+            return
+        observation = selected_parent(db, reflection)
+        if not observation or observation.type != "observation.v1":
+            return
+    if (item.id != uuid5(NAMESPACE_URL, f"modularai:inference:v1:{ws}:{reflection.id}") or
+            reflection.id != uuid5(NAMESPACE_URL, f"modularai:ontology:v1:{ws}:{observation.id}")):
+        return
+    decision = observation.data.content.get("decision")
+    if decision is None:
+        return
+    if "expected_utility" not in discover("optimal")["models"]:
+        raise ValueError("Expected utility unavailable")
+    posterior = item.data.content["result"]["posterior"]
+    probabilities = {name: values["true"] for name, values in posterior.items()}
+    result = post("optimal", "/decide", {**decision, "probabilities": probabilities})
+    plan = Item(id=plan_id, workspace_id=ws, source="optimal", type="plan.v1",
+                data={"derived_from": [item.id, observation.id],
+                      "content": {"decision": result, "effect": item.data.content["effect"]}})
+    with connect() as db:
+        store(db, plan, publish=True)
+
+
 def main():
-    memory = sys.argv[1:] == ["memory"]
-    handler = recall if memory else reason
-    group = "workspace-memory-v1" if memory else "workspace-inference-v1"
+    handlers = {"memory": (recall, "workspace-memory-v1"),
+                "decision": (recommend, "workspace-decision-v1"),
+                "inference": (reason, "workspace-inference-v1")}
+    handler, group = handlers[sys.argv[1] if len(sys.argv) > 1 else "inference"]
     consumer = Consumer({"bootstrap.servers": os.environ["KAFKA_BOOTSTRAP"],
                          "group.id": group, "auto.offset.reset": "earliest",
                          "session.timeout.ms": 10000, "enable.auto.commit": False})
