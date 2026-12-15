@@ -11,6 +11,10 @@ PROVIDERS = {
 }
 
 
+if os.getenv("LINGUISTIC_URL"):
+    PROVIDERS["linguistic"] = os.environ["LINGUISTIC_URL"]
+
+
 def discover(provider):
     with urlopen(PROVIDERS[provider] + "/capabilities", timeout=8) as response:
         info = json.load(response)

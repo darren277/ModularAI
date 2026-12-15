@@ -867,3 +867,33 @@ docker compose --profile simulation build api acquisition-worker
 docker compose --profile simulation up -d --no-build
 docker compose exec -T api python composition_smoke.py --routing --decision --simulation
 ```
+
+## Local language explanations
+
+Keep the linguistic repository beside ModularAI. The optional language
+profile runs llama.cpp with a cached Qwen2.5 0.5B Instruct model and exposes
+the explanation service at http://127.0.0.1:18082/docs. The first run needs
+internet access for the model download. Allow time for model initialization.
+
+~~~powershell
+docker compose --profile language up -d --build
+$body=@{workspace_id="composition-73547c7d-4a9e-4909-869f-354e770250fb";plan_id="308ba1ef-aa11-5dec-8fb8-c34d4370c651"} | ConvertTo-Json
+$result=Invoke-RestMethod -Method Post -Uri http://127.0.0.1:18082/explain -ContentType application/json -Body $body
+$result.explanation
+$result.claims
+~~~
+
+Substitute a workspace and plan ID from GET /workspaces/{workspace_id}/episodes.
+The API advertises linguistic through GET /capabilities. Call POST /explain
+on the linguistic service directly. It reads one episode without publishing
+events. The model selects sentence order and wording from supported options.
+The service binds each sentence to source IDs and renders recorded quantities.
+A reported outcome is separate from the expected value.
+
+To test, use an existing simulation stack with the language profile running.
+Use the composition workspace printed by the first command for the second.
+
+~~~powershell
+docker compose exec -T api python composition_smoke.py --decision --simulation --routing
+docker compose --profile language exec -T linguistic python smoke.py $workspaceId
+~~~
