@@ -13,6 +13,14 @@ services:
     profiles: [reasoning]
     image: bayesian-inference:local
     pull_policy: never
+  reasoner:
+    <<: *service
+    profiles: [reasoning]
+    command: ["python", "reasoner.py"]
+    depends_on:
+      worker: {condition: service_started}
+      bayesian: {condition: service_started}
+    restart: on-failure
   db:
     image: postgres:16-alpine
     environment:
