@@ -213,3 +213,80 @@ new assertion. Resubmit with a new question UUID after adding facts.
 This profile uses the Python symbolic reasoner directly. It does not read
 existing SurrealDB records, extract triples from prose or resolve aliases.
 Inspect logs with docker compose logs memory-worker ontology.
+
+## Explain an observation with symbolic and Bayesian reasoning
+
+Enable both profiles after building the Julia image and checking out
+ontological_memory as described above. From ModularAI run the following.
+
+~~~powershell
+docker compose build api
+docker compose --profile memory --profile reasoning up -d --no-build
+docker compose exec -T api python composition_smoke.py
+~~~
+
+The [runnable example](services/workspace/composition_smoke.py) uses synthetic
+probabilities and prints a workspace ID. Inspect GET /workspaces/{id}/items.
+The example checks all three posterior marginals against a separate calculation.
+
+### Supply knowledge once per workspace
+
+POST /items with type fact.v1 and a unique UUID for each possible cause.
+Here is one complete example.
+
+~~~json
+{
+  "id": "a4f1869a-6ffa-4d61-8b08-716077fc9d7a",
+  "workspace_id": "machine-42",
+  "type": "fact.v1",
+  "source": "demo",
+  "data": {"content": {
+    "triple": {"subject":"bearing failure","predicate":"causes","object":"excess vibration"},
+    "noisy_or": {"prior":0.05,"strength":0.9}
+  }}
+}
+~~~
+
+The inverse caused_by representation works too. Prior is the probability
+the cause is active before observing the effect. Strength is the probability
+that an active cause independently triggers the effect. The model assumes
+independent binary root causes and independent triggers. Use a workspace
+scoped to the applicable asset or population. Free-form entity metadata
+does not filter the workspace. Use exact entity names.
+
+### Submit one observation
+
+Wait for the fact items to reach selected status. POST /items again.
+
+~~~json
+{
+  "id": "441125ae-a1f0-45b6-9398-47097464e68f",
+  "workspace_id": "machine-42",
+  "type": "observation.v1",
+  "source": "sensor",
+  "data": {"content": {"explain": {"effect":"excess vibration","leak":0.02}}}
+}
+~~~
+
+An explain observation asserts the effect is present. Leak is the independent
+background probability of the effect when no listed cause is active.
+All three parameters are explicit probabilities in [0,1]. The ontology
+worker queries caused_by across selected facts and saves a reflection with
+the matched facts and parameter snapshot. Once selected, a ready reflection
+triggers Julia inference. No client-supplied network is required.
+
+For each combination of active causes, the probability of the effect
+being absent is (1 - leak) times the product of (1 - strength) over
+active causes. Julia returns one posterior marginal per cause. Multiple
+causes can coexist, so these probabilities need not sum to one. The
+belief ranks causes by posterior probability. Follow derived_from to the
+reflection and then to the source observation and facts.
+
+The adapter accepts up to eight causes (256 conditional rows) and the
+ontology's existing 64-fact limit. Missing or conflicting parameter sets
+produce needs_parameters with the affected names. Unknown effects,
+capacity limits, self-reference and impossible evidence also stop at the
+reflection. Check data.content.noisy_or.status. Facts are immutable.
+Submit a new observation UUID after adding missing parameters. Use a
+fresh workspace for conflicting calibrations. Replaying the same observation
+reuses its original reflection and belief.
