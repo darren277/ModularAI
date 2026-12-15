@@ -1023,3 +1023,34 @@ examples before using other domains. Weak, ambiguous or unavailable recall
 leads to clarification. Semantic matching works best when the observation
 comes first in a separate sentence. /comprehend may warm the derived vector
 cache but does not publish workspace items.
+
+## Conversational working memory
+
+Migrate the workspace before starting the updated API. Supply conversation_id
+to /ask and /comprehend on the linguistic service to opt in. Use a fresh
+request_id UUID per turn. Send expected_revision (initially 0) to reject stale
+clients. Omit conversation_id for independent questions.
+
+GET /workspaces/{workspace_id}/conversations/{conversation_id} returns revision,
+pending and focus. The workspace serializes commits per conversation and saves
+the observation and outbox entry in the same transaction as the turn. Retry
+pending calls with the original body before submitting another turn. HTTP 409
+can indicate a busy conversation, stale revision or conflicting request ID.
+
+Only the latest structured focus goes into resolution. The durable journal
+retains question text and results for replay without automatic expiry. Use
+trusted local clients. A new explicit observation starts an incident and
+requires its own budget. A budget-only replan shares the original incident
+and cites inherited fields. History searches selected optimal plans across
+the workspace by entity and effect. Legacy observations count individually.
+Totals cover all matches and citations cover the latest 20 plans. Reports
+include deferrals and do not imply success.
+
+Run the [acceptance dialogue](docs/HANDOFF.md#acceptance-dialogue) using a
+synthetic workspace printed by cycle_smoke.py. This adds plans and a test
+deferral report.
+
+~~~powershell
+$demo = 'language-ecb31d13-341e-4ea2-bcad-5a11509f641f'
+Get-Content -Raw conversation_smoke.py | docker compose --profile language exec -T linguistic python - $demo
+~~~
