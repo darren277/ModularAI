@@ -961,3 +961,65 @@ currency conversion and multiple objectives are outside this version.
 The model receives the question and matched labels. The observation stores
 structured fields and the profile reference. Keep the service on a trusted
 network and review provider settings before sending sensitive questions.
+
+## Semantic and associative memory
+
+Enable the optional semantic profile from ModularAI. The first run downloads
+a local BGE small English v1.5 Q8 encoder. Wait for the embedding and language
+models to load before testing.
+
+~~~powershell
+docker compose --profile simulation --profile language --profile semantic up -d --build
+docker compose --profile semantic exec -T semantic python semantic_smoke.py
+docker compose --profile language exec -T linguistic python cycle_smoke.py
+~~~
+
+Set $ws to the language workspace printed by cycle_smoke.py. The semantic
+test intentionally leaves a tie in its own workspace.
+
+~~~powershell
+$q = @{workspace_id=$ws; entity='Machine 42'; text='shaking'; predicate='caused_by'} | ConvertTo-Json
+$r = Invoke-RestMethod http://127.0.0.1:18083/recall -Method Post -ContentType application/json -Body $q
+$r.status
+$r.matches[0].associations.matches
+$r.matches[0].episodes
+
+$body = @{
+  workspace_id = $ws
+  request_id = [guid]::NewGuid().ToString()
+  text = 'Machine 42 is shaking. We have a budget of $100. What should we investigate first?'
+} | ConvertTo-Json
+$reply = Invoke-RestMethod http://127.0.0.1:18082/ask -Method Post -ContentType application/json -Body $body
+$reply.observation.data.content.language
+$reply.explanation
+~~~
+
+POST /recall searches selected workspace facts and decision profile effects
+and aliases. Omit entity for concept search. Include a canonical entity to
+rank only that entity's decision profiles. Set predicate to an ontology
+predicate such as causes, caused_by, related_to or part_of. Inspect status
+before using a match. Unknown and ambiguous responses can include candidates
+for inspection. The limit of 1–10 controls presentation only.
+
+The semantic service caches 384-dimensional vectors in a separate PostgreSQL
+16 pgvector volume. On each request it reads current selected records, embeds
+missing labels, and runs exact cosine comparisons scoped by workspace, model
+and eligible terms. Query text is transient. Cached labels persist separately
+from source records. The index can be rebuilt from the workspace. Version
+the model key in semantic.py when changing weights or pooling.
+
+Each match includes label sources, ontology links with their own supporting
+IDs, and up to three recent matching episodes. A recommendation can exist
+without a reported outcome. Similarity cannot add facts or replace evidence.
+The ontology's 64-fact limit and the 32-profile limit still apply.
+
+The language service tries exact matches first. Configure entity_aliases
+such as ["unit 42"] separately from symptom aliases. An unmatched symptom
+can use semantic recall when the entity is explicit, the top cosine score
+is at least 0.77, the lead over the next profile is at least 0.04, and
+the ontology supports the causal relationship. These are initial English
+maintenance heuristics, not probabilities. Evaluate them on representative
+examples before using other domains. Weak, ambiguous or unavailable recall
+leads to clarification. Semantic matching works best when the observation
+comes first in a separate sentence. /comprehend may warm the derived vector
+cache but does not publish workspace items.
