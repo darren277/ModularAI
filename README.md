@@ -737,3 +737,42 @@ observation. Each goal has one persisted investigation, including if
 nothing is affordable. Tool reads can repeat on worker failure before
 commit. The audit, acquired facts and outbox writes commit together.
 See [the live regression test](services/workspace/acquisition_smoke.py).
+
+## Advisory metacognition
+
+See [the design and taxonomy mapping](docs/metacognition.md). The memory
+profile exposes GET /metacognition/taxonomy and accepts an optional concept
+query parameter, such as conditional.strategy. The separate symbolic graph
+comes from the sibling ontological_memory checkout. Its concepts do not
+use the 64 domain fact slots. Restart ontology after changing its module.
+
+For an existing simulation stack, run from ModularAI:
+
+~~~powershell
+docker compose --profile simulation build api optimal acquisition-worker
+docker compose run --rm --no-deps migrate
+docker compose --profile simulation up -d --no-build
+docker compose exec -T api python acquisition_smoke.py
+~~~
+
+GET /workspaces/{workspace_id}/metacognition returns the forecasts,
+latest reviews and per-provider metrics for new acquisition attempts.
+The forecast commits before the MCP read. An interrupted attempt without
+a committed result stays unreviewed. No retroactive forecasts are created.
+Each workspace, evidence goal and immutable offer defines one logical
+attempt. A retry retains its original forecast. Previous reviews remain
+in workspace history as reflection.v1 items from metacognition. Reviews
+never dispatch lookups, change rankings, modify budgets or grade themselves.
+
+The hit Brier score is the mean squared error of predicted record
+availability. Lower is better. A fixed 50 percent forecast scores 0.25.
+The provider summary pools effects for the same task and strategy version.
+Its counts measure selected attempts, not all possible sources. Spending
+uses modeled lookup costs. No lookup means no attempt and no score.
+
+An attributable completion requires the exact acquired fact ID in the
+child's evidence revision. A belief is recorded at the retry level, so
+all attempts serving that retry may report belief_produced. Only attributed
+attempts count toward supported_beliefs. That count is per attempt, not
+distinct beliefs. Neither signal establishes correctness. Model assumptions,
+selection bias and independent validation remain matters for review.
