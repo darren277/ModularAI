@@ -93,3 +93,36 @@ assert partial["spent"]==1 and partial["trials"][0]["cause"]=="mount"
 assert partial["outstanding"]==["bearing"]
 assert len(api(root+"/investigations"))==6
 print("Fallback and information gain passed",ws)
+
+# A miss cannot earn credit from a different source that resolved the question.
+def reviews():
+    return [a["review"]["data"]["content"] for a in api(root+"/metacognition")["attempts"]
+            if a["review"]]
+
+
+def fallback_reviews():
+    matches = [r for r in reviews() if r["forecast"]["effect"] == "rattle"
+               and r["retry_status"] == "belief_produced"]
+    return matches if len(matches) == 2 else None
+
+
+pair = wait(fallback_reviews)
+assert {r["forecast"]["provider"] for r in pair if r["attributed"]} == {"backup"}
+assert all(r["correctness"] == "unknown" for r in pair)
+assert all(r["brier"] == (r["forecast"]["hit_probability"] - int(r["hit"]))**2 for r in pair)
+assert not api(root.replace(ws,ws+"-other")+"/metacognition")["attempts"]
+assert "knowledge" in api("/metacognition/taxonomy?concept=conditional.strategy")[0]["ancestors"]
+
+# A returned calibration can complete its evidence goal yet block inference.
+api(root+"/sources",dict(id=str(uuid4()),effect="alarm",cause="fault",provider="fixture",
+                         cost=1,calibration=dict(prior=0,strength=0.8)))
+submit("observation.v1",dict(explain=dict(effect="alarm",leak=0),
+                              acquisition=dict(budget=1,hypotheses={"*":[0.5,0.5]})))
+blocked = wait(lambda: next((r for r in reviews() if r["model_status"]=="impossible_evidence"),None))
+assert blocked["hit"] and blocked["attributed"] and blocked["retry_status"]=="blocked"
+assert blocked["advice"]=="review_model_assumptions"
+summary = api(root+"/metacognition")
+assert len(summary["attempts"]) == len(reviews()) == 8
+assert len({a["id"] for a in summary["attempts"]}) == 8
+assert sum(p["attempts"] for p in summary["providers"]) == 8
+print("Metacognition passed",root+"/metacognition")
