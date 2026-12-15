@@ -5,6 +5,7 @@ from urllib.request import Request, urlopen
 
 PROVIDERS = {
     "bayesian": os.getenv("BAYESIAN_URL", "http://bayesian:8080"),
+    "optimal": os.getenv("OPTIMAL_URL", "http://optimal:8000"),
     "ontological_memory": os.getenv("ONTOLOGY_URL", "http://ontology:8000"),
 }
 
@@ -12,7 +13,7 @@ PROVIDERS = {
 def discover(provider):
     with urlopen(PROVIDERS[provider] + "/capabilities", timeout=8) as response:
         info = json.load(response)
-    if provider == "ontological_memory":
+    if provider != "bayesian":
         return {"provider": provider, **info}
     return {"provider": provider, "models": info["models"],
             "max_binary_nodes": info["max_binary_nodes"]}
