@@ -9,6 +9,24 @@ x-service: &service
   depends_on:
     migrate: {condition: service_completed_successfully}
 services:
+  ontology:
+    image: modularai-workspace:local
+    profiles: [memory]
+    command: ["uvicorn", "ontology:app", "--host", "0.0.0.0"]
+    volumes:
+      - type: bind
+        source: ${ONTOLOGY_DIR:-../ontological_memory}/triple_memory
+        target: /app/triple_memory
+        read_only: true
+        bind: {create_host_path: false}
+  memory-worker:
+    <<: *service
+    profiles: [memory]
+    command: ["python", "reasoner.py", "memory"]
+    depends_on:
+      worker: {condition: service_started}
+      ontology: {condition: service_started}
+    restart: on-failure
   bayesian:
     profiles: [reasoning]
     image: bayesian-inference:local
