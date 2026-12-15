@@ -352,3 +352,57 @@ option scores and affordability. A plan references its belief and original
 observation. No action is executed. Use a fresh observation UUID to change
 a budget. Inspect docker compose logs decision-worker optimal for errors.
 Stop all profiles with docker compose --profile decision down.
+
+## Forward simulation before optimization
+
+The simulation profile includes the decision profile's services. First meet
+the Julia and sibling checkout prerequisites above. From ModularAI run:
+
+~~~powershell
+docker build -t forward-simulation:local ../forward_simulation
+docker compose --profile simulation build api optimal
+docker compose --profile simulation up -d --no-build
+docker compose exec -T api python composition_smoke.py --decision --simulation
+~~~
+
+The simulation service exposes [its own API](http://localhost:18081/docs)
+on localhost (override SIMULATION_PORT). It can also run independently
+as an MCP tool. See the forward_simulation repository README for the model
+and standalone commands.
+
+Use simulation in place of decision on an explain observation. The following
+POST /items body assumes the bearing failure fact above has been selected.
+
+~~~json
+{
+  "id": "6347e139-c92d-4994-9c49-4b47aa0fa1aa",
+  "workspace_id": "machine-42",
+  "source": "demo",
+  "type": "observation.v1",
+  "data": {"content": {
+    "explain": {"effect":"excess vibration","leak":0.02},
+    "simulation": {
+      "budget":100,
+      "scenario":{
+        "model":"intervention.v1","horizon":24,"seed":42,"trials":2000,
+        "actions":[
+          {"name":"Bearing service","cause":"bearing failure","cost":30,
+           "mean_time_to_loss":12,"loss":800,"delay":1,"duration":[1,3],
+           "effectiveness":0.9,"disruption_per_time":4}
+        ]
+      }
+    }
+  }}
+}
+~~~
+
+The simulation worker follows selected beliefs back to the requesting
+observation. It saves conditional payoff estimates and sampling errors in
+prediction.v1. Only after selection of the prediction does optimal weight
+those estimates by the original belief and apply costs and budget. The
+optimizer maximizes estimated mean utility without a risk adjustment.
+Plan provenance points to the prediction and observation. A rejected
+scenario yields an invalid_scenario reflection. Review the simulator
+schema for details. Submitting simulation requests without this profile
+leaves them awaiting the simulation worker. No recommendation executes
+an action. Use docker compose --profile simulation down to stop the stack.
