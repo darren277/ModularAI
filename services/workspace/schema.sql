@@ -15,3 +15,23 @@ CREATE TABLE IF NOT EXISTS outbox (
     sent_at timestamptz
 );
 CREATE INDEX IF NOT EXISTS unsent ON outbox(seq) WHERE sent_at IS NULL;
+
+-- One terminal report per plan. Count only explicit, eligible observations.
+CREATE TABLE IF NOT EXISTS episode_outcomes (
+    workspace_id text NOT NULL,
+    plan_id uuid NOT NULL,
+    outcome_id uuid NOT NULL,
+    recorded_at timestamptz NOT NULL DEFAULT clock_timestamp(),
+    cohort text,
+    effect text NOT NULL,
+    cause text,
+    action text,
+    effective boolean,
+    PRIMARY KEY (workspace_id, plan_id),
+    UNIQUE (workspace_id, outcome_id),
+    FOREIGN KEY (workspace_id, plan_id) REFERENCES items(workspace_id, id),
+    FOREIGN KEY (workspace_id, outcome_id) REFERENCES items(workspace_id, id)
+);
+CREATE INDEX IF NOT EXISTS episode_history ON episode_outcomes
+    (workspace_id, cohort, effect, cause, action, recorded_at)
+    WHERE effective IS NOT NULL;
