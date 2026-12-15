@@ -300,7 +300,7 @@ only optimal/chalicelib read-only and calls its solve function locally.
 It does not require a cloud account. Run from ModularAI.
 
 ~~~powershell
-docker compose --profile decision build api optimal
+docker compose --profile decision build api optimal acquisition-worker
 docker compose --profile decision up -d --no-build
 docker compose exec -T api python composition_smoke.py --decision
 ~~~
@@ -360,7 +360,7 @@ the Julia and sibling checkout prerequisites above. From ModularAI run:
 
 ~~~powershell
 docker build -t forward-simulation:local ../forward_simulation
-docker compose --profile simulation build api optimal
+docker compose --profile simulation build api optimal acquisition-worker
 docker compose --profile simulation up -d --no-build
 docker compose exec -T api python composition_smoke.py --decision --simulation
 ~~~
