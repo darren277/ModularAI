@@ -2,7 +2,7 @@
 from typing import Annotated
 
 from fastapi import FastAPI
-from pydantic import Field
+from pydantic import BaseModel, Field
 
 from chalicelib.solvers import solve
 from decision import Decision, Label
@@ -16,7 +16,7 @@ class Problem(Decision):
 
 @app.get("/capabilities")
 def capabilities():
-    return {"models": ["expected_utility"], "solver": "pulp_cbc", "max_actions": 32}
+    return {"models": ["expected_utility", "information_gain"], "solver": "pulp_cbc", "max_actions": 32}
 
 
 @app.post("/decide")
@@ -53,3 +53,37 @@ def optimize(problem: Problem):
     if len(chosen) != 1 or not chosen[0]["affordable"] or chosen[0]["expected_net"] != best:
         return {**answer, "status": "unverified_solution"}
     return {**answer, "recommendation": chosen[0]["name"], "expected_net": best}
+
+
+class Bid(BaseModel, extra="forbid"):
+    group: int = Field(ge=0, le=7)
+    cost: int = Field(ge=1, le=1000000)
+    gain: float = Field(gt=0, le=4)
+
+
+class Investigation(BaseModel, extra="forbid"):
+    budget: int = Field(ge=0, le=10**8)
+    bids: list[Bid] = Field(min_length=1, max_length=32)
+
+
+@app.post("/investigate")
+def allocate(problem: Investigation):
+    """Multiple-choice knapsack. Avoid counting a resolved question twice."""
+    bids = problem.bids
+    masks = {f"group{g}": [int(b.group == g) for b in bids] for g in sorted({b.group for b in bids})}
+    result = solve({
+        "meta": {"solver": "pulp_cbc", "sense": "maximize"},
+        "variables": [{"name": f"lookup{i}", "type": "binary"} for i in range(len(bids))],
+        "parameters": {"gain": [b.gain for b in bids], "cost": [b.cost for b in bids],
+                       "budget": problem.budget, **masks},
+        "objective": "dot(gain, x)",
+        "constraints": [{"type": "ineq", "expr": "budget - dot(cost, x)"}] +
+                       [{"type": "ineq", "expr": f"1 - dot({name}, x)"} for name in masks],
+    })
+    if result["status"] != "optimal":
+        raise RuntimeError("Investigation allocation failed")
+    chosen = [i for i, x in enumerate(result["x"]) if x > 0.5]
+    if (sum(bids[i].cost for i in chosen) > problem.budget or
+            len({bids[i].group for i in chosen}) != len(chosen)):
+        raise RuntimeError("Infeasible allocation")
+    return {"chosen": chosen, "solver": result["solver"]}

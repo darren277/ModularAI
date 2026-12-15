@@ -1,3 +1,4 @@
+import sources
 import goals
 import hierarchy
 import json
@@ -18,6 +19,7 @@ from pydantic import BaseModel, ConfigDict, Field, JsonValue, model_validator
 
 app = FastAPI(title="ModularAI workspace")
 app.include_router(goals.router)
+app.include_router(sources.router)
 CANDIDATES = "modularai.workspace.candidates.v1"
 SELECTED = "modularai.workspace.selected.v1"
 OBSERVATIONS = "modularai.observations.v1"
@@ -67,6 +69,10 @@ class Item(BaseModel):
             if "explain" not in self.data.content or "decision" in self.data.content:
                 raise ValueError("Simulation requires explain and replaces decision")
             Simulation.model_validate(self.data.content["simulation"])
+        if self.type == "observation.v1" and "acquisition" in self.data.content:
+            if "explain" not in self.data.content:
+                raise ValueError("Acquisition requires explain")
+            sources.Acquisition.model_validate(self.data.content["acquisition"])
         if self.type == "question.v1" and "ontology" in self.data.content:
             TripleQuery.model_validate(self.data.content["ontology"])
         encoded = json.dumps(self.model_dump(mode="json"), ensure_ascii=False, allow_nan=False)

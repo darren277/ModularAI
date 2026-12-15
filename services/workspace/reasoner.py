@@ -214,6 +214,9 @@ def main():
                 "simulation": (imagine, "workspace-simulation-v1"),
                 "decision": (recommend, "workspace-decision-v1"),
                 "inference": (reason, "workspace-inference-v1")}
+    if sys.argv[1:] == ["acquisition"]:
+        from acquisition import investigate
+        handlers["acquisition"] = (investigate, "workspace-acquisition-v1")
     handler, group = handlers[sys.argv[1] if len(sys.argv) > 1 else "inference"]
     consumer = Consumer({"bootstrap.servers": os.environ["KAFKA_BOOTSTRAP"],
                          "group.id": group, "auto.offset.reset": "earliest",
