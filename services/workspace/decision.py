@@ -26,6 +26,26 @@ class Decision(BaseModel, extra="forbid"):
         return self
 
 
+class Learning(BaseModel, extra="forbid"):
+    cohort: Label
+    prior_weight: float = Field(strict=True, ge=0.001, le=1000000)
+
+
 class Simulation(BaseModel, extra="forbid"):
     budget: Amount
     scenario: dict
+    learning: Learning | None = None
+
+    @model_validator(mode="after")
+    def valid_prior(self):
+        if self.learning:
+            actions = self.scenario.get("actions")
+            if not isinstance(actions, list) or not actions or len(actions) > 32:
+                raise ValueError("Learning requires 1 to 32 actions")
+            for action in actions:
+                p = action.get("effectiveness") if isinstance(action, dict) else None
+                if type(p) not in (float, int) or not 0 < p < 1:
+                    raise ValueError("Learning requires initial effectiveness strictly between 0 and 1")
+                if not all(isinstance(action.get(k), str) for k in ("name", "cause")):
+                    raise ValueError("Learning requires named actions and causes")
+        return self
