@@ -35,3 +35,15 @@ CREATE TABLE IF NOT EXISTS episode_outcomes (
 CREATE INDEX IF NOT EXISTS episode_history ON episode_outcomes
     (workspace_id, cohort, effect, cause, action, recorded_at)
     WHERE effective IS NOT NULL;
+
+-- Mutable pointer to the latest immutable goal.v1 revision.
+CREATE TABLE IF NOT EXISTS goals (
+    workspace_id text NOT NULL,
+    goal_id uuid NOT NULL,
+    revision_id uuid NOT NULL,
+    effect text NOT NULL,
+    PRIMARY KEY (workspace_id, goal_id),
+    FOREIGN KEY (workspace_id, revision_id) REFERENCES items(workspace_id, id)
+);
+CREATE INDEX IF NOT EXISTS goal_effect ON goals(workspace_id, effect);
+ALTER TABLE items ADD COLUMN IF NOT EXISTS attention jsonb;
