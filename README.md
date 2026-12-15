@@ -290,3 +290,65 @@ reflection. Check data.content.noisy_or.status. Facts are immutable.
 Submit a new observation UUID after adding missing parameters. Use a
 fresh workspace for conflicting calibrations. Replaying the same observation
 reuses its original reflection and belief.
+
+## Observe, explain, evaluate and decide
+
+The decision profile includes memory and reasoning. Build the Julia image
+as above and keep optimal and ontological_memory beside ModularAI, or set
+OPTIMAL_DIR and ONTOLOGY_DIR to their checkout roots. The optimizer mounts
+only optimal/chalicelib read-only and calls its solve function locally.
+It does not require a cloud account. Run from ModularAI.
+
+~~~powershell
+docker compose --profile decision build api optimal
+docker compose --profile decision up -d --no-build
+docker compose exec -T api python composition_smoke.py --decision
+~~~
+
+The [test](services/workspace/composition_smoke.py) creates synthetic
+causal facts and varies the budget while holding the evidence fixed.
+For your own test, select the bearing failure fact from the preceding
+section first. Submit a fresh observation with POST /items.
+
+~~~json
+{
+  "id": "fd94d431-4047-4fc9-bf03-3c69883729be",
+  "workspace_id": "machine-42",
+  "source": "demo",
+  "type": "observation.v1",
+  "data": {"content": {
+    "explain": {"effect": "excess vibration", "leak": 0.02},
+    "decision": {
+      "budget": 50,
+      "actions": [
+        {"name":"Inspect bearing","cause":"bearing failure","cost":40,
+         "if_present":300,"if_absent":0}
+      ]
+    }
+  }}
+}
+~~~
+
+Each action targets one exact cause name. Use integer budget, cost and
+gross payoffs in the same units. Payoffs are relative to doing nothing
+and may be negative. Supply 1 to 32 uniquely named alternatives. For
+posterior marginal p, the score rounded to six decimal places is
+
+    p * if_present + (1 - p) * if_absent - cost
+
+PuLP/CBC maximizes this score with a binary variable per option, total
+cost at most budget and at most one action. If no affordable action has
+positive value the recommendation is null. Tied positive optima may yield
+any maximizing action. Missing cause probabilities block the comparison.
+This assumes each action's payoff depends only on its named cause. The
+posterior estimates cause presence. It does not estimate intervention
+success or learn payoffs.
+
+The workspace-decision-v1 Kafka group follows a selected Bayesian belief
+back to its own symbolic reflection and observation. Only observations
+with decision opt in. GET /workspaces/machine-42/items returns the
+plan.v1 record under data.content.decision, including solver status,
+option scores and affordability. A plan references its belief and original
+observation. No action is executed. Use a fresh observation UUID to change
+a budget. Inspect docker compose logs decision-worker optimal for errors.
+Stop all profiles with docker compose --profile decision down.
