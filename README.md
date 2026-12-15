@@ -160,3 +160,56 @@ use. Replays can repeat computation before persistence. Invalid requests
 are logged and skipped. A provider outage stalls this consumer until retry
 succeeds. Check docker compose logs reasoner. Use docker compose --profile
 reasoning down to stop the full stack without removing stored data.
+
+## Ontological memory
+
+The memory profile mounts the sibling ontological_memory/triple_memory
+package read-only. Set ONTOLOGY_DIR to the repo root for another checkout.
+Run from ModularAI. Add --profile reasoning alongside --profile memory
+to enable Julia too.
+
+~~~powershell
+docker compose build api
+docker compose --profile memory up -d --no-build
+docker compose exec -T api python memory_smoke.py
+~~~
+
+Submit fact.v1 items through POST /items using this envelope. Give each
+assertion its own UUID. Wait for selection before asking a question.
+
+~~~json
+{
+  "id": "b6248c56-ef97-496e-b254-8ab9115ece8e",
+  "workspace_id": "geography",
+  "type": "fact.v1",
+  "source": "demo",
+  "data": {"content": {"triple": {"subject":"Vancouver","predicate":"located_in","object":"BC"}}}
+}
+~~~
+
+~~~json
+{
+  "id": "bd33bc20-9711-40eb-90e4-d453c2444c07",
+  "workspace_id": "geography",
+  "type": "question.v1",
+  "source": "demo",
+  "data": {"content": {"ontology": {"subject":"BC","predicate":"contains"}}}
+}
+~~~
+
+GET /workspaces/geography/items returns a reflection.v1 with Vancouver
+as an inferred match via the inverse predicate. Include object to check
+a specific triple. Names match exactly. GET /capabilities lists seeded
+predicates. Other assertions are ignored. An unsupported query predicate
+returns unsupported_predicate. No matching evidence means unknown.
+
+The independent Kafka group workspace-memory-v1 processes selected
+questions. The adapter computes closure over up to 64 selected triple
+assertions in the same PostgreSQL workspace at processing time. Above
+this limit it returns capacity_exceeded. Each match lists its supporting IDs.
+The reflection references the question and evidence and never becomes a
+new assertion. Resubmit with a new question UUID after adding facts.
+
+This profile uses the Python symbolic reasoner directly. It does not read
+existing SurrealDB records, extract triples from prose or resolve aliases.
+Inspect logs with docker compose logs memory-worker ontology.
