@@ -1,3 +1,4 @@
+import metacognition
 import sources
 import goals
 import hierarchy
@@ -20,6 +21,7 @@ from pydantic import BaseModel, ConfigDict, Field, JsonValue, model_validator
 app = FastAPI(title="ModularAI workspace")
 app.include_router(goals.router)
 app.include_router(sources.router)
+app.include_router(metacognition.router)
 CANDIDATES = "modularai.workspace.candidates.v1"
 SELECTED = "modularai.workspace.selected.v1"
 OBSERVATIONS = "modularai.observations.v1"
@@ -121,6 +123,7 @@ def decide(db, item):
     if status == "selected":
         enqueue(db, SELECTED, item.model_dump(mode="json"))
         hierarchy.selected(db, item)
+    metacognition.monitor(db, item)
 
 
 @app.get("/capabilities")

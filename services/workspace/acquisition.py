@@ -11,6 +11,7 @@ from mcp.client.stdio import stdio_client
 
 import goals
 import hierarchy
+from metacognition import forecast
 from composition import Parameters
 from registry import post
 from workspace import Item, connect, store
@@ -53,7 +54,7 @@ def candidates(offers, questions, policy, history):
     return bids
 
 
-async def run(session, effect, questions, policy, history):
+async def run(session, effect, questions, policy, history, root, children, ws):
     await session.initialize()
     tools = {tool.name for tool in (await session.list_tools()).tools}
     if not {"discover_sources", "lookup_calibration"} <= tools:
@@ -86,10 +87,12 @@ async def run(session, effect, questions, policy, history):
                        "expected_bits": sum(b["gain"] for b in chosen)})
         resolved = set()
         for bid in chosen:
+            child_id = children[questions[bid["group"]]]
+            attempt = await asyncio.to_thread(forecast, ws, root, child_id, bid, remaining)
             result = await call("lookup_calibration", {"source_id": bid["id"]})
             calibration = result["calibration"]
             remaining -= bid["cost"]
-            trials.append({"id": bid["id"], "provider": bid["provider"], "cause": bid["cause"],
+            trials.append({"attempt_id": attempt, "id": bid["id"], "provider": bid["provider"], "cause": bid["cause"],
                            "cost": bid["cost"], "hit": calibration is not None})
             if calibration is not None:
                 params = Parameters.model_validate(calibration)
@@ -107,7 +110,7 @@ async def lookup(ws, *args):
     async with asyncio.timeout(100):
         async with stdio_client(params) as (reader, writer):
             async with ClientSession(reader, writer) as session:
-                return await run(session, *args)
+                return await run(session, *args, ws=ws)
 
 
 def investigate(item):
@@ -133,11 +136,12 @@ def investigate(item):
                               WHERE workspace_id=%s AND id=%s""", (ws, root["observation_id"])).fetchone()[0]
         if not policy:
             return
-        questions = [s["cause"] for s, in db.execute(goals.CURRENT + " AND g.effect=%s",
-                     (ws, root["effect"])) if s.get("parent_id") == str(key) and s["status"] == "active"]
+        children = {s["cause"]: s["id"] for s, in db.execute(goals.CURRENT + " AND g.effect=%s",
+                     (ws, root["effect"])) if s.get("parent_id") == str(key) and s["status"] == "active"}
+        questions = sorted(children)
         history = track_record(db, ws)
 
-    report, facts = asyncio.run(lookup(ws, root["effect"], sorted(questions), policy, history))
+    report, facts = asyncio.run(lookup(ws, root["effect"], questions, policy, history, root, children))
     with connect() as db:
         hierarchy.serialize(db, ws)
         current = goals.lock_goal(db, ws, key)
@@ -155,6 +159,9 @@ def investigate(item):
                      data={"content": report, "derived_from": [goals.revision(ws,key,root["version"])]})
         store(db, event, publish=True)
         db.execute("INSERT INTO investigations VALUES (%s,%s,%s)", (ws,key,report_id))
+        for trial in report["trials"]:
+            db.execute("""UPDATE meta_attempts SET hit=%s WHERE workspace_id=%s AND attempt_id=%s
+                          AND hit IS NULL""", (trial["hit"], ws, trial["attempt_id"]))
         for bid, params in facts:
             content = {"triple": {"subject": bid["cause"], "predicate": "causes",
                                   "object": root["effect"]}, "noisy_or": params,
