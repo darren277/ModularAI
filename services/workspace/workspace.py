@@ -4,6 +4,7 @@ from pathlib import Path
 from typing import Annotated, Literal
 from uuid import UUID
 
+from decision import Decision
 from composition import Effect, Parameters
 from triples import Query as TripleQuery, Assertion
 from registry import PROVIDERS, discover
@@ -55,6 +56,10 @@ class Item(BaseModel):
             if "inference" in self.data.content:
                 raise ValueError("Choose explain or inference")
             Effect.model_validate(self.data.content["explain"])
+        if self.type == "observation.v1" and "decision" in self.data.content:
+            if "explain" not in self.data.content:
+                raise ValueError("A decision requires an explain observation")
+            Decision.model_validate(self.data.content["decision"])
         if self.type == "question.v1" and "ontology" in self.data.content:
             TripleQuery.model_validate(self.data.content["ontology"])
         encoded = json.dumps(self.model_dump(mode="json"), ensure_ascii=False, allow_nan=False)
