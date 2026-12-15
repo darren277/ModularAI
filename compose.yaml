@@ -116,6 +116,7 @@ services:
   bayesian:
     profiles: [reasoning, decision, simulation]
     image: bayesian-inference:local
+    ports: ["127.0.0.1:${BAYESIAN_PORT:-18084}:8080"]
     pull_policy: never
   reasoner:
     <<: *service
