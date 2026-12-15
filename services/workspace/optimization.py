@@ -57,13 +57,13 @@ def optimize(problem: Problem):
 
 class Bid(BaseModel, extra="forbid"):
     group: int = Field(ge=0, le=7)
-    cost: int = Field(ge=1, le=1000000)
+    cost: int = Field(ge=1, le=2000000)
     gain: float = Field(gt=0, le=4)
 
 
 class Investigation(BaseModel, extra="forbid"):
     budget: int = Field(ge=0, le=10**8)
-    bids: list[Bid] = Field(min_length=1, max_length=32)
+    bids: list[Bid] = Field(min_length=1, max_length=496)
 
 
 @app.post("/investigate")
