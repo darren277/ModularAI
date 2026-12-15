@@ -45,3 +45,9 @@ def query(request: Request):
         matches.append({"object": f.object, "inferred": f.inferred,
                         "supports": f.derived_from if f.inferred else [f.id]})
     return {"query": q, "matches": matches, "status": "supported" if matches else "unknown"}
+
+
+@app.get("/taxonomy")
+def browse(concept: str | None = None):
+    from triple_memory.metacognition import taxonomy
+    return taxonomy(concept)
