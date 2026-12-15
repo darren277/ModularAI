@@ -1,0 +1,7 @@
+image: apache/kafka:3.9.1
+storage: 5Gi
+topics:
+  - modularai.observations.v1
+  - modularai.workspace.candidates.v1
+  - modularai.workspace.selected.v1
+  - modularai.smoke.v1
