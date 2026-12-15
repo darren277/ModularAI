@@ -16,7 +16,7 @@ params = {"bearing failure": (0.05, 0.9), "misalignment": (0.12, 0.7), "imbalanc
 
 
 def api(event=None):
-    path = "/items" if event else f"/workspaces/{ws}/items"
+    path = "/items" if event else f"/workspaces/{ws}/items?limit=200"
     body = json.dumps(event).encode() if event else None
     req = Request("http://localhost:8000" + path, body, {"Content-Type": "application/json"})
     with urlopen(req, timeout=10) as r:
@@ -116,6 +116,64 @@ if "--simulation" in sys.argv:
         recommend(Item.model_validate(prediction))
         assert len(api()) == count
         print(ws, delay, expected, result["expected_net"], flush=True)
+
+if "--routing" in sys.argv:
+    from reasoner import imagine
+    from urllib.error import HTTPError
+
+    action = dict(name="Alignment", cause="misalignment", cost=30)
+    scenario = dict(horizon=24, trials=2000, seed=42, actions=[
+        dict(**action, loss=800, mean_time_to_loss=12, duration=[1, 3],
+             effectiveness=0.9, disruption_per_time=4, delay=1)])
+    direct = dict(budget=100, actions=[dict(**action, if_present=500, if_absent=0)])
+    request = dict(**observation, simulation=dict(budget=100, scenario=scenario))
+    try:
+        submit("observation.v1", dict(**request, executive=dict(
+            mode="adaptive", direct=dict(direct, budget=101))))
+    except HTTPError as error:
+        assert error.code == 422
+    else:
+        raise AssertionError("Accepted mismatched budgets")
+
+    count = len(api())
+    for mode, limit, threshold, alternative, expected, size in [
+        ("adaptive", 1, 0, direct, "stop", 2),
+        ("adaptive", 2, 0, direct, "stop", 3),
+        ("adaptive", 3, 0, None, "simulate", 4),
+        ("adaptive", 3, 0, direct, "optimize", 4),
+        ("adaptive", 4, 1, direct, "optimize", 4),
+        ("adaptive", 4, 0, direct, "simulate_then_optimize", 5),
+        ("shadow", 4, 1, direct, "simulate_then_optimize", 5),
+    ]:
+        policy = dict(mode=mode, max_stages=limit, direct=alternative,
+                      simulation_uncertainty=threshold)
+        key = submit("observation.v1", dict(**request, executive=policy))
+        count += size
+        batch = wait(count)
+        parent = key
+        kinds = ["reflection.v1"]
+        if limit > 1:
+            kinds.append("belief.v1")
+        if expected.startswith("simulate"):
+            kinds.append("prediction.v1")
+        if expected.endswith("optimize"):
+            kinds.append("plan.v1")
+        for kind in kinds:
+            event, = [e for e in batch.values() if e["type"] == kind
+                      and e["data"]["derived_from"][0] == parent]
+            parent = event["id"]
+            if kind in ("reflection.v1", "belief.v1"):
+                audit = event["data"]["content"]["routing"]
+            model = Item.model_validate(event)
+            if kind == "reflection.v1":
+                reason(model)
+            if kind == "belief.v1":
+                imagine(model)
+            recommend(model)
+        assert audit["selected"] == expected and len(api()) == count
+        if mode == "shadow":
+            assert audit["proposed"] == "optimize"
+        print(ws, limit, audit, flush=True)
 
 ws = "missing-" + str(uuid4())
 submit("fact.v1", {"triple": dict(subject="unknown source", predicate="causes", object=effect)})
