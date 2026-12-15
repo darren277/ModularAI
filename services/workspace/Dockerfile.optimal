@@ -1,0 +1,6 @@
+FROM python:3.12-slim
+WORKDIR /app
+RUN pip install --no-cache-dir numpy==2.2.6 pulp==2.9.0 fastapi==0.115.12 pydantic==2.11.7 uvicorn==0.34.3
+COPY optimization.py decision.py ./
+USER 10001
+CMD ["uvicorn","optimization:app","--host","0.0.0.0"]
