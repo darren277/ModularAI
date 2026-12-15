@@ -489,3 +489,82 @@ independent trials. It does not update cause prevalence, timing, payoffs or
 the symbolic facts. A single observed result is noisy and a selected sample
 of interventions can be biased. The demo deliberately uses a weak weight
 of one to show a recommendation change with very few synthetic reports.
+
+## Goals and motivation
+
+A goal directs attention toward new observations in one workspace. Create
+goals through the goals API. Each revision also produces an immutable
+goal.v1 item via the workspace outbox. Posting a raw item does not activate
+a goal. Existing items are never rescored.
+
+For a running simulation stack, rebuild and apply the additive schema:
+
+~~~powershell
+docker compose build api
+docker compose run --rm --no-deps migrate
+docker compose --profile simulation up -d --no-build
+docker compose exec -T api python goal_smoke.py
+~~~
+
+Manual goals work with the base workspace. This example sets an objective
+with two manually reported milestones. Save the returned version for edits.
+
+~~~powershell
+$url = 'http://localhost:18080/workspaces/machine-42/goals'
+$id = [guid]::NewGuid().ToString()
+$goal = @{
+  id = $id
+  title = 'Complete two vibration checks'
+  effect = 'excess vibration'
+  importance = 1.0
+  target = 2
+  deadline = [DateTimeOffset]::UtcNow.AddHours(12).ToString('o')
+}
+$state = Invoke-RestMethod $url -Method Post -ContentType application/json -Body ($goal | ConvertTo-Json)
+$edit = @{version=$state.version; operation='advance'}
+Invoke-RestMethod "$url/$id" -Method Patch -ContentType application/json -Body ($edit | ConvertTo-Json)
+Invoke-RestMethod $url
+~~~
+
+GET returns all goals ranked by current priority. Retry creation with the
+same ID and original fields to retrieve the latest state. PATCH requires
+the current version. Operations are pause, resume, cancel, advance by one
+manual milestone, or reprioritize with an importance between zero and one.
+Stale edits and invalid transitions return 409. Reaching the positive
+integer target (default one) completes the goal. Cancellation and completion
+are terminal. Deadline is optional and must include a time zone.
+
+### How urgency changes attention
+
+For active goals urgency rises linearly from zero to one over the final
+24 hours before the deadline and stays at one when overdue. Without a
+deadline it is zero. Inactive goals have zero priority.
+
+    remaining = (target - progress) / target
+    priority = importance * remaining * (0.75 + 0.25 * urgency)
+    score = min(1, (relevance + salience) / 2 + 0.30 * priority)
+
+When processing observation.v1, only active goals whose effect exactly
+matches data.content.explain.effect compete. The highest priority wins,
+with ascending goal UUID breaking ties. Bonuses never stack. The selection
+threshold remains 0.5. Inspect attention on the workspace item or episode
+trace for the winning revision, base score and actual boost at selection.
+This changes admission, not Kafka processing order or the solver objective.
+
+### Outcome-driven goals
+
+To count successful interventions instead of manual steps, set this field
+on the goal at creation:
+
+~~~json
+{"verified_success":{"action":"Alignment","cause":"misalignment"}}
+~~~
+
+Use learning-enabled simulation observations and the episode outcome API
+described above. Only the winning goal recorded on the observation can
+advance, and it must still be active when the episode closes. The actual
+action and its modeled cause must match and verified_effective must be true.
+The goal revision references the outcome and prior revision. Progress and
+the outcome commit together. Duplicate reports, forecasts and recommendations
+cannot earn additional credit. Paused goals receive no retroactive credit.
+The [live test](services/workspace/goal_smoke.py) uses synthetic outcomes.
