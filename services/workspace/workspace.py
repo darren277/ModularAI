@@ -31,6 +31,7 @@ Unit = Annotated[float, Field(ge=0, le=1, strict=True)]
 
 class LanguageProfile(BaseModel, extra="forbid"):
     entity: Label
+    entity_aliases: list[Label] = Field(default_factory=list, max_length=12)
     aliases: list[Label] = Field(default_factory=list, max_length=12)
     explain: Effect
     actions: list[Action] = Field(min_length=1, max_length=32)
