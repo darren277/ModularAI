@@ -32,7 +32,7 @@ def forecast(ws, root, child_id, bid, remaining):
     attempt = uuid5(report, "attempt:" + bid["id"])
     reflection = uuid5(NAMESPACE_URL, f"modularai:ontology:v1:{ws}:{root['retry_id']}")
     belief = uuid5(NAMESPACE_URL, f"modularai:inference:v1:{ws}:{reflection}")
-    snapshot = dict(strategy=STRATEGY, task="obtain_calibration", effect=root["effect"],
+    snapshot = dict(strategy=bid.get("strategy", STRATEGY), task="obtain_calibration", effect=root["effect"],
                     cause=bid["cause"], provider=bid["provider"], offer=bid["id"],
                     hit_probability=bid["hit_probability"], cost=bid["cost"],
                     expected_bits=bid["gain"], budget_remaining=remaining,
@@ -52,6 +52,10 @@ def advice(review):
         return "respect_goal_state"
     if not review["hit"]:
         return "record_miss"
+    if review["selection"] == "disagreement":
+        return "request_independent_adjudication"
+    if review["selection"] == "unconfirmed":
+        return "seek_independent_verification"
     if review["retry_status"] == "conflict":
         return "request_independent_adjudication"
     if review["selection"] == "deferred":
@@ -96,7 +100,7 @@ def monitor(db, item):
     else:
         return
     rows = db.execute("""
-        SELECT a.attempt_id,a.forecast,a.hit,a.goal_id,a.child_id,a.report_id,fact.status,
+        SELECT a.attempt_id,a.forecast,a.hit,a.goal_id,a.child_id,a.report_id,COALESCE(a.disposition,fact.status),
                root.event->'data'->'content'->>'status',child.event,r.event,b.event,
                old.event->'data'->'content',a.fact_id
     """ + JOIN + " WHERE a.workspace_id=%s AND a.hit IS NOT NULL AND " + clause +
@@ -110,7 +114,7 @@ def monitor(db, item):
         retry = "waiting"
         model_status = None
         refs = [report]
-        if hit:
+        if hit and selection in ("selected", "deferred"):
             refs.append(fact)
         if attributed:
             refs.append(leaf["id"])

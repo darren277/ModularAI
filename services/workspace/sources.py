@@ -9,12 +9,14 @@ from pydantic import BaseModel, Field, model_validator
 
 from composition import Parameters, Probability
 from decision import Label, Amount
+from executive import Regulation
 
 router = APIRouter(prefix="/workspaces/{workspace_id}")
 
 
 class Acquisition(BaseModel, extra="forbid"):
     budget: Amount
+    regulation: Regulation | None = None
     # A source hit reveals a discrete calibration class, a miss reveals nothing.
     hypotheses: dict[Label, Annotated[list[Probability], Field(min_length=2, max_length=16)]] = Field(
         min_length=1, max_length=8)

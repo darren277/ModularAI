@@ -11,9 +11,9 @@ from mcp.client.stdio import stdio_client
 
 import goals
 import hierarchy
+import executive
 from metacognition import forecast
 from composition import Parameters
-from registry import post
 from workspace import Item, connect, store
 
 
@@ -68,39 +68,75 @@ async def run(session, effect, questions, policy, history, root, children, ws):
 
     catalog = await call("discover_sources", {"effect": effect})
     bids = candidates(catalog["offers"], questions, policy, history)
+    control = policy.get("regulation")
+    regulation = executive.Regulation.model_validate(control) if control else None
+    if regulation:
+        with connect() as db:
+            executive.assess(bids, executive.experience(db, ws), regulation)
+    decisions = []
     remaining = policy["budget"]
+    stop_reason = "no_eligible_sources" if not bids else None
     rounds, trials, facts = [], [], []
     available = list(bids)
     while available:
         available = [b for b in available if b["cost"] <= remaining]
         if not available:
+            stop_reason = "budget_exhausted" if not remaining else "no_affordable_source"
             break
-        payload = {"budget": remaining,
-                   "bids": [{k: b[k] for k in ("cost","gain","group")} for b in available]}
-        allocation = await asyncio.to_thread(post, "optimal", "/investigate", payload)
-        chosen = [available[i] for i in allocation["chosen"]]
+        chosen, audit = await asyncio.to_thread(executive.choose, available, remaining, regulation)
+        if audit:
+            decisions.append(audit)
         if not chosen:
+            stop_reason = (audit or {}).get("stop_reason") or "no_allocation"
             break
-        if sum(b["cost"] for b in chosen) > remaining:
-            raise RuntimeError("Allocation exceeds remaining budget")
-        rounds.append({"solver": allocation["solver"], "chosen": [b["id"] for b in chosen],
-                       "expected_bits": sum(b["gain"] for b in chosen)})
-        resolved = set()
-        for bid in chosen:
-            child_id = children[questions[bid["group"]]]
-            attempt = await asyncio.to_thread(forecast, ws, root, child_id, bid, remaining)
-            result = await call("lookup_calibration", {"source_id": bid["id"]})
-            calibration = result["calibration"]
-            remaining -= bid["cost"]
-            trials.append({"attempt_id": attempt, "id": bid["id"], "provider": bid["provider"], "cause": bid["cause"],
-                           "cost": bid["cost"], "hit": calibration is not None})
-            if calibration is not None:
-                params = Parameters.model_validate(calibration)
-                facts.append((bid, params.model_dump()))
-                resolved.add(bid["group"])
-        available = [b for b in available if b not in chosen and b["group"] not in resolved]
-    return {"budget": policy["budget"], "spent": policy["budget"] - remaining,
-            "offers": bids, "rounds": rounds, "trials": trials}, facts
+        by_id = {b["id"]: b for b in available}
+        selected = [key for o in chosen for key in o["ids"]]
+        metric = "regulated_score" if regulation and regulation.mode == "adaptive" else "expected_bits"
+        rounds.append({"solver": "pulp_cbc", "chosen": selected,
+                       metric: sum(o["gain"] for o in chosen)})
+        finished = set()
+        for option in chosen:
+            records = []
+            for key in option["ids"]:
+                bid = by_id[key]
+                child_id = children[questions[bid["group"]]]
+                if regulation and regulation.mode == "adaptive":
+                    bid["strategy"] = "corroborate.v1" if len(option["ids"]) == 2 else "adaptive.v1"
+                attempt = await asyncio.to_thread(forecast, ws, root, child_id, bid, remaining)
+                result = await call("lookup_calibration", {"source_id": key})
+                raw = result["calibration"]
+                calibration = Parameters.model_validate(raw).model_dump() if raw is not None else None
+                remaining -= bid["cost"]
+                trial = {"attempt_id": attempt, "id": key, "provider": bid["provider"],
+                         "cause": bid["cause"], "cost": bid["cost"], "hit": calibration is not None}
+                trials.append(trial)
+                records.append((bid, trial, calibration))
+
+            if any(params is None for _, _, params in records):
+                for _, trial, params in records:
+                    if params is not None:
+                        trial["disposition"] = "unconfirmed"
+                continue
+            finished.add(option["group"])
+            primary, _, params = records[0]
+            if any(other != params for _, _, other in records):
+                for _, trial, _ in records:
+                    trial["disposition"] = "disagreement"
+                continue
+            if len(records) > 1:
+                primary["corroborated_by"] = records[1][0]["id"]
+                records[1][1]["shared_fact"] = primary["id"]
+            facts.append((primary, params))
+        available = [b for b in available if b["id"] not in selected and b["group"] not in finished]
+
+    report = {"budget": policy["budget"], "spent": policy["budget"] - remaining,
+              "offers": bids, "rounds": rounds, "trials": trials}
+    if regulation:
+        if any(t.get("disposition") == "disagreement" for t in trials):
+            stop_reason = "request_independent_adjudication"
+        report["executive"] = {"stop_reason": stop_reason,"policy": regulation.model_dump(), "decisions": decisions,
+                               "unspent": remaining}
+    return report, facts
 
 
 async def lookup(ws, *args):
@@ -160,12 +196,16 @@ def investigate(item):
         store(db, event, publish=True)
         db.execute("INSERT INTO investigations VALUES (%s,%s,%s)", (ws,key,report_id))
         for trial in report["trials"]:
-            db.execute("""UPDATE meta_attempts SET hit=%s WHERE workspace_id=%s AND attempt_id=%s
-                          AND hit IS NULL""", (trial["hit"], ws, trial["attempt_id"]))
+            db.execute("""UPDATE meta_attempts SET hit=%s,disposition=%s,fact_id=%s
+                          WHERE workspace_id=%s AND attempt_id=%s
+                          AND hit IS NULL""", (trial["hit"], trial.get("disposition"),
+                          uuid5(report_id, trial.get("shared_fact", trial["id"])), ws, trial["attempt_id"]))
         for bid, params in facts:
             content = {"triple": {"subject": bid["cause"], "predicate": "causes",
                                   "object": root["effect"]}, "noisy_or": params,
                        "source_id": bid["id"], "provider": bid["provider"]}
+            if "corroborated_by" in bid:
+                content["corroborated_by"] = bid["corroborated_by"]
             fact = Item(id=uuid5(report_id, bid["id"]), workspace_id=ws, source="acquisition",
                         type="fact.v1", data={"content": content, "derived_from": [report_id]})
             store(db, fact, publish=True)
