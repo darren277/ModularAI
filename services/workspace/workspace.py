@@ -134,9 +134,9 @@ def submit(item: Item):
 def items(workspace_id: str, limit: int = Query(50, ge=1, le=200)):
     with connect() as db:
         rows = db.execute("""
-            SELECT event,status,score,created_at FROM items WHERE workspace_id=%s
+            SELECT event,status,score,created_at,attention FROM items WHERE workspace_id=%s
             ORDER BY created_at DESC,id LIMIT %s""", (workspace_id, limit))
-        return [dict(event=e, status=s, score=p, created_at=t) for e,s,p,t in rows]
+        return [dict(event=e, status=s, score=p, created_at=t, attention=a) for e,s,p,t,a in rows]
 
 
 if __name__ == "__main__":
