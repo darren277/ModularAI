@@ -82,3 +82,4 @@ CREATE TABLE IF NOT EXISTS meta_attempts (
     FOREIGN KEY(workspace_id,child_id) REFERENCES goals(workspace_id,goal_id)
 );
 CREATE INDEX IF NOT EXISTS meta_by_goal ON meta_attempts(workspace_id,goal_id);
+ALTER TABLE meta_attempts ADD COLUMN IF NOT EXISTS disposition text;
