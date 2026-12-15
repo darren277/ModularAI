@@ -4,6 +4,7 @@ from uuid import UUID, NAMESPACE_URL, uuid5
 from fastapi import HTTPException, Query
 from pydantic import BaseModel, Field, StrictBool
 
+from goals import credit
 from decision import Label
 from workspace import Item, Conflict, connect, store
 
@@ -70,6 +71,7 @@ def record(db, ws, key, report):
           report.action, report.verified_effective)).rowcount
     if not inserted:
         raise Conflict()
+    credit(db, ws, refs[1], report, option["cause"] if option else None)
     return event.model_dump(mode="json")
 
 
