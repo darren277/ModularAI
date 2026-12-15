@@ -62,3 +62,23 @@ CREATE TABLE IF NOT EXISTS investigations (
     FOREIGN KEY(workspace_id,goal_id) REFERENCES goals(workspace_id,goal_id),
     FOREIGN KEY(workspace_id,report_id) REFERENCES items(workspace_id,id)
 );
+
+-- One prospective forecast per logical acquisition attempt.
+CREATE TABLE IF NOT EXISTS meta_attempts (
+    workspace_id text NOT NULL,
+    attempt_id uuid NOT NULL,
+    goal_id uuid NOT NULL,
+    child_id uuid NOT NULL,
+    report_id uuid NOT NULL,
+    fact_id uuid NOT NULL,
+    reflection_id uuid NOT NULL,
+    belief_id uuid NOT NULL,
+    forecast jsonb NOT NULL,
+    forecast_at timestamptz NOT NULL DEFAULT clock_timestamp(),
+    hit boolean,
+    review_id uuid,
+    PRIMARY KEY(workspace_id,attempt_id),
+    FOREIGN KEY(workspace_id,goal_id) REFERENCES goals(workspace_id,goal_id),
+    FOREIGN KEY(workspace_id,child_id) REFERENCES goals(workspace_id,goal_id)
+);
+CREATE INDEX IF NOT EXISTS meta_by_goal ON meta_attempts(workspace_id,goal_id);
