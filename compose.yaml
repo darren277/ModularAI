@@ -22,6 +22,17 @@ services:
       worker: {condition: service_started}
       simulator: {condition: service_started}
     restart: on-failure
+  acquisition-worker:
+    <<: *service
+    image: modularai-acquisition:local
+    build:
+      context: services/workspace
+      dockerfile: Dockerfile.acquisition
+    profiles: [decision, simulation]
+    depends_on:
+      worker: {condition: service_started}
+      optimal: {condition: service_started}
+    restart: on-failure
   optimal:
     profiles: [decision, simulation]
     build:
