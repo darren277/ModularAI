@@ -1,11 +1,13 @@
-"""Run inside linguistic with a cycle_smoke workspace as the argument."""
+"""Run inside linguistic. With no argument create a fresh integrated demo."""
+from runpy import run_path
+from time import sleep
 from concurrent.futures import ThreadPoolExecutor
 from sys import argv
 from urllib.error import HTTPError
 from uuid import uuid4
 from app import Request, read, workspace, json
 
-ws = argv[1]
+ws = argv[1] if len(argv) > 1 else run_path("cycle_smoke.py")["demo"]
 cid = str(uuid4())
 root = f"/workspaces/{ws}"
 state = root + "/conversations/" + cid
@@ -70,3 +72,59 @@ assert call(missing)["status"] == "needs_clarification"
 reply = call(question("$50"), "comprehend")
 assert reply["inherited"]["entity"] == missing["request_id"] and not reply["hypothetical"]
 print("Conversation checks passed", state)
+
+if len(argv) > 1:
+    # Keep existing demo profiles intact when given a workspace.
+    raise SystemExit(0)
+
+# A second machine shares the calibrated effect. No extra service or model.
+profile = workspace(root + "/language-profiles")[0]["profile"]
+other = dict(profile, entity="Machine 43", entity_aliases=["Press B"])
+profile_id = str(uuid4())
+workspace("/items", dict(workspace_id=ws, id=profile_id, source="demo", type="constraint.v1",
+                         data={"content": {"language_profile": other}}))
+for _ in range(80):
+    if len(workspace(root + "/language-profiles")) == 2:
+        break
+    sleep(.25)
+else:
+    raise AssertionError("Second profile was not selected")
+
+origin = call(question("$100"))
+assert origin["status"] == "answered"
+fix = question("Actually, I meant $50.")
+corrected = call(fix)
+assert corrected["corrects"] == origin["observation"]["id"] and not corrected["hypothetical"]
+assert corrected["incident_id"] == origin["incident_id"] and "65.77" in corrected["explanation"]
+assert corrected["plan_id"] != origin["plan_id"]
+pointer = call(question("I meant Machine 43"), "comprehend")
+assert pointer["status"] == "needs_clarification" and "budget" in pointer["question"]
+items = workspace(root + "/items")
+switch = question("What about Press B?")
+assert call(switch)["status"] == "needs_clarification"
+assert call(question("$50"))["status"] == "needs_clarification"
+condition = question("Excessive vibration")
+assert "budget" in call(condition)["question"]
+assert workspace(root + "/items") == items
+other_plan = call(question("$100"))
+assert other_plan["status"] == "answered" and other_plan["inherited"]["entity"] == switch["request_id"]
+assert other_plan["inherited"]["effect"] == condition["request_id"]
+assert other_plan["incident_id"] != origin["incident_id"]
+assert other_plan["observation"]["data"]["content"]["entity"] == "Machine 43"
+assert call(question(history))["incidents"] == 1
+items = workspace(root + "/items")
+back = call(question("Back to Machine 42"))
+assert back["status"] == "focused" and back["incident_id"] == origin["incident_id"]
+assert call(question("What about the other machine?"))["entity"] == "Machine 43"
+assert call(fix) == corrected
+assert len(call(question("Back to excess vibration"))["choices"]) == 2
+assert call(question("$50"))["status"] == "needs_clarification"
+assert call(question("Machine 42"))["incident_id"] == origin["incident_id"]
+ambiguous = call(question("Machine 42 or Machine 43 is vibrating excessively"))
+assert len(ambiguous["choices"]) == 2
+for unclear in ("it", "$50", history):
+    assert call(question(unclear))["status"] == "needs_clarification"
+assert "budget" in call(question("Machine 42"))["question"]
+assert call(question("$50"), "comprehend")["observation"]["data"]["content"]["entity"] == "Machine 42"
+assert workspace(root + "/items") == items
+print("Integrated attention checks passed", state, flush=True)
