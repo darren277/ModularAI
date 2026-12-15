@@ -144,3 +144,11 @@ The semantic smoke workspace intentionally ends with ambiguous profiles.
 See [architecture status](architecture-status.md) and [metacognition](metacognition.md)
 for other open areas, including procedural memory, broader planning and
 strategy evaluation. The Kubernetes chart currently covers Kafka.
+
+### Trial entry points
+
+Run python chat.py from ModularAI. The default workspace contains Machine 42
+and Press B on the local volumes. See README for commands. The sibling
+PycharmProjects/local_mcp_server registers three tools in main.py from
+tools/modular_ai.py. Live FastMCP dispatch passed for all three services.
+Collect examples of unexpected human phrasing before broadening the grammar.

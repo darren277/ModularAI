@@ -1070,3 +1070,18 @@ retains one previous topic. “Back to Machine 42” can return focused without
 creating a plan. “Actually, I meant $50” links a new observation to the one
 it corrects. Switching machines requires a fresh budget. Resolve competing
 references by naming one of the offered machines or conditions.
+
+### Terminal chat
+
+Run `python chat.py` from ModularAI on the Windows host. This uses only
+Python's standard library and the existing demo workspace. For new volumes
+run the integrated trial first, then pass its workspace as `--workspace ID`.
+Use `--conversation ID` to resume. The terminal prints the conversation ID.
+Try “Machine 42 is shaking. We have $100. What should we investigate first?”
+then “Actually, I meant $50.” Use /details for the last request and response,
+/retry to repeat the same request, /new to switch conversations and /quit
+to exit. Each submitted turn is durable. Workspace history spans conversations.
+
+The sibling local_mcp_server exposes modularai_ask, bayesian_inference and
+forward_simulation. Julia now binds to loopback port 18084 (BAYESIAN_PORT)
+for direct host calls. The chat client still uses the language API on 18082.

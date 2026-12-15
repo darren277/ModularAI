@@ -15,6 +15,7 @@ system remembers when two machines compete for attention.
 | Semantic grounding, ontology, Julia inference, optimization and cited explanation | cycle_smoke.py and conversation_smoke.py | Passed |
 | Replan, history, deferral report, isolation, conflict detection and replay | conversation_smoke.py | Passed |
 | Corrections, explicit topic switches, return to a recent incident and ambiguous choices | conversation_smoke.py with no arguments | Passed |
+| Terminal chat and live FastMCP calls | chat.py and local_mcp_server/tools/modular_ai.py | Passed |
 | Run a human-led conversation with unfamiliar wording and inspect the traces | Record the first failed turn and its request ID | Next |
 | Exercise the simulation and learning path separately using eligible verified outcomes | episode_smoke.py changed Alignment to Balance after one synthetic verified failure | Passed |
 
@@ -37,6 +38,10 @@ request_id UUID for each turn. Try a $100 Machine 42 shaking investigation,
 “$100”, “Back to Machine 42”, then “Have we encountered this problem before?”
 
 ### Manual trial in PowerShell
+
+Run `python chat.py` from ModularAI for interactive input. Type /details
+to inspect the request and response. The example below also works without
+the terminal client.
 
 The workspace below already has both profiles on the local Docker volumes.
 Keep this shell open to retain the conversation ID. Each call writes a
