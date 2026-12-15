@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Annotated, Literal
 from uuid import UUID
 
-from decision import Decision, Simulation
+from decision import Decision, Simulation, Label, Action
 from composition import Effect, Parameters
 from triples import Query as TripleQuery, Assertion
 from registry import PROVIDERS, discover
@@ -27,6 +27,13 @@ CANDIDATES = "modularai.workspace.candidates.v1"
 SELECTED = "modularai.workspace.selected.v1"
 OBSERVATIONS = "modularai.observations.v1"
 Unit = Annotated[float, Field(ge=0, le=1, strict=True)]
+
+
+class LanguageProfile(BaseModel, extra="forbid"):
+    entity: Label
+    aliases: list[Label] = Field(default_factory=list, max_length=12)
+    explain: Effect
+    actions: list[Action] = Field(min_length=1, max_length=32)
 
 
 class Data(BaseModel):
@@ -51,6 +58,9 @@ class Item(BaseModel):
 
     @model_validator(mode="after")
     def check_storage(self):
+        if self.type == "constraint.v1" and "language_profile" in self.data.content:
+            profile = LanguageProfile.model_validate(self.data.content["language_profile"])
+            Decision(budget=0, actions=profile.actions)
         if self.type == "fact.v1" and "triple" in self.data.content:
             triple = self.data.content["triple"]
             if not isinstance(triple, dict) or "id" in triple:
@@ -147,6 +157,31 @@ def submit(item: Item):
             return {"id": item.id, "status": store(db, item, publish=True)}
     except Conflict:
         raise HTTPException(409, "ID already used for different content")
+
+
+@app.get("/workspaces/{workspace_id}/language-profiles")
+def language_profiles(workspace_id: str):
+    with connect() as db:
+        rows = db.execute("""
+            SELECT id,event->'data'->'content'->'language_profile' FROM items
+            WHERE workspace_id=%s AND status='selected' AND event->>'type'='constraint.v1'
+              AND event->'data'->'content' ? 'language_profile'
+            ORDER BY id LIMIT 33
+        """, (workspace_id,)).fetchall()
+        if len(rows) > 32:
+            raise HTTPException(409, "Too many language profiles")
+        return [dict(id=key, profile=LanguageProfile.model_validate(profile))
+                for key, profile in rows]
+
+
+@app.get("/workspaces/{workspace_id}/items/{item_id}")
+def item_by_id(workspace_id: str, item_id: UUID):
+    with connect() as db:
+        row = db.execute("SELECT event,status FROM items WHERE workspace_id=%s AND id=%s",
+                         (workspace_id, item_id)).fetchone()
+    if not row:
+        raise HTTPException(404, "Item not found")
+    return dict(event=row[0], status=row[1])
 
 
 @app.get("/workspaces/{workspace_id}/items")
