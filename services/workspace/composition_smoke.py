@@ -88,6 +88,35 @@ if "--decision" in sys.argv:
         assert len(api()) == count
         print(ws, budget, expected, decision["expected_net"], flush=True)
 
+if "--simulation" in sys.argv:
+    from reasoner import imagine
+    baseline = len(api())
+    for i, (delay, expected) in enumerate([(1, "Alignment"), (22, "Balance")], 1):
+        common = dict(loss=800, mean_time_to_loss=12, duration=[1, 3],
+                      effectiveness=0.9, disruption_per_time=4, cost=30)
+        scenario = dict(horizon=24, trials=2000, seed=42, actions=[
+            dict(**common, name="Alignment", cause="misalignment", delay=delay),
+            dict(**common, name="Balance", cause="imbalance", delay=1)])
+        key = submit("observation.v1", {**observation, "simulation": dict(budget=100, scenario=scenario)})
+        count = baseline + 5*i
+        batch = wait(count)
+        plan, = [e for e in batch.values() if e["type"] == "plan.v1" and key in e["data"]["derived_from"]]
+        prediction = batch[plan["data"]["derived_from"][0]]
+        assert prediction["type"] == "prediction.v1" and prediction["source"] == "forward_simulation"
+        parent = batch[prediction["data"]["derived_from"][0]]
+        assert parent["data"]["content"]["result"]["posterior"] == posterior
+        result = plan["data"]["content"]["decision"]
+        assert result["recommendation"] == expected
+        for opt in prediction["data"]["content"]["simulation"]["estimates"]:
+            if opt["name"] == expected:
+                p = posterior[opt["cause"]]["true"]
+                net = p * opt["if_present"] + (1-p) * opt["if_absent"] - opt["cost"]
+                assert abs(result["expected_net"] - net) < 1e-6
+        imagine(Item.model_validate(parent))
+        recommend(Item.model_validate(prediction))
+        assert len(api()) == count
+        print(ws, delay, expected, result["expected_net"], flush=True)
+
 ws = "missing-" + str(uuid4())
 submit("fact.v1", {"triple": dict(subject="unknown source", predicate="causes", object=effect)})
 wait(1)

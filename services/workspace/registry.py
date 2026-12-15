@@ -5,6 +5,7 @@ from urllib.request import Request, urlopen
 
 PROVIDERS = {
     "bayesian": os.getenv("BAYESIAN_URL", "http://bayesian:8080"),
+    "forward_simulation": os.getenv("SIMULATION_URL", "http://simulator:8000"),
     "optimal": os.getenv("OPTIMAL_URL", "http://optimal:8000"),
     "ontological_memory": os.getenv("ONTOLOGY_URL", "http://ontology:8000"),
 }

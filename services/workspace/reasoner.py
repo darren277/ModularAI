@@ -123,13 +123,10 @@ def selected_parent(db, item):
     return Item.model_validate(row[0]) if row else None
 
 
-def recommend(item):
+def origin(item):
     if item.type != "belief.v1" or item.source != "bayesian" or "ranking" not in item.data.content:
         return
     ws = item.workspace_id
-    plan_id = pending(item, "decision")
-    if plan_id is None:
-        return
     # Follow the immutable chain, never the most recent observation in the workspace.
     with connect() as db:
         reflection = selected_parent(db, item)
@@ -141,8 +138,60 @@ def recommend(item):
     if (item.id != uuid5(NAMESPACE_URL, f"modularai:inference:v1:{ws}:{reflection.id}") or
             reflection.id != uuid5(NAMESPACE_URL, f"modularai:ontology:v1:{ws}:{observation.id}")):
         return
-    decision = observation.data.content.get("decision")
-    if decision is None:
+    return observation
+
+
+def imagine(item):
+    observation = origin(item)
+    if not observation or "simulation" not in observation.data.content:
+        return
+    key = pending(item, "simulation")
+    if key is None:
+        return
+    scenario = observation.data.content["simulation"]["scenario"]
+    provider = "forward_simulation"
+    if "intervention.v1" not in discover(provider)["models"]:
+        raise ValueError("Simulation unavailable")
+    try:
+        output = post(provider, "/simulate", scenario)
+        kind = "prediction.v1"
+    except HTTPError as error:
+        if error.code != 422:
+            raise
+        output = {"status": "invalid_scenario", "detail": "Check POST /simulate schema"}
+        kind = "reflection.v1"
+    prediction = Item(id=key, workspace_id=item.workspace_id, source=provider, type=kind,
+                      data={"derived_from": [item.id, observation.id],
+                            "content": {"simulation": output}})
+    with connect() as db:
+        store(db, prediction, publish=True)
+
+
+def recommend(event):
+    simulated = event.type == "prediction.v1" and event.source == "forward_simulation"
+    if simulated:
+        with connect() as db:
+            item = selected_parent(db, event)
+        if not item or event.id != uuid5(NAMESPACE_URL, f"modularai:simulation:v1:{event.workspace_id}:{item.id}"):
+            return
+    else:
+        item = event
+    observation = origin(item)
+    if not observation:
+        return
+    ws = item.workspace_id
+    plan_id = pending(event, "decision")
+    if plan_id is None:
+        return
+    content = observation.data.content
+    if simulated and "simulation" in content:
+        fields = ("name", "cause", "cost", "if_present", "if_absent")
+        estimates = event.data.content["simulation"]["estimates"]
+        decision = {"budget": content["simulation"]["budget"],
+                    "actions": [{k: row[k] for k in fields} for row in estimates]}
+    elif not simulated and "decision" in content:
+        decision = content["decision"]
+    else:
         return
     if "expected_utility" not in discover("optimal")["models"]:
         raise ValueError("Expected utility unavailable")
@@ -150,7 +199,7 @@ def recommend(item):
     probabilities = {name: values["true"] for name, values in posterior.items()}
     result = post("optimal", "/decide", {**decision, "probabilities": probabilities})
     plan = Item(id=plan_id, workspace_id=ws, source="optimal", type="plan.v1",
-                data={"derived_from": [item.id, observation.id],
+                data={"derived_from": [event.id, observation.id],
                       "content": {"decision": result, "effect": item.data.content["effect"]}})
     with connect() as db:
         store(db, plan, publish=True)
@@ -158,6 +207,7 @@ def recommend(item):
 
 def main():
     handlers = {"memory": (recall, "workspace-memory-v1"),
+                "simulation": (imagine, "workspace-simulation-v1"),
                 "decision": (recommend, "workspace-decision-v1"),
                 "inference": (reason, "workspace-inference-v1")}
     handler, group = handlers[sys.argv[1] if len(sys.argv) > 1 else "inference"]
