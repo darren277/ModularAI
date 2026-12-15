@@ -1,4 +1,5 @@
 """Translate selected observations into attributable workspace beliefs."""
+import routing
 import logging
 import os
 import signal
@@ -43,6 +44,8 @@ def reason(item):
         parent = item.data.derived_from[0]
         if item.id != uuid5(NAMESPACE_URL, f"modularai:ontology:v1:{item.workspace_id}:{parent}"):
             return
+        if "routing" in content and content["routing"]["selected"] != "infer":
+            return
         request = network(plan)
     elif item.type == "observation.v1" and "inference" in content:
         request = content["inference"]
@@ -66,6 +69,10 @@ def reason(item):
 
     output = {"model_type": request["model_type"], "result": result}
     if composed:
+        if "routing" in content:
+            with connect() as db:
+                observation = selected_parent(db, item)
+            output["routing"] = routing.evaluate(observation.data.content, posterior)
         output["effect"] = plan["effect"]
         output["ranking"] = sorted(posterior, key=lambda name: (-posterior[name]["true"], name))
     belief = Item(id=result_id, workspace_id=ws, source=provider, type="belief.v1",
@@ -106,6 +113,8 @@ def recall(item):
     if explain:
         plan = prepare(content["explain"], result, rows)
         output["noisy_or"] = plan
+        if "executive" in content:
+            output["routing"] = routing.symbolic(content, plan, item.source == "goals.retry")
         for params in plan["causes"].values():
             supports.update(dict.fromkeys(params["sources"]))
     answer = Item(id=result_id, workspace_id=item.workspace_id, source=provider,
@@ -145,6 +154,9 @@ def origin(item):
 def imagine(item):
     observation = origin(item)
     if not observation or "simulation" not in observation.data.content:
+        return
+    route = item.data.content.get("routing")
+    if route and route["selected"] not in ("simulate", "simulate_then_optimize"):
         return
     key = pending(item, "simulation")
     if key is None:
@@ -188,6 +200,9 @@ def recommend(event):
     if plan_id is None:
         return
     content = observation.data.content
+    route = item.data.content.get("routing")
+    if route and route["selected"] != ("simulate_then_optimize" if simulated else "optimize"):
+        return
     if simulated and "simulation" in content:
         fields = ("name", "cause", "cost", "if_present", "if_absent")
         estimates = event.data.content["simulation"]["estimates"]
@@ -195,6 +210,8 @@ def recommend(event):
                     "actions": [{k: row[k] for k in fields} for row in estimates]}
     elif not simulated and "decision" in content:
         decision = content["decision"]
+    elif route and not simulated and content["executive"].get("direct"):
+        decision = content["executive"]["direct"]
     else:
         return
     if "expected_utility" not in discover("optimal")["models"]:

@@ -1,3 +1,4 @@
+import routing
 import metacognition
 import sources
 import goals
@@ -77,6 +78,8 @@ class Item(BaseModel):
             sources.Acquisition.model_validate(self.data.content["acquisition"])
         if self.type == "question.v1" and "ontology" in self.data.content:
             TripleQuery.model_validate(self.data.content["ontology"])
+        if self.type == "observation.v1" and "executive" in self.data.content:
+            routing.validate(self.data.content)
         encoded = json.dumps(self.model_dump(mode="json"), ensure_ascii=False, allow_nan=False)
         if len(encoded.encode()) > 524288 or "\\u0000" in encoded:
             raise ValueError("Item exceeds 512 KiB or contains a null character")

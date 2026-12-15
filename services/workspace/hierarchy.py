@@ -122,6 +122,9 @@ def reconcile(db, ws, root):
 def generate(db, item):
     """Translate a selected, attributable knowledge gap into required evidence."""
     ws = item.workspace_id
+    route = item.data.content.get("routing")
+    if isinstance(route, dict) and route.get("selected") == "stop":
+        return
     plan = item.data.content.get("noisy_or")
     if not isinstance(plan, dict) or not item.data.derived_from:
         return
