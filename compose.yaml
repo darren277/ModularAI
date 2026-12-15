@@ -9,9 +9,28 @@ x-service: &service
   depends_on:
     migrate: {condition: service_completed_successfully}
 services:
+  optimal:
+    profiles: [decision]
+    build:
+      context: services/workspace
+      dockerfile: Dockerfile.optimal
+    volumes:
+      - type: bind
+        source: ${OPTIMAL_DIR:-../optimal}/chalicelib
+        target: /app/chalicelib
+        read_only: true
+        bind: {create_host_path: false}
+  decision-worker:
+    <<: *service
+    profiles: [decision]
+    command: ["python", "reasoner.py", "decision"]
+    depends_on:
+      worker: {condition: service_started}
+      optimal: {condition: service_started}
+    restart: on-failure
   ontology:
     image: modularai-workspace:local
-    profiles: [memory]
+    profiles: [memory, decision]
     command: ["uvicorn", "ontology:app", "--host", "0.0.0.0"]
     volumes:
       - type: bind
@@ -21,19 +40,19 @@ services:
         bind: {create_host_path: false}
   memory-worker:
     <<: *service
-    profiles: [memory]
+    profiles: [memory, decision]
     command: ["python", "reasoner.py", "memory"]
     depends_on:
       worker: {condition: service_started}
       ontology: {condition: service_started}
     restart: on-failure
   bayesian:
-    profiles: [reasoning]
+    profiles: [reasoning, decision]
     image: bayesian-inference:local
     pull_policy: never
   reasoner:
     <<: *service
-    profiles: [reasoning]
+    profiles: [reasoning, decision]
     command: ["python", "reasoner.py"]
     depends_on:
       worker: {condition: service_started}
