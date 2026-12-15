@@ -47,3 +47,18 @@ CREATE TABLE IF NOT EXISTS goals (
 );
 CREATE INDEX IF NOT EXISTS goal_effect ON goals(workspace_id, effect);
 ALTER TABLE items ADD COLUMN IF NOT EXISTS attention jsonb;
+
+CREATE TABLE IF NOT EXISTS evidence_sources (
+    workspace_id text NOT NULL,
+    id uuid NOT NULL,
+    offer jsonb NOT NULL,
+    PRIMARY KEY(workspace_id,id)
+);
+CREATE TABLE IF NOT EXISTS investigations (
+    workspace_id text NOT NULL,
+    goal_id uuid NOT NULL,
+    report_id uuid NOT NULL,
+    PRIMARY KEY(workspace_id,goal_id),
+    FOREIGN KEY(workspace_id,goal_id) REFERENCES goals(workspace_id,goal_id),
+    FOREIGN KEY(workspace_id,report_id) REFERENCES items(workspace_id,id)
+);
