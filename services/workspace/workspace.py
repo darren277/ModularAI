@@ -4,6 +4,7 @@ from pathlib import Path
 from typing import Annotated, Literal
 from uuid import UUID
 
+from composition import Effect, Parameters
 from triples import Query as TripleQuery, Assertion
 from registry import PROVIDERS, discover
 
@@ -46,6 +47,14 @@ class Item(BaseModel):
             if not isinstance(triple, dict) or "id" in triple:
                 raise ValueError("Expected a triple without an embedded ID")
             Assertion(id=self.id, **triple)
+            if "noisy_or" in self.data.content:
+                if triple["predicate"] not in ("causes", "caused_by"):
+                    raise ValueError("noisy_or requires causes or caused_by")
+                Parameters.model_validate(self.data.content["noisy_or"])
+        if self.type == "observation.v1" and "explain" in self.data.content:
+            if "inference" in self.data.content:
+                raise ValueError("Choose explain or inference")
+            Effect.model_validate(self.data.content["explain"])
         if self.type == "question.v1" and "ontology" in self.data.content:
             TripleQuery.model_validate(self.data.content["ontology"])
         encoded = json.dumps(self.model_dump(mode="json"), ensure_ascii=False, allow_nan=False)

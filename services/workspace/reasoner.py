@@ -9,6 +9,7 @@ from uuid import NAMESPACE_URL, uuid5
 
 from confluent_kafka import Consumer, KafkaException
 
+from composition import network, prepare
 from registry import invoke, discover, post
 from workspace import SELECTED, Conflict, Item, connect, store
 
@@ -30,8 +31,21 @@ def pending(item, operation):
 
 
 def reason(item):
-    request = item.data.content.get("inference")
-    if item.type != "observation.v1" or request is None:
+    content = item.data.content
+    composed = item.type == "reflection.v1" and item.source == "ontological_memory"
+    if composed:
+        plan = content.get("noisy_or")
+        if not isinstance(plan, dict) or plan.get("status") != "ready":
+            return
+        if not item.data.derived_from:
+            return
+        parent = item.data.derived_from[0]
+        if item.id != uuid5(NAMESPACE_URL, f"modularai:ontology:v1:{item.workspace_id}:{parent}"):
+            return
+        request = network(plan)
+    elif item.type == "observation.v1" and "inference" in content:
+        request = content["inference"]
+    else:
         return
     if not isinstance(request, dict):
         raise ValueError("Expected inference object")
@@ -49,26 +63,33 @@ def reason(item):
     elif len(posterior) == 1:
         probability = next(iter(posterior.values()))["true"]
 
+    output = {"model_type": request["model_type"], "result": result}
+    if composed:
+        output["effect"] = plan["effect"]
+        output["ranking"] = sorted(posterior, key=lambda name: (-posterior[name]["true"], name))
     belief = Item(id=result_id, workspace_id=ws, source=provider, type="belief.v1",
                   data={"derived_from": [item.id], "probability": probability,
-                        "content": {"model_type": request["model_type"], "result": result}})
+                        "content": output})
     with connect() as db:
         store(db, belief, publish=True)
 
 
 def recall(item):
-    if item.type != "question.v1" or "ontology" not in item.data.content:
+    content = item.data.content
+    explain = item.type == "observation.v1" and "explain" in content
+    if not explain and (item.type != "question.v1" or "ontology" not in content):
         return
     result_id = pending(item, "ontology")
     if result_id is None:
         return
     provider = "ontological_memory"
-    query = item.data.content["ontology"]
+    query = ({"subject": content["explain"]["effect"], "predicate": "caused_by"}
+             if explain else content["ontology"])
     info = discover(provider)
     limit = info["max_facts"]
     with connect() as db:
         rows = db.execute("""
-            SELECT id,event->'data'->'content'->'triple' FROM items
+            SELECT id,event->'data'->'content'->'triple',event->'data'->'content'->'noisy_or' FROM items
             WHERE workspace_id=%s AND status='selected' AND event->>'type'='fact.v1'
               AND event->'data'->'content' ? 'triple'
             ORDER BY created_at,id LIMIT %s""", (item.workspace_id, limit + 1)).fetchall()
@@ -77,11 +98,17 @@ def recall(item):
     elif query["predicate"] not in info["predicates"]:
         result = {"query": query, "status": "unsupported_predicate", "matches": []}
     else:
-        facts = [dict(triple, id=str(key)) for key, triple in rows]
+        facts = [dict(triple, id=str(key)) for key, triple, _ in rows]
         result = post(provider, "/query", {"query": query, "facts": facts})
     supports = dict.fromkeys(ref for match in result["matches"] for ref in match["supports"])
+    output = {"ontology": result}
+    if explain:
+        plan = prepare(content["explain"], result, rows)
+        output["noisy_or"] = plan
+        for params in plan["causes"].values():
+            supports.update(dict.fromkeys(params["sources"]))
     answer = Item(id=result_id, workspace_id=item.workspace_id, source=provider,
-                  type="reflection.v1", data={"content": {"ontology": result},
+                  type="reflection.v1", data={"content": output,
                                                "derived_from": [item.id, *supports]})
     with connect() as db:
         store(db, answer, publish=True)
