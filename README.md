@@ -1054,3 +1054,19 @@ deferral report.
 $demo = 'language-ecb31d13-341e-4ea2-bcad-5a11509f641f'
 Get-Content -Raw conversation_smoke.py | docker compose --profile language exec -T linguistic python - $demo
 ~~~
+
+### First integrated trial
+
+See the [progress tracker and manual trial](docs/architecture-status.md).
+Run the full dialogue check from ModularAI with the local services running.
+
+~~~powershell
+Get-Content -Raw conversation_smoke.py | docker compose --profile language exec -T linguistic python -
+~~~
+
+With no workspace argument the test seeds a fresh synthetic workspace,
+runs the original decision cycle and adds a second machine. The resolver
+retains one previous topic. “Back to Machine 42” can return focused without
+creating a plan. “Actually, I meant $50” links a new observation to the one
+it corrects. Switching machines requires a fresh budget. Resolve competing
+references by naming one of the offered machines or conditions.
