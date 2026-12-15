@@ -652,3 +652,88 @@ docker compose exec -T api python hierarchy_smoke.py
 The [test](services/workspace/hierarchy_smoke.py) covers automatic discovery,
 evidence filtering, a paused branch, recovery through Julia, replay,
 cancellation, workspace isolation and three-level manual decomposition.
+
+## Active information acquisition
+
+The decision and simulation profiles include a Kafka consumer that uses a
+local stdio MCP server to discover and query a workspace-specific catalog.
+On an existing simulation deployment run:
+
+~~~powershell
+docker compose --profile simulation build api optimal acquisition-worker
+docker compose run --rm --no-deps migrate
+docker compose --profile simulation up -d --no-build
+docker compose exec -T api python acquisition_smoke.py
+~~~
+
+### Minimal example
+
+Register a local evidence record with POST /workspaces/pump-demo/sources.
+These are illustrative inputs. Only register trusted, reviewed calibrations.
+A null calibration represents a lookup that returns no data. The metadata
+endpoint GET /workspaces/pump-demo/sources omits the calibration.
+
+~~~json
+{
+  "id":"16dec53c-9d7c-4cfb-97df-c52ed33cbe8a",
+  "provider":"maintenance archive",
+  "effect":"vibration",
+  "cause":"imbalance",
+  "cost":2,
+  "calibration":{"prior":0.08,"strength":0.6}
+}
+~~~
+
+Send an observation to POST /items. Use a new workspace with no existing
+calibration for this example. Omit acquisition to keep manual evidence
+collection. The investigation budget is separate from the action budget.
+
+~~~json
+{
+  "id":"a381bbb7-3f1d-4edc-9126-fcc7999b29be",
+  "workspace_id":"pump-demo",
+  "source":"demo",
+  "type":"observation.v1",
+  "data":{"content":{
+    "explain":{"effect":"vibration","leak":0.02},
+    "acquisition":{"budget":3,"hypotheses":{"*":[0.5,0.5]}}
+  }}
+}
+~~~
+
+Inspect GET /workspaces/pump-demo/investigations for the latest 100
+reports and GET /workspaces/pump-demo/items for acquired facts, the goal
+revisions and the resulting belief. A report marked retrieved means all
+requested records were found. Workspace selection and subsequent reasoning
+are asynchronous. Unresolved goals can still receive facts manually.
+
+### Planning assumptions
+
+Each hypotheses entry is a probability distribution over mutually exclusive
+calibration alternatives for one cause. Use exact cause names or the
+fallback key "*". These weights describe uncertainty about the calibration,
+not the probability of the fault. A lookup is assumed to resolve the whole
+question on a hit and provide zero information on a miss. For each offer:
+
+    entropy_bits = -sum(p * log2(p))
+    hit_probability = (1 + previous hits) / (2 + hits + misses)
+    expected_gain_bits = entropy_bits * hit_probability
+
+The hit rate uses a Beta(1,1) prior per provider within a workspace.
+Distinct previously attempted immutable records count once. This measures
+availability, not correctness. Only causes with positive specified entropy
+are eligible. The unknown-cause goal needs a single calibrated cause.
+
+PuLP/CBC maximizes the sum of expected gains under the remaining budget,
+with at most one lookup per unresolved child per round. Misses consume
+budget and can trigger another round on untried sources. A successful
+lookup creates an attributable fact through the usual workspace pipeline.
+The original evidence goal still governs completion and its single retry.
+
+The current catalog is local and read-only during acquisition. Costs are
+modeled units. No external paid tools run. Offers are immutable by ID,
+limited to 32 per effect per workspace. Register sources before the
+observation. Each goal has one persisted investigation, including if
+nothing is affordable. Tool reads can repeat on worker failure before
+commit. The audit, acquired facts and outbox writes commit together.
+See [the live regression test](services/workspace/acquisition_smoke.py).
