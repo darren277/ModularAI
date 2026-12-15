@@ -287,7 +287,7 @@ ontology's existing 64-fact limit. Missing or conflicting parameter sets
 produce needs_parameters with the affected names. Unknown effects,
 capacity limits, self-reference and impossible evidence also stop at the
 reflection. Check data.content.noisy_or.status. Facts are immutable.
-Submit a new observation UUID after adding missing parameters. Use a
+New gaps can now trigger evidence goals and a single automatic retry. Use a
 fresh workspace for conflicting calibrations. Replaying the same observation
 reuses its original reflection and belief.
 
@@ -544,7 +544,7 @@ deadline it is zero. Inactive goals have zero priority.
     priority = importance * remaining * (0.75 + 0.25 * urgency)
     score = min(1, (relevance + salience) / 2 + 0.30 * priority)
 
-When processing observation.v1, only active goals whose effect exactly
+When processing observation.v1, only active manual or outcome leaves whose effect exactly
 matches data.content.explain.effect compete. The highest priority wins,
 with ascending goal UUID breaking ties. Bonuses never stack. The selection
 threshold remains 0.5. Inspect attention on the workspace item or episode
@@ -568,3 +568,87 @@ The goal revision references the outcome and prior revision. Progress and
 the outcome commit together. Duplicate reports, forecasts and recommendations
 cannot earn additional credit. Paused goals receive no retroactive credit.
 The [live test](services/workspace/goal_smoke.py) uses synthetic outcomes.
+
+## Autonomous goals and hierarchical decomposition
+
+With the memory and reasoning services running, a selected ontology
+reflection for an explain observation can create an evidence tree.
+No LLM or extra service is needed. The rules apply to new selections.
+
+| Reflection | Generated work |
+| --- | --- |
+| unknown | Find one cause with a supplied prior and strength |
+| needs_parameters without conflicts | Obtain one calibration for each missing cause |
+| Conflict, capacity error, impossible evidence | Leave the reflection for review |
+
+Each blocked observation has its own deterministic tree. Replaying the
+same event cannot duplicate it. GET /workspaces/{workspace_id}/goals lists
+the revisions currently in effect. Find kind acquire_evidence and use
+GET /workspaces/{workspace_id}/goals/{goal_id}/tree for nested subgoals.
+trigger_id identifies the reflection, observation_id the original input
+and retry_id the follow-up observation issued on completion.
+
+To satisfy a calibration child, submit a fact.v1 item in the same workspace
+using the normal POST /items envelope. For example, use this data.content:
+
+~~~json
+{
+  "triple": {"subject":"imbalance","predicate":"causes","object":"vibration"},
+  "noisy_or": {"prior":0.1,"strength":0.8}
+}
+~~~
+
+The inverse caused_by form also works. Use real supplied probabilities.
+Each generated leaf starts at importance 1.0 and boosts attention only
+for matching calibrated facts. Names match exactly. Only selected facts
+count. Inconsistent parameter sets block completion. The worker checks
+existing evidence on creation and resume, so facts arriving during an
+ontology lookup or pause remain usable. This differs from verified
+intervention credit, which is only earned when an episode closes.
+
+All children must complete. The final revision triggers one new observation
+with the original request, source goals.retry and references to the original
+observation and completed goal revision. Its relevance and salience are each
+at least 0.5. This retries reasoning only. No actions are executed.
+Completion means the requested evidence arrived. If the new model still
+cannot run, inspect the latest reflection. Retries never spawn more trees.
+
+### Decompose a manual goal
+
+POST /workspaces/{workspace_id}/goals/{goal_id}/decompose with the current
+version and 1 to 12 new children. Use a fresh UUID per child.
+
+~~~json
+{
+  "version": 1,
+  "children": [
+    {"id":"6dd70445-2cbf-4b7b-81fa-b39c27f16756","title":"Measure vibration",
+     "effect":"vibration","importance":0.8,"target":2},
+    {"id":"7b894553-39c8-41ac-aafa-a3456cbbcbed","title":"Confirm alignment",
+     "effect":"vibration","importance":0.9,
+     "verified_success":{"action":"Alignment","cause":"misalignment"}}
+  ]
+}
+~~~
+
+Only unstarted active manual leaves can be split. Their target becomes
+the number of direct children. Repeat on eligible children down to depth
+five (root depth zero). Only leaves compete for attention. Each leaf uses
+its own importance and deadline. Advance manual leaves via PATCH. Completing
+a required child increments its parent once, recursively through ancestors.
+Pause, resume and cancel at the root. Changes cascade to unfinished branches.
+Use fresh versions after a cascade. A cancelled tree never retries.
+
+### Live test
+
+On the existing simulation stack run the following from ModularAI.
+
+~~~powershell
+docker compose build api
+docker compose --profile simulation up -d --no-build
+docker compose exec -T api python hierarchy_smoke.py
+~~~
+
+The [test](services/workspace/hierarchy_smoke.py) covers automatic discovery,
+evidence filtering, a paused branch, recovery through Julia, replay,
+cancellation, workspace isolation and three-level manual decomposition.
