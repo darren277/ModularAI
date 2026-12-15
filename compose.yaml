@@ -9,12 +9,42 @@ x-service: &service
   depends_on:
     migrate: {condition: service_completed_successfully}
 services:
+  semantic:
+    <<: *service
+    profiles: [semantic]
+    environment:
+      <<: *workspace-env
+      VECTOR_URL: postgresql://recall:local@vectors/recall
+    command: ["uvicorn", "semantic:app", "--host", "0.0.0.0"]
+    ports: ["127.0.0.1:${SEMANTIC_PORT:-18083}:8000"]
+    depends_on:
+      vectors: {condition: service_healthy}
+      embeddings: {condition: service_started}
+      ontology: {condition: service_started}
+      migrate: {condition: service_completed_successfully}
+  vectors:
+    profiles: [semantic]
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: recall
+      POSTGRES_PASSWORD: local
+    volumes: [vectors-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "recall"]
+      interval: 2s
+      retries: 30
+  embeddings:
+    profiles: [semantic]
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:d7bc6cb6d0c55b20fa7e61fc2dc1398190b89e8911b9cac146fe2aee7a9efcbe
+    volumes: ["embedding-cache:/root/.cache"]
+    command: ["-hf", "CompendiumLabs/bge-small-en-v1.5-gguf:Q8_0", "--embedding", "--pooling", "cls", "--host", "0.0.0.0", "-t", "4", "-np", "1", "-c", "512"]
   linguistic:
     profiles: [language]
     build: ../linguistic
     environment:
       LLM_BASE_URL: http://language-model:8080/v1
       WORKSPACE_URL: http://api:8000
+      SEMANTIC_URL: http://semantic:8000
     ports: ["127.0.0.1:${LINGUISTIC_PORT:-18082}:8000"]
     depends_on: [api, language-model]
   language-model:
@@ -67,7 +97,7 @@ services:
     restart: on-failure
   ontology:
     image: modularai-workspace:local
-    profiles: [memory, decision, simulation]
+    profiles: [memory, decision, simulation, semantic]
     command: ["uvicorn", "ontology:app", "--host", "0.0.0.0"]
     volumes:
       - type: bind
@@ -143,6 +173,7 @@ services:
     environment:
       <<: *workspace-env
       LINGUISTIC_URL: http://linguistic:8000
+      SEMANTIC_URL: http://semantic:8000
     ports: ["127.0.0.1:${WORKSPACE_PORT:-18080}:8000"]
   worker:
     <<: *service
@@ -152,6 +183,8 @@ services:
     command: ["python", "worker.py"]
     restart: on-failure
 volumes:
+  vectors-data:
+  embedding-cache:
   language-cache:
     name: linguistic-models
   pgdata:
