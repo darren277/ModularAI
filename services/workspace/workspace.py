@@ -200,3 +200,5 @@ if __name__ == "__main__":
 else:
     from episodes import register
     register(app)
+    import conversations
+    conversations.register(app)
