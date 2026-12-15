@@ -9,8 +9,21 @@ x-service: &service
   depends_on:
     migrate: {condition: service_completed_successfully}
 services:
+  simulator:
+    profiles: [simulation]
+    image: forward-simulation:local
+    pull_policy: never
+    ports: ["127.0.0.1:${SIMULATION_PORT:-18081}:8000"]
+  simulation-worker:
+    <<: *service
+    profiles: [simulation]
+    command: ["python", "reasoner.py", "simulation"]
+    depends_on:
+      worker: {condition: service_started}
+      simulator: {condition: service_started}
+    restart: on-failure
   optimal:
-    profiles: [decision]
+    profiles: [decision, simulation]
     build:
       context: services/workspace
       dockerfile: Dockerfile.optimal
@@ -22,7 +35,7 @@ services:
         bind: {create_host_path: false}
   decision-worker:
     <<: *service
-    profiles: [decision]
+    profiles: [decision, simulation]
     command: ["python", "reasoner.py", "decision"]
     depends_on:
       worker: {condition: service_started}
@@ -30,7 +43,7 @@ services:
     restart: on-failure
   ontology:
     image: modularai-workspace:local
-    profiles: [memory, decision]
+    profiles: [memory, decision, simulation]
     command: ["uvicorn", "ontology:app", "--host", "0.0.0.0"]
     volumes:
       - type: bind
@@ -40,19 +53,19 @@ services:
         bind: {create_host_path: false}
   memory-worker:
     <<: *service
-    profiles: [memory, decision]
+    profiles: [memory, decision, simulation]
     command: ["python", "reasoner.py", "memory"]
     depends_on:
       worker: {condition: service_started}
       ontology: {condition: service_started}
     restart: on-failure
   bayesian:
-    profiles: [reasoning, decision]
+    profiles: [reasoning, decision, simulation]
     image: bayesian-inference:local
     pull_policy: never
   reasoner:
     <<: *service
-    profiles: [reasoning, decision]
+    profiles: [reasoning, decision, simulation]
     command: ["python", "reasoner.py"]
     depends_on:
       worker: {condition: service_started}
