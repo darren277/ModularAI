@@ -3,13 +3,30 @@ import logging
 import os
 import signal
 import time
+import sys
 from urllib.error import HTTPError
 from uuid import NAMESPACE_URL, uuid5
 
 from confluent_kafka import Consumer, KafkaException
 
-from registry import invoke
+from registry import invoke, discover, post
 from workspace import SELECTED, Conflict, Item, connect, store
+
+
+def pending(item, operation):
+    ws = item.workspace_id
+    result_id = uuid5(NAMESPACE_URL, f"modularai:{operation}:v1:{ws}:{item.id}")
+    with connect() as db:
+        original = db.execute(
+            "SELECT event FROM items WHERE workspace_id=%s AND id=%s AND status='selected'",
+            (ws, item.id)).fetchone()
+        if not original or original[0] != item.model_dump(mode="json"):
+            raise ValueError("Missing or inconsistent selection")
+        if db.execute("SELECT 1 FROM items WHERE workspace_id=%s AND id=%s",
+                      (ws, result_id)).fetchone():
+            return None
+
+    return result_id
 
 
 def reason(item):
@@ -19,17 +36,10 @@ def reason(item):
     if not isinstance(request, dict):
         raise ValueError("Expected inference object")
 
+    result_id = pending(item, 'inference')
+    if result_id is None:
+        return
     ws = item.workspace_id
-    result_id = uuid5(NAMESPACE_URL, f"modularai:inference:v1:{ws}:{item.id}")
-    with connect() as db:
-        original = db.execute(
-            "SELECT event FROM items WHERE workspace_id=%s AND id=%s AND status='selected'",
-            (ws, item.id)).fetchone()
-        if not original or original[0] != item.model_dump(mode="json"):
-            raise ValueError("Missing or inconsistent selection")
-        if db.execute("SELECT 1 FROM items WHERE workspace_id=%s AND id=%s",
-                      (ws, result_id)).fetchone():
-            return
 
     provider, result = invoke(request)
     posterior = result["posterior"]
@@ -46,9 +56,43 @@ def reason(item):
         store(db, belief, publish=True)
 
 
+def recall(item):
+    if item.type != "question.v1" or "ontology" not in item.data.content:
+        return
+    result_id = pending(item, "ontology")
+    if result_id is None:
+        return
+    provider = "ontological_memory"
+    query = item.data.content["ontology"]
+    info = discover(provider)
+    limit = info["max_facts"]
+    with connect() as db:
+        rows = db.execute("""
+            SELECT id,event->'data'->'content'->'triple' FROM items
+            WHERE workspace_id=%s AND status='selected' AND event->>'type'='fact.v1'
+              AND event->'data'->'content' ? 'triple'
+            ORDER BY created_at,id LIMIT %s""", (item.workspace_id, limit + 1)).fetchall()
+    if len(rows) > limit:
+        result = {"query": query, "status": "capacity_exceeded", "matches": []}
+    elif query["predicate"] not in info["predicates"]:
+        result = {"query": query, "status": "unsupported_predicate", "matches": []}
+    else:
+        facts = [dict(triple, id=str(key)) for key, triple in rows]
+        result = post(provider, "/query", {"query": query, "facts": facts})
+    supports = dict.fromkeys(ref for match in result["matches"] for ref in match["supports"])
+    answer = Item(id=result_id, workspace_id=item.workspace_id, source=provider,
+                  type="reflection.v1", data={"content": {"ontology": result},
+                                               "derived_from": [item.id, *supports]})
+    with connect() as db:
+        store(db, answer, publish=True)
+
+
 def main():
+    memory = sys.argv[1:] == ["memory"]
+    handler = recall if memory else reason
+    group = "workspace-memory-v1" if memory else "workspace-inference-v1"
     consumer = Consumer({"bootstrap.servers": os.environ["KAFKA_BOOTSTRAP"],
-                         "group.id": "workspace-inference-v1", "auto.offset.reset": "earliest",
+                         "group.id": group, "auto.offset.reset": "earliest",
                          "session.timeout.ms": 10000, "enable.auto.commit": False})
     consumer.subscribe([SELECTED])
     stopping = False
@@ -69,7 +113,7 @@ def main():
                 item = Item.model_validate_json(msg.value() or b"")
                 if msg.key() != item.workspace_id.encode():
                     raise ValueError("Key mismatch")
-                reason(item)
+                handler(item)
             except HTTPError as exc:
                 if exc.code not in (400, 413, 422):
                     raise

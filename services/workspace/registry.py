@@ -3,21 +3,29 @@ import json
 import os
 from urllib.request import Request, urlopen
 
-PROVIDERS = {"bayesian": os.getenv("BAYESIAN_URL", "http://bayesian:8080")}
+PROVIDERS = {
+    "bayesian": os.getenv("BAYESIAN_URL", "http://bayesian:8080"),
+    "ontological_memory": os.getenv("ONTOLOGY_URL", "http://ontology:8000"),
+}
 
 
 def discover(provider):
     with urlopen(PROVIDERS[provider] + "/capabilities", timeout=8) as response:
         info = json.load(response)
+    if provider == "ontological_memory":
+        return {"provider": provider, **info}
     return {"provider": provider, "models": info["models"],
             "max_binary_nodes": info["max_binary_nodes"]}
 
 
+def post(provider, path, payload):
+    call = Request(PROVIDERS[provider] + path, json.dumps(payload).encode(),
+                   {"Content-Type": "application/json"})
+    with urlopen(call, timeout=30) as response:
+        return json.load(response)
+
+
 def invoke(request):
-    for provider in PROVIDERS:
-        if request.get("model_type") in discover(provider)["models"]:
-            call = Request(PROVIDERS[provider] + "/inference", json.dumps(request).encode(),
-                           {"Content-Type": "application/json"})
-            with urlopen(call, timeout=30) as response:
-                return provider, json.load(response)
-    raise ValueError("No provider supports requested model")
+    if request.get("model_type") not in discover("bayesian")["models"]:
+        raise ValueError("Unsupported inference model")
+    return "bayesian", post("bayesian", "/inference", request)

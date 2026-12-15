@@ -4,6 +4,7 @@ from pathlib import Path
 from typing import Annotated, Literal
 from uuid import UUID
 
+from triples import Query as TripleQuery, Assertion
 from registry import PROVIDERS, discover
 
 import psycopg
@@ -40,6 +41,13 @@ class Item(BaseModel):
 
     @model_validator(mode="after")
     def check_storage(self):
+        if self.type == "fact.v1" and "triple" in self.data.content:
+            triple = self.data.content["triple"]
+            if not isinstance(triple, dict) or "id" in triple:
+                raise ValueError("Expected a triple without an embedded ID")
+            Assertion(id=self.id, **triple)
+        if self.type == "question.v1" and "ontology" in self.data.content:
+            TripleQuery.model_validate(self.data.content["ontology"])
         encoded = json.dumps(self.model_dump(mode="json"), ensure_ascii=False, allow_nan=False)
         if len(encoded.encode()) > 524288 or "\\u0000" in encoded:
             raise ValueError("Item exceeds 512 KiB or contains a null character")
