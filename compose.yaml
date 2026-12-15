@@ -4,10 +4,15 @@ x-service: &service
   build: services/workspace
   environment:
     DATABASE_URL: postgresql://workspace:local@db/workspace
+    BAYESIAN_URL: http://bayesian:8080
     KAFKA_BOOTSTRAP: kafka:9092
   depends_on:
     migrate: {condition: service_completed_successfully}
 services:
+  bayesian:
+    profiles: [reasoning]
+    image: bayesian-inference:local
+    pull_policy: never
   db:
     image: postgres:16-alpine
     environment:
