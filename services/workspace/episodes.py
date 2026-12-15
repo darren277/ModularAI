@@ -113,12 +113,12 @@ def register(app):
                     SELECT ref::uuid FROM lineage l JOIN items p ON p.id=l.id AND p.workspace_id=%s
                     CROSS JOIN LATERAL jsonb_array_elements_text(p.event->'data'->'derived_from') ref
                 )
-                SELECT created_at,event FROM items WHERE workspace_id=%s AND id IN (
+                SELECT created_at,event,attention FROM items WHERE workspace_id=%s AND id IN (
                     SELECT id FROM lineage UNION SELECT outcome_id FROM episode_outcomes
                     WHERE workspace_id=%s AND plan_id=%s
                 ) ORDER BY created_at,id
             """, (workspace_id, plan_id, workspace_id, workspace_id, workspace_id, plan_id))
-            events = [dict(created_at=t, event=e) for t,e in rows]
+            events = [dict(created_at=t, event=e, attention=a) for t,e,a in rows]
             if not events:
                 raise HTTPException(404, "Selected plan not found")
             return events
