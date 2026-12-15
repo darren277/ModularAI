@@ -48,8 +48,7 @@ conflicting replays are logged by offset and skipped. Inspect with
 docker compose logs worker. The single worker retries unsent rows after
 restart. Sent outbox rows remain available for inspection.
 
-Local development only. No authentication, automatic pruning, or integration
-with reasoning services yet. The Helm chart below runs a separate broker.
+Local development only. No authentication or automatic pruning. The Helm chart below runs a separate broker.
 
 ## Kafka on Kubernetes
 The first milestone is a local Kafka bus for independently deployed cognitive
@@ -106,4 +105,58 @@ retry and deduplicate by ID before applying side effects. Kafka does not
 enforce this contract. The topic job creates missing topics and leaves
 existing topics and their settings intact.
 
-See the [Bayesian inference prototype](services/bayesian/README.md) for a standalone local API. It runs independently of Kafka.
+## Julia reasoning profile
+
+Build the separate Julia repository once, then run these commands from ModularAI.
+Adjust the checkout path for your machine.
+
+~~~powershell
+$repo = "$HOME/work/amt/bayesian"
+docker build -f "$repo/Dockerfile.inference" -t bayesian-inference:local $repo
+docker compose build api
+docker compose --profile reasoning up -d --no-build
+docker compose exec -T api python reasoning_smoke.py
+~~~
+
+GET /capabilities checks configured HTTP providers live. The base profile
+reports Julia unavailable unless its container is running. Try a belief update.
+
+~~~powershell
+$base = 'http://127.0.0.1:18080'
+Invoke-RestMethod "$base/capabilities"
+$body = @{
+    id = [guid]::NewGuid().ToString()
+    workspace_id = 'example'
+    source = 'experiment'
+    type = 'observation.v1'
+    data = @{content = @{inference = @{
+        model_type = 'beta_bernoulli'
+        alpha = 8
+        beta = 2
+        successes = 1
+        failures = 1
+    }}}
+} | ConvertTo-Json -Depth 8
+Invoke-RestMethod "$base/items" -Method Post -Body $body -ContentType application/json
+~~~
+
+Read the workspace after asynchronous processing.
+
+~~~powershell
+Invoke-RestMethod "$base/workspaces/example/items" | ConvertTo-Json -Depth 12
+~~~
+
+Only selected observations with data.content.inference request computation.
+Supply the Julia model and evidence explicitly. See
+[the integration test](services/workspace/reasoning_smoke.py) for both request formats.
+The reasoner discovers a provider by model_type and writes a belief through
+the same candidate pipeline. The belief includes the result, its parent UUID
+and a stable ID per workspace and observation. Probability is the posterior
+mean for Beta updates or the true marginal for a single binary query.
+Multi-query results use data.content.result.posterior directly.
+
+The independent consumer starts at the earliest retained selection on first
+use. Replays can repeat computation before persistence. Invalid requests
+are logged and skipped. A provider outage stalls this consumer until retry
+succeeds. Check docker compose logs reasoner. Use docker compose --profile
+reasoning down to stop the full stack without removing stored data.
