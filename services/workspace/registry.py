@@ -11,6 +11,9 @@ PROVIDERS = {
 }
 
 
+if os.getenv("SEMANTIC_URL"):
+    PROVIDERS["semantic"] = os.environ["SEMANTIC_URL"]
+
 if os.getenv("LINGUISTIC_URL"):
     PROVIDERS["linguistic"] = os.environ["LINGUISTIC_URL"]
 
