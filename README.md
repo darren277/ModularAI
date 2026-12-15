@@ -406,3 +406,86 @@ scenario yields an invalid_scenario reflection. Review the simulator
 schema for details. Submitting simulation requests without this profile
 leaves them awaiting the simulation worker. No recommendation executes
 an action. Use docker compose --profile simulation down to stop the stack.
+
+## Episodic memory and learning from outcomes
+
+A selected optimal plan opens an episode, including plans created before
+this upgrade. Rebuild the shared image and apply the additive schema.
+With the simulation stack already running:
+
+~~~powershell
+docker compose build api
+docker compose run --rm --no-deps migrate
+docker compose --profile simulation up -d --no-build
+docker compose exec -T api python episode_smoke.py
+~~~
+
+GET /workspaces/{workspace_id}/episodes lists the latest 50 plans (limit
+up to 200). Append /{plan_id} to retrieve the original events by following
+derived_from links within the workspace, plus the terminal outcome if
+reported. A null closed_at means no experience has been recorded yet.
+
+To enable learning add a learning object inside data.content.simulation
+alongside budget and scenario, for example:
+
+~~~json
+{"cohort":"production-line-A-v1","prior_weight":10}
+~~~
+
+Keep the original scenario effectiveness and weight fixed across comparable
+observations. Use a distinct cohort when the equipment, method or outcome
+definition changes. Each initial effectiveness p must be strictly between
+zero and one. For weight w the prior is Beta(p*w, (1-p)*w).
+The scenario still runs unchanged without learning enabled.
+
+### Report what happened
+
+POST /workspaces/{workspace_id}/episodes/{plan_id}/outcome with a unique
+outcome UUID. Use an evaluated action name, even if a different action
+was recommended, or null for deferral. actual_net is the observed or
+assessed value relative to deferral after all costs in the forecast units.
+The baseline can be uncertain. Use notes to document how it was estimated.
+
+~~~json
+{
+  "id":"7ed338ce-00bb-4475-8905-bcbf10443091",
+  "source":"synthetic",
+  "action":"Bearing service",
+  "actual_net":-38,
+  "verified_effective":false,
+  "notes":"Cause confirmed. Intervention completed in time but failed."
+}
+~~~
+
+Only supply verified_effective for a learning-enabled episode where the
+target cause was confirmed, the action completed in time, and effectiveness
+could actually be assessed. True means verified success, false means
+verified failure. Omit it or use null for unknown, late, unexecuted or
+inconclusive cases. The service trusts the reporter and does not verify
+these conditions independently. A missed deadline or negative payoff alone
+is not an effectiveness failure.
+
+The report, episode link and outbox entry commit together. Identical retries
+return the original event. A conflicting report returns 409. The first
+report is final, so wait for complete evidence. Generic outcome.v1 events
+posted to /items do not train the model. net_error is actual_net minus the
+forecast for the action taken. Reports are available to learning immediately
+after commit, independently of Kafka delivery.
+
+### Reuse experience
+
+Submit another observation with a new UUID after reporting. For each action
+the worker counts verified trials recorded before the new observation in
+the same workspace, cohort, effect, cause and action name. It sends counts
+and the original prior to Julia's beta_bernoulli model. The posterior mean
+(p*w + successes)/(w + successes + failures) replaces effectiveness only
+in the new SimPy request. Never feed the last posterior back as the prior
+with the same counts. The new prediction records the inputs and counts
+in data.content.simulation.learning. Inspect the plan's episode to see the
+result. Prior predictions and plans are immutable.
+
+This first loop learns intervention effectiveness only. It assumes comparable
+independent trials. It does not update cause prevalence, timing, payoffs or
+the symbolic facts. A single observed result is noisy and a selected sample
+of interventions can be biased. The demo deliberately uses a weak weight
+of one to show a recommendation change with very few synthetic reports.
