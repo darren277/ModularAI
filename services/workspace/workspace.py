@@ -15,6 +15,7 @@ from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel, ConfigDict, Field, JsonValue, model_validator
 
 app = FastAPI(title="ModularAI workspace")
+app.include_router(goals.router)
 CANDIDATES = "modularai.workspace.candidates.v1"
 SELECTED = "modularai.workspace.selected.v1"
 OBSERVATIONS = "modularai.observations.v1"
