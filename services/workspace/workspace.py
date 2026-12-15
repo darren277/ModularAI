@@ -1,4 +1,5 @@
 import goals
+import hierarchy
 import json
 import os
 from pathlib import Path
@@ -113,6 +114,7 @@ def decide(db, item):
                (score, status, Jsonb(attention) if attention else None, item.workspace_id, item.id))
     if status == "selected":
         enqueue(db, SELECTED, item.model_dump(mode="json"))
+        hierarchy.selected(db, item)
 
 
 @app.get("/capabilities")

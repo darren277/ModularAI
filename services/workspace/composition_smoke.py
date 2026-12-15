@@ -126,5 +126,5 @@ gap, = [e for e in events.values() if e["type"] == "reflection.v1"]
 plan = gap["data"]["content"]["noisy_or"]
 assert plan["status"] == "needs_parameters" and plan["missing"] == ["unknown source"]
 reason(Item.model_validate(gap))
-assert len(api()) == 3
+assert len([r for r in api() if r["event"]["type"] != "goal.v1"]) == 3
 print("Missing inputs handled", ws)

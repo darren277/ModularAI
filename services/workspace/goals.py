@@ -1,12 +1,14 @@
 """Goal lifecycle and deterministic motivation for workspace observations."""
+import re
 from datetime import datetime, timezone
 from typing import Literal
 from uuid import UUID, NAMESPACE_URL, uuid5
 
 from fastapi import APIRouter, HTTPException
-import re
+
 from pydantic import AwareDatetime, BaseModel, Field
 
+import hierarchy
 from decision import Label
 
 router = APIRouter(prefix="/workspaces/{workspace_id}/goals")
@@ -25,6 +27,11 @@ class Goal(BaseModel, extra="forbid"):
     target: int = Field(default=1, strict=True, ge=1, le=1000000)
     deadline: AwareDatetime | None = None
     verified_success: Success | None = None
+
+
+class Breakdown(BaseModel, extra="forbid"):
+    version: int = Field(strict=True, ge=1)
+    children: list[Goal] = Field(min_length=1, max_length=12)
 
 
 class Change(BaseModel, extra="forbid"):
@@ -101,6 +108,7 @@ def create(workspace_id: str, goal: Goal):
         raise HTTPException(422, "Invalid workspace ID")
     state = dict(goal.model_dump(mode="json"), version=1, progress=0, status="active")
     with connect() as db:
+        hierarchy.serialize(db, workspace_id)
         return ranked(save(db, workspace_id, state, "create"), datetime.now(timezone.utc))
 
 
@@ -118,11 +126,16 @@ def agenda(workspace_id: str):
 def change(workspace_id: str, goal_id: UUID, command: Change):
     from workspace import connect
     with connect() as db:
+        hierarchy.serialize(db, workspace_id)
         state = lock_goal(db, workspace_id, goal_id)
         status = state["status"]
         op = command.operation
         if state["version"] != command.version or status in ("completed", "cancelled"):
             raise HTTPException(409, "Stale revision or closed goal")
+        if state.get("parent_id") and op in ("pause", "resume", "cancel"):
+            raise HTTPException(409, "Manage lifecycle on the tree root")
+        if op == "advance" and (state.get("children") or state.get("kind")):
+            raise HTTPException(409, "Progress requires child completion or evidence")
         if (op == "reprioritize") != (command.importance is not None):
             raise HTTPException(422, "Only reprioritize requires importance")
         if op == "reprioritize":
@@ -138,16 +151,37 @@ def change(workspace_id: str, goal_id: UUID, command: Change):
         else:
             raise HTTPException(409, "Operation not permitted in this state or tracking mode")
         state["version"] += 1
-        return ranked(save(db, workspace_id, state, op), datetime.now(timezone.utc))
+        updated = save(db, workspace_id, state, op)
+        if op in ("pause", "resume", "cancel"):
+            hierarchy.cascade(db, workspace_id, updated, op)
+            if op == "resume" and updated.get("kind") == "acquire_evidence":
+                hierarchy.reconcile(db, workspace_id, updated)
+                updated = lock_goal(db, workspace_id, goal_id)
+        if op == "advance":
+            hierarchy.roll_up(db, workspace_id, updated)
+        return ranked(updated, datetime.now(timezone.utc))
 
 
 def attention(db, item, base):
-    if item.type != "observation.v1" or "explain" not in item.data.content:
+    pair = hierarchy.edge(item.data.content) if item.type == "fact.v1" else None
+    if pair:
+        effect, cause = pair
+    elif item.type == "observation.v1" and "explain" in item.data.content:
+        effect = item.data.content["explain"]["effect"]
+    else:
         return None
-    effect = item.data.content["explain"]["effect"]
     rows = db.execute(CURRENT + " AND g.effect=%s", (item.workspace_id, effect))
     now = datetime.now(timezone.utc)
-    candidates = [ranked(row[0], now) for row in rows if row[0]["status"] == "active"]
+    candidates = []
+    for state, in rows:
+        if state["status"] != "active" or state.get("children"):
+            continue
+        if pair:
+            if state.get("kind") != "calibration" or state["cause"] not in (None, cause):
+                continue
+        elif state.get("kind"):
+            continue
+        candidates.append(ranked(state, now))
     if not candidates:
         return None
     winner = min(candidates, key=lambda g: (-g["priority"], g["id"]))
@@ -162,9 +196,25 @@ def credit(db, ws, observation_id, report, cause):
     if not row or not row[0]:
         return
     key = row[0]["goal"]["id"]
+    hierarchy.serialize(db, ws)
     state = lock_goal(db, ws, key)
     if state["status"] == "active" and state["verified_success"] == {
             "action": report.action, "cause": cause}:
         advance(state)
         state["version"] += 1
-        save(db, ws, state, "verified_success", report.id)
+        hierarchy.roll_up(db, ws, save(db, ws, state, "verified_success", report.id))
+
+
+@router.post("/{goal_id}/decompose")
+def decompose(workspace_id: str, goal_id: UUID, body: Breakdown):
+    from workspace import connect
+    with connect() as db:
+        hierarchy.split(db, workspace_id, goal_id, body)
+        return hierarchy.tree(db, workspace_id, goal_id)
+
+
+@router.get("/{goal_id}/tree")
+def goal_tree(workspace_id: str, goal_id: UUID):
+    from workspace import connect
+    with connect() as db:
+        return hierarchy.tree(db, workspace_id, goal_id)
