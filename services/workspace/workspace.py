@@ -4,6 +4,8 @@ from pathlib import Path
 from typing import Annotated, Literal
 from uuid import UUID
 
+from registry import PROVIDERS, discover
+
 import psycopg
 from psycopg.types.json import Jsonb
 from fastapi import FastAPI, HTTPException, Query
@@ -80,6 +82,17 @@ def decide(db, item):
                (score, status, item.workspace_id, item.id))
     if status == "selected":
         enqueue(db, SELECTED, item.model_dump(mode="json"))
+
+
+@app.get("/capabilities")
+def capabilities():
+    providers = []
+    for name in PROVIDERS:
+        try:
+            providers.append({**discover(name), "available": True})
+        except (OSError, ValueError, KeyError):
+            providers.append({"provider": name, "available": False, "models": []})
+    return providers
 
 
 @app.post("/items")
