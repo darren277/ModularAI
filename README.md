@@ -816,3 +816,54 @@ docker compose run --rm --no-deps migrate
 docker compose --profile simulation up -d --no-build
 docker compose exec -T api python executive_smoke.py
 ```
+
+## Cross-faculty executive regulation
+
+Add `executive` to an observation's `data.content` alongside `explain`.
+Omission preserves existing behavior. For example, this request caps an
+adaptive cycle at a belief even though a decision is available.
+
+```json
+{
+  "explain": {"effect": "excess vibration", "leak": 0.02},
+  "executive": {"mode": "adaptive", "max_stages": 2},
+  "decision": {"budget": 100, "actions": [
+    {"name": "Alignment", "cause": "misalignment", "cost": 30,
+     "if_present": 500, "if_absent": 0}
+  ]}
+}
+```
+
+| max_stages | Adaptive behavior when evidence is ready |
+| --- | --- |
+| 1 | Stop at symbolic matches. Suppress evidence goals too. |
+| 2 | Compute the posterior and stop. |
+| 3 | Optimize known payoffs directly or produce a simulation prediction only. |
+| 4 (default) | Allow simulation followed by optimization. |
+
+Missing calibration can open evidence goals at stages 2–4. Automatic lookup
+requires the separate acquisition policy. Its budget and one retry remain
+independent of the per-observation stage cap. Conflicts stop the chain.
+A missing posterior for an action cause also stops adaptive evaluation.
+
+For a simulation request, optionally put the decision object shown above
+in `executive.direct` instead of a top-level decision. Both paths must
+have identical action names, causes, costs and budget. Supply comparable
+payoffs in the same units. This alternative excludes simulation learning.
+At stage limit 3 it selects direct optimization. At 4 it skips simulation
+when all action causes have uncertainty below `simulation_uncertainty`
+(default 0.5). Each marginal scores 2 × min(p, 1 − p). This heuristic
+measures uncertainty about causes, not the value of simulating outcomes.
+Omit direct to require simulation for a simulation-based plan.
+
+Use `mode` of `shadow` to execute the original path while recording the
+proposal. Inspect `data.content.routing` in the symbolic reflection and
+Bayesian belief from `GET /workspaces/{id}/items`. Follow `derived_from`
+to verify actual results. A selected route records intent and does not
+guarantee a downstream worker completed. Routes are fixed on replay.
+
+```powershell
+docker compose --profile simulation build api acquisition-worker
+docker compose --profile simulation up -d --no-build
+docker compose exec -T api python composition_smoke.py --routing --decision --simulation
+```
