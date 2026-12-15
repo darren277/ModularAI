@@ -5,10 +5,10 @@ Design and first implementation based on Pina Tarricone's *Taxonomy of Metacogni
 ## Implementation boundary
 
 The first monitor implements prospective forecasting and advisory review
-for information_gain.v1. The software taxonomy contains 21 selected
+for information_gain.v1, adaptive.v1 and corroborate.v1. The software taxonomy contains 21 selected
 concepts. GET /metacognition/taxonomy navigates inferred part-of links.
 The review endpoint and live test are documented in the [README](../README.md#advisory-metacognition).
-The other proposed extensions below remain design directions.
+The acquisition planner can opt into [executive regulation](../README.md#executive-regulation).
 
 ## What should the system know about its own reasoning?
 
@@ -44,3 +44,33 @@ For example, a source may return a calibration that conflicts with another selec
 ## Local reading guide
 
 Start in TaxonomyOfMetacognition/Diagrams/finalconceptualframeworkofmetacognition1420.png for the hierarchy and Diagrams/ConceptualFWM_1420_729.jpg for cross-links. Read diag10_1.html through diag10_5.html for the five design questions, and diag9_8.html for judgments. Epistemic.html is a bibliography for further work on justification. The archive is not required at runtime.
+
+## Executive regulation
+
+Figure 10.4 informs the separation between advisory reviews and control.
+Only the acquisition worker acts on a policy. Reviews cannot initiate work.
+
+For each provider and cause, the planner uses up to 100 recent attributed
+calibration hits in the workspace, pooling effects and strategy versions.
+Count retries producing a belief as supported and blocked or conflicting
+retries as unsupported. Pending retries are excluded. Misses already
+influence the availability estimate.
+
+Until `min_reviews` (default 2), the weight is 1. Then multiply expected
+gain by (1 + supported) / (1 + counted). Fewer than half supported triggers
+a warning. With `on_warning` (default), a warned offer needs a second
+provider for the same cause. Other providers can still compete alone.
+Use `always` to require pairs or `never` to allow only single offers
+while retaining the discount.
+
+Pair score equals hypothesis entropy times both availability probabilities
+times the lower weight. This assumes independent availability, which
+distinct provider names cannot guarantee. Discard options below
+`min_gain_per_cost` (default 0). The optimizer maximizes total score
+within the remaining budget, choosing at most one option per gap per round.
+
+Both lookups cost budget. Exact agreement on prior and strength produces
+one fact with both sources. Both attempts can receive credit. A missing
+response leaves the other hit unconfirmed. Disagreement withholds both
+results and calls for adjudication. The score estimates usefulness for
+producing a belief. Independent evidence is still needed to assess truth.

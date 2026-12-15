@@ -776,3 +776,43 @@ all attempts serving that retry may report belief_produced. Only attributed
 attempts count toward supported_beliefs. That count is per attempt, not
 distinct beliefs. Neither signal establishes correctness. Model assumptions,
 selection bias and independent validation remain matters for review.
+
+## Executive regulation
+
+For a calibration gap, add this acquisition object alongside `explain` in
+observation `data.content`. Omit `regulation` to keep the original planner.
+
+```json
+{
+  "acquisition": {
+    "budget": 2,
+    "hypotheses": {"*": [0.5, 0.5]},
+    "regulation": {
+      "mode": "shadow",
+      "verification": "on_warning",
+      "min_reviews": 2,
+      "min_gain_per_cost": 0.05
+    }
+  }
+}
+```
+
+Start with `shadow`. Each round compares two plans on the same offers and
+executes the baseline, spending its normal lookup costs. Unchosen offers
+have no observed outcome. Set `mode` to `adaptive` on a fresh observation
+to execute the proposed plan within the same budget. Use matched workspaces
+for replay because previously tried records and resolved gaps affect eligibility.
+
+Inspect `GET /workspaces/{id}/investigations` for candidate assessments,
+review IDs, baseline, proposed and executed selections, costs and stop reasons.
+The [selection rules](docs/metacognition.md#executive-regulation) explain
+when the planner switches providers, asks for corroboration or stops.
+
+To update an existing local simulation stack and run the synthetic scenarios,
+
+```powershell
+docker compose --profile simulation build api optimal acquisition-worker
+docker compose run --rm --no-deps migrate
+docker compose --profile simulation up -d --no-build
+docker compose exec -T api python executive_smoke.py
+```
