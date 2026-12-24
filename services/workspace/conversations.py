@@ -5,7 +5,13 @@ from fastapi import HTTPException
 from psycopg.types.json import Jsonb
 from pydantic import BaseModel, Field
 
+from episodes import Report, record
 from workspace import connect, Item, store, Conflict
+
+
+class Outcome(BaseModel, extra="forbid"):
+    plan_id: UUID
+    report: Report
 
 
 class Turn(BaseModel, extra="forbid"):
@@ -13,6 +19,7 @@ class Turn(BaseModel, extra="forbid"):
     revision: int = Field(ge=0)
     focus: dict
     result: dict
+    outcome: Outcome | None = None
 
 
 class Completion(BaseModel):
@@ -78,6 +85,12 @@ def register(app):
             if not inserted or db.execute(
                     "SELECT 1 FROM items WHERE workspace_id=%s AND id=%s", (ws, key)).fetchone():
                 raise HTTPException(409, "Request ID already used")
+            if turn.outcome:
+                # The report and the turn that made it commit together or not at all.
+                try:
+                    record(db, ws, turn.outcome.plan_id, turn.outcome.report)
+                except Conflict:
+                    raise HTTPException(409, "Outcome ID already used")
             if pending:
                 item = Item.model_validate(turn.result.get("observation"))
                 if (item.workspace_id, item.id, item.type) != (ws, key, "observation.v1"):

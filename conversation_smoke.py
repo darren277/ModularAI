@@ -153,7 +153,7 @@ assert lower["observation"]["data"]["content"]["simulation"]["budget"] == 50
 again = call(question(full + " Please simulate the options first."), "comprehend")
 assert "simulation" in again["observation"]["data"]["content"]
 assert "decision" in call(question(full), "comprehend")["observation"]["data"]["content"]
-plain = dict(profile, entity="Machine 44", scenario=None)
+plain = dict(profile, entity="Machine 44", scenario=None, learning=None)
 workspace("/items", dict(workspace_id=ws, id=str(uuid4()), source="demo", type="constraint.v1",
                          data={"content": {"language_profile": plain}}))
 for _ in range(80):
@@ -217,3 +217,59 @@ for _ in range(80):
     sleep(.25)
 assert row["event"]["data"]["content"]["noisy_or"]["status"] == "unknown_findings"
 print("Findings checks passed", root + "/conversations/" + cid, flush=True)
+
+# Results are recorded once and only train the model when the cause was confirmed.
+def trials(answer):
+    plan = workspace(root + "/items/" + answer["plan_id"])["event"]["data"]
+    forecast = workspace(root + "/items/" + plan["derived_from"][0])["event"]["data"]["content"]["simulation"]
+    return {a["name"]: (a["successes"], a["failures"]) for a in forecast["learning"]["actions"]}
+
+
+def outcome(plan_id):
+    rows = [r["event"]["data"]["content"] for r in workspace(root + "/episodes/" + plan_id)
+            if r["event"]["type"] == "outcome.v1"]
+    return rows[0] if rows else None
+
+
+cid = str(uuid4())
+assert call(question("It worked"))["status"] == "needs_clarification"
+fresh = full + " Please simulate the options first."
+start = call(question(fresh))
+assert trials(start)["Check balance"] == (0, 0) and "Check balance" in start["explanation"]
+wondering = call(question("Balancing didn't work"))
+assert wondering["status"] == "needs_clarification" and "imbalance" in wondering["question"], wondering
+assert outcome(start["plan_id"]) is None
+assert call(question("yes"), "comprehend")["status"] == "would_record" and outcome(start["plan_id"]) is None
+yes = question("yes")
+kept = call(yes)
+assert kept["status"] == "recorded" and kept["used_for_learning"] and not kept["worked"], kept
+stored = outcome(start["plan_id"])
+assert stored["eligible"] and stored["report"]["verified_effective"] is False and stored["net_error"] is None
+assert call(yes) == kept
+assert "already has a result" in call(question("Balancing failed"))["question"]
+following = call(question("What should we try next?"))
+assert following["status"] == "answered" and "Check balance" not in trials(following), following
+assert known(following) == {"imbalance": True} and following["incident_id"] == start["incident_id"]
+fumbled = call(question("The balancing might have worked"))
+assert fumbled["status"] == "needs_clarification" and outcome(following["plan_id"]) is None
+
+# A new incident learns from the failure. An unconfirmed cause does not count.
+cid = str(uuid4())
+relearned = call(question(fresh))
+assert trials(relearned)["Check balance"] == (0, 1)
+call(question("Balancing didn't work"))
+unsure = call(question("not sure"))
+assert unsure["status"] == "recorded" and not unsure["used_for_learning"]
+assert not outcome(relearned["plan_id"])["eligible"]
+cid = str(uuid4())
+direct = call(question(full))
+call(question("We confirmed misalignment"))
+fixed = call(question("Checking alignment fixed it"))
+assert fixed["status"] == "recorded" and fixed["worked"] and fixed["used_for_learning"], fixed
+cid = str(uuid4())
+assert trials(call(question(fresh))) == {"Check alignment": (1, 0), "Check balance": (0, 1), "Inspect bearing": (0, 0)}
+call(question("It didn't work"))
+wrong = call(question("no"))
+assert wrong["status"] == "recorded" and not wrong["used_for_learning"]
+assert known(call(question("What should we try next?"), "comprehend")) == {wrong["cause"]: False}
+print("Outcome checks passed", root + "/conversations/" + cid, flush=True)

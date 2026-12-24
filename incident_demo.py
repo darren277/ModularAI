@@ -1,7 +1,7 @@
 """Checkout incident triage with made-up data. Requires Python 3 and the local services.
 
 Creates a new workspace, then shows a decision, a tighter budget, simulated payoffs,
-extra evidence and learning from reported outcomes. All money is in dollars.
+a finding and learning from reported results, all in conversation. All money is in dollars.
 """
 import json
 from time import monotonic, sleep
@@ -9,8 +9,9 @@ from urllib.request import Request, urlopen
 from uuid import uuid4
 
 WORKSPACE, LANGUAGE = (f"http://127.0.0.1:{p}" for p in (18080, 18082))
-EFFECT, LEAK = "checkout slowdown", 0.02
+EFFECT, LEAK = "slow responses", 0.02
 QUESTION = "Checkout is slow. We have a budget of $150. What should we check first?"
+ROLLBACK = "Roll back the deploy"
 # cause: prior, strength, action, cost, payoff, hours until work starts, hours of work, effectiveness
 CAUSES = {
     "bad deploy": (.15, .8, "Roll back the deploy", 120, 1200, .25, [.25, .75], .9),
@@ -19,7 +20,7 @@ CAUSES = {
     "connection pool exhaustion": (.06, .9, "Restart the connection pool", 40, 1200, .05, [.05, .15], .8),
     "cache failure": (.05, .7, "Rebuild the cache", 80, 1200, .1, [.5, 1.], .8),
 }
-ws, conversation = "incident-" + str(uuid4()), str(uuid4())
+ws = "incident-" + str(uuid4())
 root = f"/workspaces/{ws}"
 
 
@@ -54,30 +55,31 @@ def show(plan_id):
     return decision["recommendation"]
 
 
-def ask(text):
-    print("\nYou>", text)
+def say(text, conversation):
     result = call(LANGUAGE, "/ask", dict(workspace_id=ws, conversation_id=conversation,
                                          request_id=str(uuid4()), text=text))
-    if result["status"] != "answered":
+    if result["status"] not in ("answered", "recorded", "needs_clarification"):
         raise SystemExit(f"Unexpected reply: {result}")
-    return show(result["plan_id"])
+    return result
 
 
-def incident(service, budget=150):
-    """Submit an incident with learning enabled. The cohort keeps services separate."""
-    key = submit("observation.v1", dict(
-        explain=dict(effect=EFFECT, leak=LEAK),
-        simulation=dict(budget=budget, scenario=scenario, learning=dict(cohort=service, prior_weight=4))))
+def ask(text, conversation):
+    print("\nYou>", text)
+    result = say(text, conversation)
+    if result["status"] == "answered":
+        show(result["plan_id"])
+    else:
+        print("  ", result.get("question") or result["explanation"])
 
-    def finished():
-        for row in call(WORKSPACE, root + "/items?limit=200"):
-            event = row["event"]
-            if event["type"] == "plan.v1" and row["status"] == "selected" and key in event["data"]["derived_from"]:
-                return event
-    plan = until(finished)
-    forecast = call(WORKSPACE, f"{root}/items/{plan['data']['derived_from'][0]}")["event"]
-    audit = forecast["data"]["content"]["simulation"]["learning"]["actions"]
-    return plan["id"], plan["data"]["content"]["decision"], {a["name"]: a for a in audit}
+
+def incident(service):
+    """Start a new incident. Return the recommendation and the learned rollback effectiveness."""
+    conversation = str(uuid4())
+    result = say(QUESTION.replace("Checkout", service) + " Please simulate the options first.", conversation)
+    plan = call(WORKSPACE, f"{root}/items/{result['plan_id']}")["event"]["data"]
+    forecast = call(WORKSPACE, f"{root}/items/{plan['derived_from'][0]}")["event"]["data"]["content"]
+    works = {a["name"]: a["effective_probability"] for a in forecast["simulation"]["learning"]["actions"]}
+    return conversation, plan["content"]["decision"]["recommendation"], works[ROLLBACK]
 
 
 actions, timed = [], []
@@ -89,35 +91,40 @@ for cause, (prior, strength, name, cost, payoff, delay, duration, works) in CAUS
     submit("fact.v1", dict(triple=dict(subject=cause, predicate="causes", object=EFFECT),
                            noisy_or=dict(prior=prior, strength=strength)))
 scenario = dict(horizon=8, trials=2000, seed=42, actions=timed)
-submit("constraint.v1", dict(language_profile=dict(
-    entity="Checkout", aliases=["slow", "slowdown"], explain=dict(effect=EFFECT, leak=LEAK),
-    actions=actions, scenario=scenario,
-    cause_terms=[dict(cause="bad deploy", requires=["recent deploy"])])))
-until(lambda: sum(r["status"] == "selected" for r in call(WORKSPACE, root + "/items")) == len(CAUSES) + 1)
-print("Workspace", ws, "\nConversation", conversation)
+for service in ("Checkout", "Search"):
+    # Each service has its own cohort, so results on one never affect the other.
+    submit("constraint.v1", dict(language_profile=dict(
+        entity=service, aliases=["slow"], explain=dict(effect=EFFECT, leak=LEAK),
+        actions=actions, scenario=scenario, learning=dict(cohort=service, prior_weight=4),
+        cause_terms=[dict(cause="bad deploy", requires=["recent deploy"])],
+        action_terms=[dict(action=ROLLBACK, aliases=["rollback"])])))
+until(lambda: sum(r["status"] == "selected" for r in call(WORKSPACE, root + "/items")) == len(CAUSES) + 2)
+print("Workspace", ws)
+chat = str(uuid4())
 
 print("\n1. ASK, THEN CHANGE THE BUDGET")
-ask(QUESTION)
-ask("What if we only have $100?")
+ask(QUESTION, chat)
+ask("What if we only have $100?", chat)
 
 print("\n2. SIMULATE THE TIMING (budget still $100)")
-ask("Can you simulate those options before recommending one?")
+ask("Can you simulate those options before recommending one?", chat)
 
 print("\n3. REPORT A FINDING (still simulated, budget $100)")
-ask("There was no recent deploy. What should we check next?")
+ask("There was no recent deploy. What should we check next?", chat)
 
-print("\n4. LEARN: rollbacks keep failing on the checkout service (budget $150)")
-first = "Roll back the deploy"
+print("\n4. REPORT A RESULT, THEN LEARN FROM REPEATS (new incidents, budget $150)")
 for number in range(1, 9):
-    plan_id, decision, audit = incident("checkout")
-    choice = decision["recommendation"]
-    print(f"     Incident {number}: rollback effectiveness {audit[first]['effective_probability']:.2f}, recommends {choice}")
-    if choice != first:
+    chat, choice, works = incident("Checkout")
+    print(f"\n     Incident {number}: rollback effectiveness {works:.2f}, recommends {choice}")
+    if choice != ROLLBACK:
         break
-    call(WORKSPACE, f"{root}/episodes/{plan_id}/outcome", dict(
-        id=str(uuid4()), source="incident-demo", action=first, actual_net=-120, verified_effective=False,
-        notes="Synthetic: the release included a migration that rollback cannot undo"))
-_, decision, audit = incident("search")
-print(f"     Another service with no failures: effectiveness {audit[first]['effective_probability']:.2f}, "
-      f"recommends {decision['recommendation']}")
+    if number == 1:
+        ask("The rollback didn't work", chat)
+        ask("Yes", chat)
+        ask("What should we try next?", chat)
+    else:
+        say("The rollback didn't work", chat)
+        say("Yes", chat)
+_, choice, works = incident("Search")
+print(f"     Search, with no failures: effectiveness {works:.2f}, recommends {choice}")
 print("\nExplore it with: python chat.py --workspace", ws)

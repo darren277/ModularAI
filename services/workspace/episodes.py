@@ -13,7 +13,7 @@ class Report(BaseModel, extra="forbid"):
     id: UUID
     source: Label
     action: Label | None
-    actual_net: float = Field(strict=True, ge=-1e10, le=1e10)
+    actual_net: float | None = Field(default=None, strict=True, ge=-1e10, le=1e10)
     verified_effective: StrictBool | None = None
     notes: str = Field(default="", max_length=2000)
 
@@ -51,13 +51,13 @@ def record(db, ws, key, report):
     """, (ws, refs[1])).fetchone()
     if not observation:
         raise HTTPException(422, "Missing observation")
-    learning = observation[0].get("simulation", {}).get("learning")
+    learning = observation[0].get("simulation", observation[0]).get("learning")
     if report.verified_effective is not None and not (option and learning):
         raise HTTPException(422, "A verified trial needs an executed action and opt-in learning")
 
     expected = option["expected_net"] if option else 0
     comparison = {"report": payload, "recommended": decision.get("recommendation"),
-                  "expected_net": expected, "net_error": report.actual_net - expected,
+                  "expected_net": expected, "net_error": None if report.actual_net is None else report.actual_net - expected,
                   "eligible": report.verified_effective is not None}
     event = Item(id=report.id, workspace_id=ws, source=report.source, type="outcome.v1",
                  data={"derived_from": [key], "content": comparison})

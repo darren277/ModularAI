@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Annotated, Literal
 from uuid import UUID
 
-from decision import Decision, Simulation, Label, Action
+from decision import Decision, Simulation, Label, Learning, Action
 from composition import Effect, Evidence, Parameters
 from triples import Query as TripleQuery, Assertion
 from registry import PROVIDERS, discover
@@ -35,6 +35,11 @@ class CauseTerms(BaseModel, extra="forbid"):
     requires: list[Label] = Field(default_factory=list, max_length=12)
 
 
+class ActionTerms(BaseModel, extra="forbid"):
+    action: Label
+    aliases: list[Label] = Field(min_length=1, max_length=12)
+
+
 class LanguageProfile(BaseModel, extra="forbid"):
     entity: Label
     entity_aliases: list[Label] = Field(default_factory=list, max_length=12)
@@ -43,16 +48,23 @@ class LanguageProfile(BaseModel, extra="forbid"):
     actions: list[Action] = Field(min_length=1, max_length=32)
     scenario: dict[str, JsonValue] | None = None
     cause_terms: list[CauseTerms] = Field(default_factory=list, max_length=8)
+    action_terms: list[ActionTerms] = Field(default_factory=list, max_length=32)
+    learning: Learning | None = None
 
     @model_validator(mode="after")
     def check_causes(self):
         if len({t.cause for t in self.cause_terms}) != len(self.cause_terms):
             raise ValueError("Give each cause one cause_terms entry")
+        named = {t.action for t in self.action_terms}
+        if len(named) != len(self.action_terms) or not named <= {a.name for a in self.actions}:
+            raise ValueError("Give each configured action at most one action_terms entry")
         return self
 
     @model_validator(mode="after")
     def check_scenario(self):
         if self.scenario is None:
+            if self.learning:
+                raise ValueError("Learning requires a scenario")
             return self
         # The simulator validates timing. Here the alternatives must stay the same.
         rows = self.scenario.get("actions")
@@ -62,6 +74,7 @@ class LanguageProfile(BaseModel, extra="forbid"):
                 and type(a.get("cost")) is int for a in rows
         ) or sorted((a["name"], a["cause"], a["cost"]) for a in rows) != expected:
             raise ValueError("Scenario must match the profile's action names, causes and costs")
+        Simulation(budget=0, scenario=self.scenario, learning=self.learning)
         return self
 
 
@@ -107,6 +120,9 @@ class Item(BaseModel):
             if "explain" not in self.data.content:
                 raise ValueError("A decision requires an explain observation")
             Decision.model_validate(self.data.content["decision"])
+            if "learning" in self.data.content:
+                # Direct decisions ignore past trials but can still contribute one.
+                Learning.model_validate(self.data.content["learning"])
         if self.type == "observation.v1" and "simulation" in self.data.content:
             if "explain" not in self.data.content or "decision" in self.data.content:
                 raise ValueError("Simulation requires explain and replaces decision")

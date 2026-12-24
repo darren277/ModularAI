@@ -1012,6 +1012,32 @@ requires entry rules the cause out, but its presence confirms nothing.
 
 Uncertain wording such as "it might not be the cache" prompts clarification.
 
+### Report results in conversation
+
+After a recommendation, say how it went.
+
+- "The rollback didn't work" or "Restarting the connection pool fixed it"
+- "It worked" refers to the recommended action
+
+Learning needs a confirmed cause, because a failed fix can also mean the cause
+was wrong. If the cause is open the service asks "Was bad deploy confirmed as
+the cause?" Yes records a verified trial. No rules the cause out. Not sure
+records the result without learning from it. Only report interventions that
+finished in time. The first report on a plan is final.
+
+A failed action is left out for the rest of the incident, so "What should we
+try next?" moves on. A new full request considers it again. Add learning to a
+profile with a scenario to use verified trials in later simulations. Direct
+decisions contribute trials but keep using the recorded payoffs.
+
+~~~json
+"learning": {"cohort": "checkout-v1", "prior_weight": 4},
+"action_terms": [{"action": "Roll back the deploy", "aliases": ["rollback"]}]
+~~~
+
+These reports have no actual_net, so their net_error is null. Post to the
+episode's outcome endpoint instead to include a measured value.
+
 ## Semantic and associative memory
 
 Enable the optional semantic profile from ModularAI. The first run downloads
