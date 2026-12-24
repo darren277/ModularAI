@@ -6,7 +6,7 @@ from uuid import UUID
 from typing import Literal
 from typing import Annotated
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StrictBool
 
 Probability = Annotated[float, Field(strict=True, ge=0, le=1)]
 MAX_CAUSES = 8
@@ -15,6 +15,12 @@ MAX_CAUSES = 8
 class Effect(BaseModel, extra="forbid"):
     effect: str = Field(min_length=1, max_length=200)
     leak: Probability
+
+
+class Evidence(Effect):
+    """The effect is present. Findings mark causes as confirmed or ruled out."""
+    findings: dict[Annotated[str, Field(min_length=1, max_length=200)], StrictBool] = Field(
+        default_factory=dict, max_length=MAX_CAUSES)
 
 
 class Parameters(BaseModel, extra="forbid"):
@@ -26,7 +32,7 @@ class Cause(Parameters):
     sources: list[UUID] = Field(min_length=1)
 
 
-class Ready(Effect):
+class Ready(Evidence):
     status: Literal["ready"]
     causes: dict[str, Cause] = Field(min_length=1, max_length=MAX_CAUSES)
 
@@ -59,8 +65,14 @@ def prepare(observation, result, rows):
             plan["causes"][cause] = {**next(iter(sources.values())), "sources": list(sources)}
     if missing or conflicts:
         return {**plan, "status": "needs_parameters", "missing": missing, "conflicts": conflicts}
+    findings = observation.get("findings", {})
+    unknown = sorted(findings.keys() - plan["causes"].keys())
+    if unknown:
+        return {**plan, "status": "unknown_findings", "unknown": unknown}
+    if any(plan["causes"][name]["prior"] == (0 if present else 1) for name, present in findings.items()):
+        return {**plan, "status": "impossible_evidence"}
     if observation["leak"] == 0 and not any(
-            p["prior"] and p["strength"] for p in plan["causes"].values()):
+            p["prior"] and p["strength"] and findings.get(name, True) for name, p in plan["causes"].items()):
         return {**plan, "status": "impossible_evidence"}
     return {**plan, "status": "ready"}
 
@@ -85,4 +97,4 @@ def network(plan):
         raise ValueError("Self-causal edge")
     variables[effect] = {"type": "binary", "parents": parents, "conditional_probabilities": rows}
     return {"model_type": "bayesian_network", "variables": variables,
-            "evidence": {effect: True}, "query": parents}
+            "evidence": {effect: True, **plan["findings"]}, "query": parents}

@@ -8,7 +8,7 @@ from time import monotonic, sleep
 from urllib.request import Request, urlopen
 from uuid import uuid4
 
-WORKSPACE, LANGUAGE, BAYESIAN = (f"http://127.0.0.1:{p}" for p in (18080, 18082, 18084))
+WORKSPACE, LANGUAGE = (f"http://127.0.0.1:{p}" for p in (18080, 18082))
 EFFECT, LEAK = "checkout slowdown", 0.02
 QUESTION = "Checkout is slow. We have a budget of $150. What should we check first?"
 # cause: prior, strength, action, cost, payoff, hours until work starts, hours of work, effectiveness
@@ -63,24 +63,6 @@ def ask(text):
     return show(result["plan_id"])
 
 
-def infer(evidence):
-    """Same noisy-OR network as the workspace, with extra findings as evidence."""
-    names = list(CAUSES)
-    rows = []
-    for bits in range(2 ** len(names)):
-        when = {c: bool(bits >> i & 1) for i, c in enumerate(names)}
-        absent = 1 - LEAK
-        for c in names:
-            absent *= 1 - CAUSES[c][1] * when[c]
-        rows.append(dict(when=when, probability_true=1 - absent))
-    variables = {c: dict(type="binary", probability_true=CAUSES[c][0]) for c in names}
-    variables[EFFECT] = dict(type="binary", parents=names, conditional_probabilities=rows)
-    query = [c for c in names if c not in evidence]
-    result = call(BAYESIAN, "/inference", dict(model_type="bayesian_network", variables=variables,
-                                               evidence={EFFECT: True, **evidence}, query=query))
-    return {c: result["posterior"][c]["true"] for c in query}
-
-
 def incident(service, budget=150):
     """Submit an incident with learning enabled. The cohort keeps services separate."""
     key = submit("observation.v1", dict(
@@ -109,7 +91,8 @@ for cause, (prior, strength, name, cost, payoff, delay, duration, works) in CAUS
 scenario = dict(horizon=8, trials=2000, seed=42, actions=timed)
 submit("constraint.v1", dict(language_profile=dict(
     entity="Checkout", aliases=["slow", "slowdown"], explain=dict(effect=EFFECT, leak=LEAK),
-    actions=actions, scenario=scenario)))
+    actions=actions, scenario=scenario,
+    cause_terms=[dict(cause="bad deploy", requires=["recent deploy"])])))
 until(lambda: sum(r["status"] == "selected" for r in call(WORKSPACE, root + "/items")) == len(CAUSES) + 1)
 print("Workspace", ws, "\nConversation", conversation)
 
@@ -120,10 +103,8 @@ ask("What if we only have $100?")
 print("\n2. SIMULATE THE TIMING (budget still $100)")
 ask("Can you simulate those options before recommending one?")
 
-print("\n3. ADD A FINDING: there was no recent deploy (direct call to the Julia service)")
-before, after = infer({}), infer({"bad deploy": False})
-for cause in CAUSES:
-    print(f"     {cause:<29}{before[cause]:>6.1%} -> {after.get(cause, 0):>6.1%}")
+print("\n3. REPORT A FINDING (still simulated, budget $100)")
+ask("There was no recent deploy. What should we check next?")
 
 print("\n4. LEARN: rollbacks keep failing on the checkout service (budget $150)")
 first = "Roll back the deploy"

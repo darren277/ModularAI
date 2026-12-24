@@ -10,7 +10,7 @@ from typing import Annotated, Literal
 from uuid import UUID
 
 from decision import Decision, Simulation, Label, Action
-from composition import Effect, Parameters
+from composition import Effect, Evidence, Parameters
 from triples import Query as TripleQuery, Assertion
 from registry import PROVIDERS, discover
 
@@ -29,6 +29,12 @@ OBSERVATIONS = "modularai.observations.v1"
 Unit = Annotated[float, Field(ge=0, le=1, strict=True)]
 
 
+class CauseTerms(BaseModel, extra="forbid"):
+    cause: Label
+    aliases: list[Label] = Field(default_factory=list, max_length=12)
+    requires: list[Label] = Field(default_factory=list, max_length=12)
+
+
 class LanguageProfile(BaseModel, extra="forbid"):
     entity: Label
     entity_aliases: list[Label] = Field(default_factory=list, max_length=12)
@@ -36,6 +42,13 @@ class LanguageProfile(BaseModel, extra="forbid"):
     explain: Effect
     actions: list[Action] = Field(min_length=1, max_length=32)
     scenario: dict[str, JsonValue] | None = None
+    cause_terms: list[CauseTerms] = Field(default_factory=list, max_length=8)
+
+    @model_validator(mode="after")
+    def check_causes(self):
+        if len({t.cause for t in self.cause_terms}) != len(self.cause_terms):
+            raise ValueError("Give each cause one cause_terms entry")
+        return self
 
     @model_validator(mode="after")
     def check_scenario(self):
@@ -89,7 +102,7 @@ class Item(BaseModel):
         if self.type == "observation.v1" and "explain" in self.data.content:
             if "inference" in self.data.content:
                 raise ValueError("Choose explain or inference")
-            Effect.model_validate(self.data.content["explain"])
+            Evidence.model_validate(self.data.content["explain"])
         if self.type == "observation.v1" and "decision" in self.data.content:
             if "explain" not in self.data.content:
                 raise ValueError("A decision requires an explain observation")

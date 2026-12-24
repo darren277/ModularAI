@@ -985,6 +985,33 @@ carries simulation instead of decision and simulated payoffs replace
 if_present and if_absent. Later budget changes stay simulated until a new
 full request. A profile without a scenario prompts clarification.
 
+### Report findings
+
+Rule out or confirm a cause in a conversation, or inside a full request.
+
+- "There was no recent deploy. What should we check next?"
+- "We ruled out the cache failure"
+- "We confirmed a bad deploy"
+- "Forget the findings" clears them. A new full request also starts fresh.
+
+Findings accumulate in the conversation and stay in force when the budget
+changes or options are simulated. They are stored on each observation under
+explain.findings as {"bad deploy": false} and passed to the Bayesian network
+as evidence, so the other causes are updated too. A finding about a cause
+without calibrated facts blocks with unknown_findings.
+
+Cause names are recognized as written. Add optional cause_terms to a language
+profile for other wording. Aliases name the cause itself. The absence of a
+requires entry rules the cause out, but its presence confirms nothing.
+
+~~~json
+"cause_terms": [
+  {"cause": "bad deploy", "aliases": ["faulty release"], "requires": ["recent deploy"]}
+]
+~~~
+
+Uncertain wording such as "it might not be the cache" prompts clarification.
+
 ## Semantic and associative memory
 
 Enable the optional semantic profile from ModularAI. The first run downloads

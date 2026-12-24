@@ -163,3 +163,57 @@ for _ in range(80):
 missing = call(question(full.replace("42", "44") + " Please simulate the options first."), "comprehend")
 assert missing["status"] == "needs_clarification" and "simulation" in missing["question"], missing
 print("Simulation request checks passed", root + "/conversations/" + cid, flush=True)
+
+# Findings enter the network as evidence, accumulate and can be cleared.
+cid = str(uuid4())
+
+
+def beliefs(answer):
+    options = workspace(root + "/items/" + answer["plan_id"])["event"]["data"]["content"]["decision"]["options"]
+    return {a["cause"]: a["probability"] for a in options}
+
+
+def known(answer):
+    return answer["observation"]["data"]["content"]["explain"].get("findings", {})
+
+
+opening = call(question(full))
+prior = beliefs(opening)
+aligned = question("Misalignment is ruled out. What should we check next?")
+ruled = call(aligned)
+assert ruled["status"] == "answered" and not ruled["hypothetical"], ruled
+assert ruled["incident_id"] == opening["incident_id"]
+after = beliefs(ruled)
+assert after["misalignment"] == 0 and after["imbalance"] > prior["imbalance"]
+assert after["bearing failure"] > prior["bearing failure"]
+assert "Check balance ranked first" in ruled["explanation"] or "recommended Check balance" in ruled["explanation"]
+assert "misalignment ruled out" in ruled["explanation"]
+assert call(aligned) == ruled
+quiet = call(question("There was no bearing noise"))
+assert known(quiet) == {"misalignment": False, "bearing failure": False}
+sources = quiet["observation"]["data"]["content"]["language"]["finding_sources"]
+assert sources["misalignment"] == aligned["request_id"] and sources["bearing failure"] != aligned["request_id"]
+for text in ("What if we only have $50?", simulate):
+    assert known(call(question(text), "comprehend")) == known(quiet)
+unclear = call(question("There was no network change"))
+assert unclear["status"] == "needs_clarification" and "imbalance" in unclear["question"], unclear
+assert call(question("There was some bearing noise"))["status"] == "needs_clarification"
+assert known(call(question("What if we only have $50?"), "comprehend")) == known(quiet)
+sure = call(question("We confirmed a worn bearing"))
+assert beliefs(sure)["bearing failure"] == 1 and "Inspect bearing" in sure["explanation"]
+cleared = call(question("Forget the findings"))
+assert known(cleared) == {} and beliefs(cleared) == prior
+once = question(full.replace("shaking.", "shaking. Misalignment is ruled out."))
+del once["conversation_id"]
+assert beliefs(call(once)) == after
+stray = dict(workspace_id=ws, id=str(uuid4()), source="demo", type="observation.v1", data={"content": {
+    "explain": dict(profile["explain"], findings={"gremlins": True})}})
+workspace("/items", stray)
+from uuid import NAMESPACE_URL, uuid5
+stopped = root + "/items/" + str(uuid5(NAMESPACE_URL, f"modularai:ontology:v1:{ws}:{stray['id']}"))
+for _ in range(80):
+    if row := workspace(stopped, optional=True):
+        break
+    sleep(.25)
+assert row["event"]["data"]["content"]["noisy_or"]["status"] == "unknown_findings"
+print("Findings checks passed", root + "/conversations/" + cid, flush=True)
