@@ -1,0 +1,4 @@
+date,symptoms,ruled_out,true_cause,first_fix,first_fix_worked,final_fix,budget,notes
+2026-01-12,Checkout took over ten seconds right after the 14:00 release.,cache failure,bad deploy,Roll back the deploy,yes,,,Example
+2026-02-03,Payment pages timed out while database CPU was low.,bad deploy; cache failure,connection pool exhaustion,Clear database locks,no,Restart the connection pool,,Example
+2026-02-20,Checkout traces showed long waits and then recovered on their own.,,unknown,Rebuild the cache,no,,100,Example of a cause nobody found

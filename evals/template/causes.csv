@@ -1,0 +1,5 @@
+cause,fix,cost,share_percent,works_percent,hours_to_start,hours_min,hours_max
+bad deploy,Roll back the deploy,120,40,90,0.25,0.25,0.75
+connection pool exhaustion,Restart the connection pool,40,25,80,0.05,0.05,0.15
+database lock contention,Clear database locks,60,20,70,0.1,0.1,0.5
+cache failure,Rebuild the cache,80,15,80,0.1,0.5,1

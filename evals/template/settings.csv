@@ -1,0 +1,6 @@
+setting,value,meaning
+value_if_fixed,1200,What a successful first fix is worth in dollars
+loss,2000,Cost of leaving the incident unfixed in dollars
+hours_until_loss,3,Average hours before that cost hits
+horizon_hours,8,How far ahead the simulation looks
+default_budget,150,Spending limit for the first fix when an incident has none
