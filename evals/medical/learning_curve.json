@@ -1,0 +1,194 @@
+{
+ "clean scratch 0": {
+  "right": 0.1715,
+  "low": 0.1619,
+  "high": 0.1808,
+  "dangerous_missed": 0.6372
+ },
+ "clean scratch 25": {
+  "right": 0.709,
+  "low": 0.639,
+  "high": 0.7875,
+  "dangerous_missed": 0.3234
+ },
+ "clean scratch 50": {
+  "right": 0.7891,
+  "low": 0.7296,
+  "high": 0.8362,
+  "dangerous_missed": 0.2038
+ },
+ "clean scratch 100": {
+  "right": 0.8336,
+  "low": 0.8068,
+  "high": 0.8641,
+  "dangerous_missed": 0.1715
+ },
+ "clean scratch 200": {
+  "right": 0.8611,
+  "low": 0.8377,
+  "high": 0.8899,
+  "dangerous_missed": 0.1241
+ },
+ "clean scratch 400": {
+  "right": 0.8758,
+  "low": 0.8467,
+  "high": 0.9006,
+  "dangerous_missed": 0.0884
+ },
+ "clean scratch 800": {
+  "right": 0.8899,
+  "low": 0.8663,
+  "high": 0.9082,
+  "dangerous_missed": 0.0793
+ },
+ "clean scratch 1600": {
+  "right": 0.9051,
+  "low": 0.8965,
+  "high": 0.913,
+  "dangerous_missed": 0.0724
+ },
+ "clean guess 0": {
+  "right": 0.449,
+  "low": 0.4366,
+  "high": 0.4603,
+  "dangerous_missed": 0.6432
+ },
+ "clean guess 25": {
+  "right": 0.7048,
+  "low": 0.6337,
+  "high": 0.8003,
+  "dangerous_missed": 0.2914
+ },
+ "clean guess 50": {
+  "right": 0.7776,
+  "low": 0.7089,
+  "high": 0.833,
+  "dangerous_missed": 0.1916
+ },
+ "clean guess 100": {
+  "right": 0.8352,
+  "low": 0.797,
+  "high": 0.8709,
+  "dangerous_missed": 0.162
+ },
+ "clean guess 200": {
+  "right": 0.8606,
+  "low": 0.8355,
+  "high": 0.8879,
+  "dangerous_missed": 0.1169
+ },
+ "clean guess 400": {
+  "right": 0.8755,
+  "low": 0.849,
+  "high": 0.9032,
+  "dangerous_missed": 0.0851
+ },
+ "clean guess 800": {
+  "right": 0.8923,
+  "low": 0.8694,
+  "high": 0.9072,
+  "dangerous_missed": 0.0757
+ },
+ "clean guess 1600": {
+  "right": 0.9058,
+  "low": 0.8966,
+  "high": 0.9137,
+  "dangerous_missed": 0.069
+ },
+ "messy scratch 0": {
+  "right": 0.1715,
+  "low": 0.1619,
+  "high": 0.1808,
+  "dangerous_missed": 0.6372
+ },
+ "messy scratch 25": {
+  "right": 0.4921,
+  "low": 0.4261,
+  "high": 0.5595,
+  "dangerous_missed": 0.5391
+ },
+ "messy scratch 50": {
+  "right": 0.55,
+  "low": 0.4961,
+  "high": 0.615,
+  "dangerous_missed": 0.4434
+ },
+ "messy scratch 100": {
+  "right": 0.6025,
+  "low": 0.5681,
+  "high": 0.6388,
+  "dangerous_missed": 0.4174
+ },
+ "messy scratch 200": {
+  "right": 0.6347,
+  "low": 0.604,
+  "high": 0.6678,
+  "dangerous_missed": 0.3756
+ },
+ "messy scratch 400": {
+  "right": 0.6519,
+  "low": 0.6296,
+  "high": 0.6692,
+  "dangerous_missed": 0.3586
+ },
+ "messy scratch 800": {
+  "right": 0.6612,
+  "low": 0.6371,
+  "high": 0.6887,
+  "dangerous_missed": 0.3443
+ },
+ "messy scratch 1600": {
+  "right": 0.6666,
+  "low": 0.6485,
+  "high": 0.6827,
+  "dangerous_missed": 0.3492
+ },
+ "messy guess 0": {
+  "right": 0.3735,
+  "low": 0.3617,
+  "high": 0.3894,
+  "dangerous_missed": 0.7119
+ },
+ "messy guess 25": {
+  "right": 0.5107,
+  "low": 0.4522,
+  "high": 0.5584,
+  "dangerous_missed": 0.5074
+ },
+ "messy guess 50": {
+  "right": 0.5523,
+  "low": 0.4998,
+  "high": 0.6083,
+  "dangerous_missed": 0.4445
+ },
+ "messy guess 100": {
+  "right": 0.5939,
+  "low": 0.5633,
+  "high": 0.6269,
+  "dangerous_missed": 0.412
+ },
+ "messy guess 200": {
+  "right": 0.6309,
+  "low": 0.5981,
+  "high": 0.6631,
+  "dangerous_missed": 0.3797
+ },
+ "messy guess 400": {
+  "right": 0.653,
+  "low": 0.6259,
+  "high": 0.6733,
+  "dangerous_missed": 0.3547
+ },
+ "messy guess 800": {
+  "right": 0.662,
+  "low": 0.6387,
+  "high": 0.6887,
+  "dangerous_missed": 0.344
+ },
+ "messy guess 1600": {
+  "right": 0.667,
+  "low": 0.6474,
+  "high": 0.6858,
+  "dangerous_missed": 0.3494
+ }
+}

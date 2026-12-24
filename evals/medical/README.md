@@ -31,6 +31,17 @@ The next question is the one expected to leave the least uncertainty. The script
 this out, because no ModularAI service does it yet. Every step goes through the
 workspace, so each belief is saved with a link to the evidence behind it.
 
+## How many past patients it needs
+
+~~~sh
+python learning_curve.py   # offline, about 10 seconds, needs results.json
+~~~
+
+This learns the starting odds and symptom rates from 0 to 1,600 synthetic patients, then
+diagnoses 1,681 others, over 40 random splits. It also tries starting from the model's
+table in `results.json`, and a messy version where 1 answer in 10 is wrong.
+Results go to `learning_curve.json`.
+
 ## Limits
 
 - Findings are treated as independent once the condition is known.
