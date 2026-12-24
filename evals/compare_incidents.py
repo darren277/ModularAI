@@ -4,7 +4,7 @@
   python compare_incidents.py --command "claude -p"  any command that reads a prompt on stdin
   python compare_incidents.py --limit 3            quick check
 
-Needs the full local stack. Every run creates new workspaces. Results go to results.json.
+Needs the full local stack. Every run creates new workspaces. Results go to results.json, or to --out.
 """
 import argparse
 import json
@@ -13,6 +13,7 @@ import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from random import Random
+from tempfile import TemporaryDirectory
 from time import monotonic, sleep
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
@@ -125,14 +126,23 @@ class Model:
         fields = dict(cause=list(order), action=[EST[c]["action"] for c in order])
         if self.command:
             prompt = f"{SYSTEM}\n\n{json.dumps(user)}\n\nReply with only {{\"cause\": ..., \"action\": ...}} using exact names."
-            text = subprocess.run(self.command, input=prompt, shell=True, text=True, encoding="utf-8",
-                                  capture_output=True, timeout=180, check=True).stdout
-            reply = json.loads(re.search(r"\{[^{}]*\}", text)[0])
+            reply = self.ask(prompt)
         else:
             self.process.stdin.write(json.dumps(dict(system=SYSTEM, user=user, fields=fields)) + "\n")
             self.process.stdin.flush()
             reply = json.loads(self.process.stdout.readline())
         return reply.get("cause"), reply.get("action")
+
+    def ask(self, prompt):
+        """Run the command in an empty folder so it cannot read the answers in incidents.json."""
+        for _ in range(3):
+            with TemporaryDirectory() as empty:
+                done = subprocess.run(self.command, input=prompt, shell=True, text=True, encoding="utf-8",
+                                      capture_output=True, timeout=180, cwd=empty)
+            found = re.search(r"\{[^{}]*\}", done.stdout)
+            if done.returncode == 0 and found:
+                return json.loads(found[0])
+        raise SystemExit(f"The command gave no usable answer: {(done.stdout + done.stderr)[-500:]}")
 
 
 # ---- Scoring
@@ -158,6 +168,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--limit", type=int, default=len(DATA["incidents"]))
     parser.add_argument("--command")
+    parser.add_argument("--label", help="name for the command in the results")
+    parser.add_argument("--out", default="results.json")
     args = parser.parse_args()
     rows = DATA["incidents"][:args.limit]
     names = list(EST)
@@ -184,7 +196,10 @@ def main():
     def model_fixed():
         def run(seed):
             model, rng = Model(args.command), Random(seed)
-            return [score(i, *model(i, [], names if not seed else rng.sample(names, len(names)))) for i in rows]
+            orders = [names if not seed else rng.sample(names, len(names)) for _ in rows]
+            # A command can answer several incidents at once. The local model takes one at a time.
+            with ThreadPoolExecutor(3 if args.command else 1) as each:
+                return [score(i, *a) for i, a in zip(rows, each.map(lambda io: model(io[0], [], io[1]), zip(rows, orders)))]
         with ThreadPoolExecutor(3) as pool:
             return list(pool.map(run, range(3)))
 
@@ -192,7 +207,7 @@ def main():
     with ThreadPoolExecutor(4) as pool:
         jobs = [pool.submit(f) for f in (learning, fixed_modular, model_history, model_fixed)]
         learned, repeats, remembered, shuffled = [j.result() for j in jobs]
-    label = args.command or "Qwen 0.5B"
+    label = args.label or args.command or "Qwen 0.5B"
     believed = {c: EST[c]["prior"] for c in EST}
     actual = {c: CAUSES[c][7] / EST[c]["strength"] for c in EST}
     results = {"ModularAI, learning": learned, "ModularAI, no learning": repeats[0],
@@ -211,7 +226,7 @@ def main():
         print("Rollbacks tried after they stopped working (incident 11 on):")
         for name, out in results.items():
             print(f"  {name:<32}{sum(r['action'] == 'Roll back the deploy' for r in out if r['id'] in late)}/{len(late)}")
-    (HERE / "results.json").write_text(json.dumps(dict(results=results, modular_repeats=repeats, model_orders=shuffled),
+    (HERE / args.out).write_text(json.dumps(dict(results=results, modular_repeats=repeats, model_orders=shuffled),
                                                   indent=1) + "\n", encoding="utf-8")
     print(f"\n{monotonic() - started:.0f} seconds")
 
