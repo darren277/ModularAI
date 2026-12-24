@@ -1,8 +1,9 @@
-"""Give ModularAI and a language model the same made-up incidents and score their first move.
+"""Give ModularAI and a language model the same incidents and score their first move.
 
   python compare_incidents.py                      local Qwen model from the Compose stack
   python compare_incidents.py --command "claude -p"  any command that reads a prompt on stdin
   python compare_incidents.py --limit 3            quick check
+  python compare_incidents.py --data real          real incidents, see README.md
 
 Needs the full local stack. Every run creates new workspaces. Results go to results.json, or to --out.
 """
@@ -19,13 +20,25 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from uuid import NAMESPACE_URL, UUID, uuid4, uuid5
 
+import real_incidents
 from make_incidents import CAUSES
 
 HERE = Path(__file__).parent
-DATA = json.loads((HERE / "incidents.json").read_text(encoding="utf-8"))
-EST, EFFECT = DATA["estimates"], "slow responses"
-ACTION = {e["action"]: cause for cause, e in EST.items()}
-API = "http://127.0.0.1:18080"
+API, EFFECT = "http://127.0.0.1:18080", "slow responses"
+
+
+def use(data):
+    """Set the incidents, estimates and simulation that everything below reads."""
+    global DATA, EST, ACTION, SCENARIO
+    DATA, EST = data, data["estimates"]
+    ACTION = {e["action"]: cause for cause, e in EST.items()}
+    SCENARIO = dict(horizon=DATA["horizon"], trials=2000, seed=42, actions=[
+        dict(name=e["action"], cause=c, cost=e["cost"], loss=DATA["loss"], mean_time_to_loss=DATA["mean_time_to_loss"],
+             delay=e["delay"], duration=e["duration"], effectiveness=e["effectiveness"], disruption_per_time=20)
+        for c, e in EST.items()])
+
+
+use(json.loads((HERE / "incidents.json").read_text(encoding="utf-8")))
 
 
 def call(url, body=None):
@@ -58,12 +71,6 @@ def workspace():
     until(lambda: sum(r["status"] == "selected" for r in call(f"{API}/workspaces/{ws}/items")) == len(EST),
           "Workspace was not ready. Is the full stack running?")
     return ws
-
-
-SCENARIO = dict(horizon=DATA["horizon"], trials=2000, seed=42, actions=[
-    dict(name=e["action"], cause=c, cost=e["cost"], loss=DATA["loss"], mean_time_to_loss=DATA["mean_time_to_loss"],
-         delay=e["delay"], duration=e["duration"], effectiveness=e["effectiveness"], disruption_per_time=20)
-    for c, e in EST.items()])
 
 
 def plan_id(ws, observation):
@@ -117,7 +124,7 @@ class Model:
 
     def __call__(self, incident, history, order):
         causes = {c: {k: EST[c][k] for k in ("action", "cost", "effectiveness")} | dict(
-            prior_probability=EST[c]["prior"], chance_it_causes_slowness=EST[c]["strength"],
+            prior_probability=EST[c]["prior"], chance_it_causes_the_symptoms=EST[c]["strength"],
             hours_until_work_starts=EST[c]["delay"], hours_of_work=EST[c]["duration"]) for c in order}
         # Unchanging facts come first so a local model can reuse its prompt cache.
         user = dict(possible_causes=causes, value_of_fixing=DATA["loss"], average_hours_until_loss=DATA["mean_time_to_loss"],
@@ -150,8 +157,9 @@ def score(incident, cause, action):
     """Acting outside the budget or on an unknown action counts as doing nothing."""
     truth, target = incident["truth"], ACTION.get(action)
     valid = target is not None and EST[target]["cost"] <= incident["budget"]
-    fixed = valid and target == truth["cause"] and truth["fix_works"]
-    net = (DATA["value_if_fixed"] if fixed else 0) - (EST[target]["cost"] if valid else 0)
+    fixed = valid and target == truth["cause"] and truth["fix_works"]  # None when nobody tried the right fix
+    chance = EST[target]["effectiveness"] if fixed is None else fixed
+    net = DATA["value_if_fixed"] * chance - (EST[target]["cost"] if valid else 0)
     return dict(id=incident["id"], cause=cause, action=action, cause_right=cause == truth["cause"], valid=valid,
                 target_right=valid and target == truth["cause"], fixed=fixed, net=net)
 
@@ -166,11 +174,18 @@ def ranked(incident, prior):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--limit", type=int, default=len(DATA["incidents"]))
+    parser.add_argument("--data", help="folder of real incidents, in place of the made-up ones")
+    parser.add_argument("--limit", type=int)
     parser.add_argument("--command")
     parser.add_argument("--label", help="name for the command in the results")
     parser.add_argument("--out", default="results.json")
     args = parser.parse_args()
+    if args.data:
+        data, problems, _ = real_incidents.load(args.data)
+        if problems:
+            raise SystemExit("\n".join([*problems, f"Run python real_incidents.py check {args.data}"]))
+        use(data)
+    real = DATA.get("real", False)
     rows = DATA["incidents"][:args.limit]
     names = list(EST)
 
@@ -209,25 +224,30 @@ def main():
         learned, repeats, remembered, shuffled = [j.result() for j in jobs]
     label = args.label or args.command or "Qwen 0.5B"
     believed = {c: EST[c]["prior"] for c in EST}
-    actual = {c: CAUSES[c][7] / EST[c]["strength"] for c in EST}
     results = {"ModularAI, learning": learned, "ModularAI, no learning": repeats[0],
                f"{label}, past incidents": remembered, f"{label}, no history": shuffled[0],
-               "Reference: likeliest cause": [score(i, *ranked(i, believed)) for i in rows],
-               "Reference: knows true rates": [score(i, *ranked(i, actual)) for i in rows]}
+               "Reference: likeliest cause": [score(i, *ranked(i, believed)) for i in rows]}
+    if real:
+        results["What you tried first"] = [score(i, ACTION.get(i["first_fix"]), i["first_fix"]) for i in rows]
+    else:
+        actual = {c: CAUSES[c][7] / EST[c]["strength"] for c in EST}
+        results["Reference: knows true rates"] = [score(i, *ranked(i, actual)) for i in rows]
     print(f"{'':<32}{'cause':>7}{'right fix':>11}{'fixed':>7}{'invalid':>9}{'net $':>9}   of {len(rows)}")
     for name, out in results.items():
         print(f"{name:<32}{sum(r['cause_right'] for r in out):>7}{sum(r['target_right'] for r in out):>11}"
-              f"{sum(r['fixed'] for r in out):>7}{sum(not r['valid'] for r in out):>9}{sum(r['net'] for r in out):>9,}")
+              f"{sum(bool(r['fixed']) for r in out):>7}{sum(not r['valid'] for r in out):>9}{sum(r['net'] for r in out):>9,.0f}")
+    if unknown := sum(i["truth"]["fix_works"] is None for i in rows):
+        print(f"In {unknown} incidents nobody tried the right fix, so net $ uses its estimated success rate.")
     same = lambda runs: sum(len({(r["cause"], r["action"]) for r in group}) == 1 for group in zip(*runs))
     print(f"\nSame answer when asked twice, ModularAI: {same(repeats)}/{len(rows)}")
     print(f"Same answer with the causes listed in 3 orders, {label}: {same(shuffled)}/{len(rows)}")
-    late = [i["id"] for i in rows if i["id"] > 10]
+    late = [] if real else [i["id"] for i in rows if i["id"] > 10]
     if late:
         print("Rollbacks tried after they stopped working (incident 11 on):")
         for name, out in results.items():
             print(f"  {name:<32}{sum(r['action'] == 'Roll back the deploy' for r in out if r['id'] in late)}/{len(late)}")
     (HERE / args.out).write_text(json.dumps(dict(results=results, modular_repeats=repeats, model_orders=shuffled),
-                                                  indent=1) + "\n", encoding="utf-8")
+                                            indent=1) + "\n", encoding="utf-8")
     print(f"\n{monotonic() - started:.0f} seconds")
 
 
