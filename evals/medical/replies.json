@@ -1,0 +1,4098 @@
+[
+{
+"question": "E_53",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, my lower back has been hurting since Tuesday.",
+"checked": "yes"
+},
+{
+"question": "E_53",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do, there's a bad pain right here in my stomach.",
+"checked": "yes"
+},
+{
+"question": "E_53",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Oh yeah, my knee is killing me, that's why I came.",
+"checked": "yes"
+},
+{
+"question": "E_53",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Unfortunately I'm in pain, mostly behind my eyes, and it won't quit.",
+"checked": "yes"
+},
+{
+"question": "E_53",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "My right shoulder is absolutely killing me, love, has been all week.",
+"checked": "yes"
+},
+{
+"question": "E_53",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "It's like someone's twisting a knife in my gut.",
+"checked": "yes"
+},
+{
+"question": "E_53",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I can't put weight on this ankle without wincing and swearing.",
+"checked": "yes"
+},
+{
+"question": "E_53",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "There's this throbbing in my jaw that kept me up all night.",
+"checked": "yes"
+},
+{
+"question": "E_53",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I'm not in any pain, just really tired.",
+"checked": "no"
+},
+{
+"question": "E_53",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, nothing hurts, it's only this cough.",
+"checked": "no"
+},
+{
+"question": "E_53",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I don't have any pain, thankfully. I'm just dizzy sometimes.",
+"checked": "no"
+},
+{
+"question": "E_53",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "No pain at all, doctor, I came about the rash.",
+"checked": "no"
+},
+{
+"question": "E_53",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "Nothing hurts at all, I'm just worn out all the time.",
+"checked": "no"
+},
+{
+"question": "E_53",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I feel perfectly comfortable, it's only the itching that's driving me mad.",
+"checked": "no"
+},
+{
+"question": "E_53",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Honestly, physically I'm not sore or aching anywhere, just feeling queasy.",
+"checked": "no"
+},
+{
+"question": "E_53",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Doesn't hurt one bit, dear. It just looks a bit funny.",
+"checked": "no"
+},
+{
+"question": "E_220",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, it gets much worse when I take a deep breath.",
+"checked": "yes"
+},
+{
+"question": "E_220",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "It does, breathing in deeply really makes the pain sharper.",
+"checked": "yes"
+},
+{
+"question": "E_220",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, big breaths hurt way more, so I've been taking little ones.",
+"checked": "yes"
+},
+{
+"question": "E_220",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Definitely, if I breathe in deep the pain shoots right up.",
+"checked": "yes"
+},
+{
+"question": "E_220",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "Whenever I fill my lungs all the way, it stabs like mad.",
+"checked": "yes"
+},
+{
+"question": "E_220",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I've been sipping air, because a big gulp of it really gets me.",
+"checked": "yes"
+},
+{
+"question": "E_220",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Filling up my chest makes me wince and grab my side.",
+"checked": "yes"
+},
+{
+"question": "E_220",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "When the nurse had me inhale all the way, I nearly yelped.",
+"checked": "yes"
+},
+{
+"question": "E_220",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, taking a deep breath doesn't make it any worse.",
+"checked": "no"
+},
+{
+"question": "E_220",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, it hurts the same whether I breathe deep or not.",
+"checked": "no"
+},
+{
+"question": "E_220",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "It doesn't, deep breaths are fine for me.",
+"checked": "no"
+},
+{
+"question": "E_220",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not really, no, breathing in deeply doesn't change the pain.",
+"checked": "no"
+},
+{
+"question": "E_220",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "I can fill my lungs right up and it feels exactly the same.",
+"checked": "no"
+},
+{
+"question": "E_220",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Big gulps of air don't bother me one bit.",
+"checked": "no"
+},
+{
+"question": "E_220",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I did my yoga inhales this morning, totally comfortable the whole way through.",
+"checked": "no"
+},
+{
+"question": "E_220",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Puffing my chest right out makes zero difference to how it feels.",
+"checked": "no"
+},
+{
+"question": "E_151",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, both my ankles are really swollen.",
+"checked": "yes"
+},
+{
+"question": "E_151",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do have some swelling, mostly around my left wrist.",
+"checked": "yes"
+},
+{
+"question": "E_151",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, my face has swollen up since last night.",
+"checked": "yes"
+},
+{
+"question": "E_151",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "There's definitely swelling in my belly, it's been getting bigger all week.",
+"checked": "yes"
+},
+{
+"question": "E_151",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "My ankles have puffed up like two balloons.",
+"checked": "yes"
+},
+{
+"question": "E_151",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I can't get my wedding ring off, my fingers are like sausages.",
+"checked": "yes"
+},
+{
+"question": "E_151",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "There's a big puffy lump on my knee that wasn't there Friday.",
+"checked": "yes"
+},
+{
+"question": "E_151",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My left calf is way bigger around than the right one now.",
+"checked": "yes"
+},
+{
+"question": "E_151",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I haven't got any swelling anywhere.",
+"checked": "no"
+},
+{
+"question": "E_151",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, nothing's swollen as far as I can see.",
+"checked": "no"
+},
+{
+"question": "E_151",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I don't have any swelling, just the headaches.",
+"checked": "no"
+},
+{
+"question": "E_151",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "No swelling at all, I checked this morning.",
+"checked": "no"
+},
+{
+"question": "E_151",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "Everything's its normal size, my rings and shoes fit like always.",
+"checked": "no"
+},
+{
+"question": "E_151",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I had a good look in the mirror, and nothing's puffed up anywhere.",
+"checked": "no"
+},
+{
+"question": "E_151",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My legs and hands look exactly how they always do, skinny as ever.",
+"checked": "no"
+},
+{
+"question": "E_151",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Haven't noticed any puffiness or lumps anywhere at all, love.",
+"checked": "no"
+},
+{
+"question": "E_196",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I had surgery two weeks ago on my hernia.",
+"checked": "yes"
+},
+{
+"question": "E_196",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I did, I had my appendix out earlier this month.",
+"checked": "yes"
+},
+{
+"question": "E_196",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, I had knee surgery about ten days ago.",
+"checked": "yes"
+},
+{
+"question": "E_196",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I had surgery last week, just a small one on my hand.",
+"checked": "yes"
+},
+{
+"question": "E_196",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "They took my gallbladder out about two weeks back.",
+"checked": "yes"
+},
+{
+"question": "E_196",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I've still got the stitches from when they fixed my hip last Monday.",
+"checked": "yes"
+},
+{
+"question": "E_196",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Ten days ago I was on the operating table getting my tonsils removed.",
+"checked": "yes"
+},
+{
+"question": "E_196",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "The surgeon put pins in my wrist just this past Friday.",
+"checked": "yes"
+},
+{
+"question": "E_196",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I haven't had any surgery in the last month.",
+"checked": "no"
+},
+{
+"question": "E_196",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, no operations recently at all.",
+"checked": "no"
+},
+{
+"question": "E_196",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't had surgery this month, or all year actually.",
+"checked": "no"
+},
+{
+"question": "E_196",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "No surgery lately, the last one was when I was a kid.",
+"checked": "no"
+},
+{
+"question": "E_196",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "The only time I've been under the knife was back in 2009.",
+"checked": "no"
+},
+{
+"question": "E_196",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Never been on an operating table in my whole life, touch wood.",
+"checked": "no"
+},
+{
+"question": "E_196",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "It's been a good five years since anyone's cut me open.",
+"checked": "no"
+},
+{
+"question": "E_196",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My hip operation is booked for spring, and I've had nothing done before then.",
+"checked": "no"
+},
+{
+"question": "E_106",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I do. They diagnosed me with heart failure about three years ago.",
+"checked": "yes"
+},
+{
+"question": "E_106",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have heart failure, love. Take water pills for it every morning.",
+"checked": "yes"
+},
+{
+"question": "E_106",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Unfortunately, yeah. My cardiologist says it's congestive heart failure.",
+"checked": "yes"
+},
+{
+"question": "E_106",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "That's right, heart failure. I was in the hospital with it last spring.",
+"checked": "yes"
+},
+{
+"question": "E_106",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "My cardiologist says my pump's too weak, and I'm on water pills for it.",
+"checked": "yes"
+},
+{
+"question": "E_106",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Since 2021 the old ticker can't push blood around like it should, the specialist told me.",
+"checked": "yes"
+},
+{
+"question": "E_106",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "They measured my ejection fraction at twenty-five percent, and I've been treated for it ever since.",
+"checked": "yes"
+},
+{
+"question": "E_106",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Afraid so, the ticker's been giving out for a while, and the clinic monitors it monthly.",
+"checked": "yes"
+},
+{
+"question": "E_106",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I don't have heart failure.",
+"checked": "no"
+},
+{
+"question": "E_106",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, never been told I've got anything like heart failure.",
+"checked": "no"
+},
+{
+"question": "E_106",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I've got high blood pressure, but not heart failure, thank goodness.",
+"checked": "no"
+},
+{
+"question": "E_106",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Heart failure? Not me. My doctor checked and said I don't have it.",
+"checked": "no"
+},
+{
+"question": "E_106",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My cardiologist scanned everything last month and said the ticker pumps perfectly.",
+"checked": "no"
+},
+{
+"question": "E_106",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "The old ticker's in great shape, according to every doctor I've ever seen.",
+"checked": "no"
+},
+{
+"question": "E_106",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Had a full cardiac workup in October, and it all came back completely normal.",
+"checked": "no"
+},
+{
+"question": "E_106",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Only thing wrong with me is this bad knee, the ticker's strong as an ox.",
+"checked": "no"
+},
+{
+"question": "E_214",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I've been wheezing when I breathe out, mostly at night.",
+"checked": "yes"
+},
+{
+"question": "E_214",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, there's a wheeze every time I let my breath out.",
+"checked": "yes"
+},
+{
+"question": "E_214",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, actually. My wife says I wheeze when I exhale.",
+"checked": "yes"
+},
+{
+"question": "E_214",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Definitely wheezing. It's been going on since that cold two weeks ago.",
+"checked": "yes"
+},
+{
+"question": "E_214",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "Every time I breathe out, there's this high whistling from my chest.",
+"checked": "yes"
+},
+{
+"question": "E_214",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My husband says I whistle like a kettle whenever I let air out.",
+"checked": "yes"
+},
+{
+"question": "E_214",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Breathing out, I get a squeaky, musical noise, like an old accordion.",
+"checked": "yes"
+},
+{
+"question": "E_214",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "The grandkids keep asking why my chest whistles when I blow air out.",
+"checked": "yes"
+},
+{
+"question": "E_214",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I haven't noticed any wheezing at all.",
+"checked": "no"
+},
+{
+"question": "E_214",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, no wheeze when I breathe out.",
+"checked": "no"
+},
+{
+"question": "E_214",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I'm not wheezing, just feeling a bit tired lately.",
+"checked": "no"
+},
+{
+"question": "E_214",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Can't say I have. There's been no wheezing that I've heard.",
+"checked": "no"
+},
+{
+"question": "E_214",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My breathing out is completely silent, same as it's always been.",
+"checked": "no"
+},
+{
+"question": "E_214",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Air goes out smooth and quiet, not a whistle or squeak to be heard.",
+"checked": "no"
+},
+{
+"question": "E_214",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I sleep right beside my wife, and she says my breathing's perfectly quiet.",
+"checked": "no"
+},
+{
+"question": "E_214",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Breathing out is as quiet as a mouse for me, even lying down.",
+"checked": "no"
+},
+{
+"question": "E_201",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I've had a cough for about a week now.",
+"checked": "yes"
+},
+{
+"question": "E_201",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, I do, and it's driving me up the wall.",
+"checked": "yes"
+},
+{
+"question": "E_201",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I've got a dry cough that keeps me up at night.",
+"checked": "yes"
+},
+{
+"question": "E_201",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Sure do. This cough just won't shift, honestly.",
+"checked": "yes"
+},
+{
+"question": "E_201",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "I've been hacking away all week, and my ribs are sore from it.",
+"checked": "yes"
+},
+{
+"question": "E_201",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My chest keeps barking at night and wakes up the whole house.",
+"checked": "yes"
+},
+{
+"question": "E_201",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Can't get through a sentence without hacking into my sleeve lately.",
+"checked": "yes"
+},
+{
+"question": "E_201",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I've gone through two bags of lozenges trying to stop this hacking.",
+"checked": "yes"
+},
+{
+"question": "E_201",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I don't have a cough.",
+"checked": "no"
+},
+{
+"question": "E_201",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, not coughing at all, just a headache.",
+"checked": "no"
+},
+{
+"question": "E_201",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't had any cough, thankfully.",
+"checked": "no"
+},
+{
+"question": "E_201",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not a cough in sight, doctor. It's mainly my stomach.",
+"checked": "no"
+},
+{
+"question": "E_201",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My throat and chest have been totally calm, it's just this sore ankle.",
+"checked": "no"
+},
+{
+"question": "E_201",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Haven't hacked even once, not so much as a tickle.",
+"checked": "no"
+},
+{
+"question": "E_201",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Nothing like that going on, my chest has been perfectly quiet.",
+"checked": "no"
+},
+{
+"question": "E_201",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I sleep right through without any hacking or throat clearing, ask my wife.",
+"checked": "no"
+},
+{
+"question": "E_77",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I'm coughing up way more phlegm than usual, and it's green.",
+"checked": "yes"
+},
+{
+"question": "E_77",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, my cough's bringing up yellow gunk now.",
+"checked": "yes"
+},
+{
+"question": "E_77",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do. There's a lot more sputum than I normally get.",
+"checked": "yes"
+},
+{
+"question": "E_77",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Definitely, the cough is wet and the stuff coming up is brownish.",
+"checked": "yes"
+},
+{
+"question": "E_77",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "When I hack, up comes thick green gunk that wasn't there before.",
+"checked": "yes"
+},
+{
+"question": "E_77",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I'm filling tissue after tissue with yellow muck from deep in my chest.",
+"checked": "yes"
+},
+{
+"question": "E_77",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Lately I'm hacking up twice the phlegm I normally would, love.",
+"checked": "yes"
+},
+{
+"question": "E_77",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Every morning I bring up this rusty-looking goo from my lungs, which is new for me.",
+"checked": "yes"
+},
+{
+"question": "E_77",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, my cough is dry, nothing comes up.",
+"checked": "no"
+},
+{
+"question": "E_77",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, I don't have a cough like that.",
+"checked": "no"
+},
+{
+"question": "E_77",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I do cough a bit, but the phlegm's clear and the normal amount.",
+"checked": "no"
+},
+{
+"question": "E_77",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I'm not coughing at all, so there's no coloured phlegm or anything.",
+"checked": "no"
+},
+{
+"question": "E_77",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "It's just a dry, tickly hack, and my tissues stay completely empty.",
+"checked": "no"
+},
+{
+"question": "E_77",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "What little comes up is clear, and it's the same small amount as always.",
+"checked": "no"
+},
+{
+"question": "E_77",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My chest has been totally quiet, so there's nothing for me to spit out.",
+"checked": "no"
+},
+{
+"question": "E_77",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Just my old smoker's hack, bringing up the same bit of clear stuff as ever.",
+"checked": "no"
+},
+{
+"question": "E_21",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, my lung just collapsed out of nowhere when I was nineteen.",
+"checked": "yes"
+},
+{
+"question": "E_21",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, twice actually. The doctors said it happened all on its own.",
+"checked": "yes"
+},
+{
+"question": "E_21",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Unfortunately I have. I was just sitting watching telly and my lung went down.",
+"checked": "yes"
+},
+{
+"question": "E_21",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "That's happened to me, yeah, back in 2015, without any injury or anything.",
+"checked": "yes"
+},
+{
+"question": "E_21",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "Mine just caved in while I was reading, and they had to put a tube in.",
+"checked": "yes"
+},
+{
+"question": "E_21",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "One side deflated out of the blue at uni. Scariest week of my life, honestly.",
+"checked": "yes"
+},
+{
+"question": "E_21",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "The surgeon stuck my lung to the ribs after it gave way by itself a second time.",
+"checked": "yes"
+},
+{
+"question": "E_21",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Funny you ask, I was only walking the dog when it popped, completely unprovoked.",
+"checked": "yes"
+},
+{
+"question": "E_21",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I've never had my lung collapse on its own.",
+"checked": "no"
+},
+{
+"question": "E_21",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, never had one of those, thank goodness.",
+"checked": "no"
+},
+{
+"question": "E_21",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't, love. My brother did, but it's never happened to me.",
+"checked": "no"
+},
+{
+"question": "E_21",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not me, never. I'd remember something like that.",
+"checked": "no"
+},
+{
+"question": "E_21",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "Both of mine have stayed fully blown up my whole life, touch wood.",
+"checked": "no"
+},
+{
+"question": "E_21",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "That's one thing that's passed me by completely, though my cousin went through it.",
+"checked": "no"
+},
+{
+"question": "E_21",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Never once, as far as any doctor has told me.",
+"checked": "no"
+},
+{
+"question": "E_21",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My breathing bags have always stayed puffed up, never needed a tube or anything.",
+"checked": "no"
+},
+{
+"question": "E_123",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I've got COPD. Diagnosed about six years ago now.",
+"checked": "yes"
+},
+{
+"question": "E_123",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do, sadly. All those years of smoking caught up with me.",
+"checked": "yes"
+},
+{
+"question": "E_123",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, the doctor says it's COPD, so I'm on two inhalers.",
+"checked": "yes"
+},
+{
+"question": "E_123",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "That's right, I have it. Mine's the emphysema kind.",
+"checked": "yes"
+},
+{
+"question": "E_123",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "The specialist told me I've got emphysema, so I puff on my inhalers every morning.",
+"checked": "yes"
+},
+{
+"question": "E_123",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Forty years on the fags wrecked my airways for good, that's what the breathing clinic says.",
+"checked": "yes"
+},
+{
+"question": "E_123",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "It's on my records, love. I'm on oxygen at night because of it.",
+"checked": "yes"
+},
+{
+"question": "E_123",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Sadly I'm one of those people. My breathing tests confirmed it back in the spring.",
+"checked": "yes"
+},
+{
+"question": "E_123",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I don't have COPD.",
+"checked": "no"
+},
+{
+"question": "E_123",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, nobody's ever told me I've got anything like that.",
+"checked": "no"
+},
+{
+"question": "E_123",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I don't, no. Just a bit of hay fever in summer.",
+"checked": "no"
+},
+{
+"question": "E_123",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not that one, no. I had the breathing test and it was fine.",
+"checked": "no"
+},
+{
+"question": "E_123",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My breathing tests came back completely normal last month, so I'm all clear there.",
+"checked": "no"
+},
+{
+"question": "E_123",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Never smoked, run three times a week, and my airways are in grand shape.",
+"checked": "no"
+},
+{
+"question": "E_123",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "That's not something I suffer from, thankfully. My dad did, though.",
+"checked": "no"
+},
+{
+"question": "E_123",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "The nurse had me blow in the tube and said everything looked perfectly healthy.",
+"checked": "no"
+},
+{
+"question": "E_5",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I had fluid on my lungs last winter.",
+"checked": "yes"
+},
+{
+"question": "E_5",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, yeah. They drained nearly two litres off the right one.",
+"checked": "yes"
+},
+{
+"question": "E_5",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "That's happened to me, when I had that really bad pneumonia.",
+"checked": "yes"
+},
+{
+"question": "E_5",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yep, my lungs filled up with water after my operation.",
+"checked": "yes"
+},
+{
+"question": "E_5",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "They stuck a needle in my back and drained off about a litre around my breathing bags.",
+"checked": "yes"
+},
+{
+"question": "E_5",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "The hospital gave me water tablets because I was practically drowning from the inside.",
+"checked": "yes"
+},
+{
+"question": "E_5",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Last spring the X-ray showed water sloshing around in there, so they kept me in.",
+"checked": "yes"
+},
+{
+"question": "E_5",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Doctor called it an effusion, and they had a tube in my side for days.",
+"checked": "yes"
+},
+{
+"question": "E_5",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I've never had fluid in my lungs.",
+"checked": "no"
+},
+{
+"question": "E_5",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, never had that problem at all.",
+"checked": "no"
+},
+{
+"question": "E_5",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't, no, not even when I had that nasty flu.",
+"checked": "no"
+},
+{
+"question": "E_5",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Never, as far as I know. My ankles swell, but that's it.",
+"checked": "no"
+},
+{
+"question": "E_5",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "Every scan I've had showed everything bone dry in there.",
+"checked": "no"
+},
+{
+"question": "E_5",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "That's never happened to me, thank the Lord. My mum went through it, though.",
+"checked": "no"
+},
+{
+"question": "E_5",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Nobody's ever needed to drain anything out of me or mentioned water building up.",
+"checked": "no"
+},
+{
+"question": "E_5",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "The doctor listened last week and said it all sounded perfectly clear, same as always.",
+"checked": "no"
+},
+{
+"question": "E_105",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I had a heart attack back in 2019.",
+"checked": "yes"
+},
+{
+"question": "E_105",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do get angina, mostly when I'm climbing the stairs.",
+"checked": "yes"
+},
+{
+"question": "E_105",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, both actually. The attack first, then the chest pains after.",
+"checked": "yes"
+},
+{
+"question": "E_105",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, I'm afraid. I carry my spray for the angina everywhere.",
+"checked": "yes"
+},
+{
+"question": "E_105",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "I've had two stents put in after my ticker gave out at work.",
+"checked": "yes"
+},
+{
+"question": "E_105",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "There's a tightness right across here when I walk uphill, so I use my little spray.",
+"checked": "yes"
+},
+{
+"question": "E_105",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My cardiac arrest scare was actually a coronary, and I've been on tablets since.",
+"checked": "yes"
+},
+{
+"question": "E_105",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Back in May the ambulance rushed me in with a blocked artery that had damaged the muscle.",
+"checked": "yes"
+},
+{
+"question": "E_105",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, never had a heart attack or any chest pain.",
+"checked": "no"
+},
+{
+"question": "E_105",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, nothing like that, thank God.",
+"checked": "no"
+},
+{
+"question": "E_105",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't, and I don't get angina either.",
+"checked": "no"
+},
+{
+"question": "E_105",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Never, love. My ticker's one thing that hasn't given me bother.",
+"checked": "no"
+},
+{
+"question": "E_105",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My ticker's been checked over and it's strong as an ox, never a twinge.",
+"checked": "no"
+},
+{
+"question": "E_105",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I can jog up five flights without any tightness, and my cardiogram was spotless.",
+"checked": "no"
+},
+{
+"question": "E_105",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Neither one, touch wood. Dad had both, so I get checked every year.",
+"checked": "no"
+},
+{
+"question": "E_105",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Nothing's ever troubled me in that department, and the cardiologist sent me away happy.",
+"checked": "no"
+},
+{
+"question": "E_79",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I do, about half a pack a day.",
+"checked": "yes"
+},
+{
+"question": "E_79",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I'm a smoker, have been since I was sixteen.",
+"checked": "yes"
+},
+{
+"question": "E_79",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, I still smoke. I know, I know, I should quit.",
+"checked": "yes"
+},
+{
+"question": "E_79",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do smoke cigarettes, mostly when work gets stressful.",
+"checked": "yes"
+},
+{
+"question": "E_79",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "About a pack a day since I was nineteen, give or take.",
+"checked": "yes"
+},
+{
+"question": "E_79",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I usually step outside for one with my morning coffee, and several more after.",
+"checked": "yes"
+},
+{
+"question": "E_79",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Marlboro Lights are my weakness, I go through a carton pretty fast.",
+"checked": "yes"
+},
+{
+"question": "E_79",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My wife keeps nagging me to give them up, but I still light up daily.",
+"checked": "yes"
+},
+{
+"question": "E_79",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I don't smoke at all.",
+"checked": "no"
+},
+{
+"question": "E_79",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I've never smoked a cigarette in my life, honestly.",
+"checked": "no"
+},
+{
+"question": "E_79",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, not me. Can't stand the smell of cigarettes.",
+"checked": "no"
+},
+{
+"question": "E_79",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I don't smoke anymore, I quit about ten years ago.",
+"checked": "no"
+},
+{
+"question": "E_79",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "Never touched one in my life, my dad's coughing put me right off.",
+"checked": "no"
+},
+{
+"question": "E_79",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I gave them up back in 2009 and haven't had a single puff since.",
+"checked": "no"
+},
+{
+"question": "E_79",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Me? My lungs have only ever had fresh air, thank you very much.",
+"checked": "no"
+},
+{
+"question": "E_79",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Tried one behind the school at fourteen, got sick, and that was the end of that.",
+"checked": "no"
+},
+{
+"question": "E_118",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I had pneumonia a couple of winters ago.",
+"checked": "yes"
+},
+{
+"question": "E_118",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, once when I was little and again last year.",
+"checked": "yes"
+},
+{
+"question": "E_118",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, pneumonia put me in the hospital back in 2018.",
+"checked": "yes"
+},
+{
+"question": "E_118",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I've had it, and it was absolutely awful.",
+"checked": "yes"
+},
+{
+"question": "E_118",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "Spent five days in hospital once with a nasty lung infection, the kind with fluid and everything.",
+"checked": "yes"
+},
+{
+"question": "E_118",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Back in 2015 the X-ray showed my right lung all clogged up with infection.",
+"checked": "yes"
+},
+{
+"question": "E_118",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Mum says I was on a drip at age three because my lungs were badly infected.",
+"checked": "yes"
+},
+{
+"question": "E_118",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Oh, that lung thing knocked me flat for a month, doctor confirmed it on the scan.",
+"checked": "yes"
+},
+{
+"question": "E_118",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I've never had pneumonia.",
+"checked": "no"
+},
+{
+"question": "E_118",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't ever had pneumonia, thank goodness.",
+"checked": "no"
+},
+{
+"question": "E_118",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, never had it, though my sister did.",
+"checked": "no"
+},
+{
+"question": "E_118",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Never had pneumonia, just the odd bout of bronchitis.",
+"checked": "no"
+},
+{
+"question": "E_118",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My lungs have never given me anything worse than a bit of a cough.",
+"checked": "no"
+},
+{
+"question": "E_118",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Knock on wood, I've dodged that one my whole life.",
+"checked": "no"
+},
+{
+"question": "E_118",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "That's one thing I've been lucky enough to never catch, unlike my poor husband.",
+"checked": "no"
+},
+{
+"question": "E_118",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Never once has a doctor told me I had an infection down in my lungs.",
+"checked": "no"
+},
+{
+"question": "E_104",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I take a pill for my blood pressure every morning.",
+"checked": "yes"
+},
+{
+"question": "E_104",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do have high blood pressure, runs in the family.",
+"checked": "yes"
+},
+{
+"question": "E_104",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, it's high. Doctor put me on lisinopril last spring.",
+"checked": "yes"
+},
+{
+"question": "E_104",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I'm on blood pressure medication, have been for years.",
+"checked": "yes"
+},
+{
+"question": "E_104",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "I pop an amlodipine every morning so my numbers don't shoot through the roof.",
+"checked": "yes"
+},
+{
+"question": "E_104",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Doctor says I've got hypertension, so I'm watching the salt.",
+"checked": "yes"
+},
+{
+"question": "E_104",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Last reading was 165 over 100, and they keep telling me it's always up there.",
+"checked": "yes"
+},
+{
+"question": "E_104",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "There's a little water tablet I swallow daily to keep my hypertension in check.",
+"checked": "yes"
+},
+{
+"question": "E_104",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, my blood pressure is fine and I take nothing for it.",
+"checked": "no"
+},
+{
+"question": "E_104",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I don't have high blood pressure, never have.",
+"checked": "no"
+},
+{
+"question": "E_104",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, no blood pressure problems and no pills for it.",
+"checked": "no"
+},
+{
+"question": "E_104",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "My blood pressure's always been normal, and I'm not on anything.",
+"checked": "no"
+},
+{
+"question": "E_104",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "Nurse checked it last month, 118 over 76, said it was perfect, and I'm not on anything.",
+"checked": "no"
+},
+{
+"question": "E_104",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "The cuff always gives me textbook numbers, and there isn't a single pill in my cabinet.",
+"checked": "no"
+},
+{
+"question": "E_104",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Doc says my readings are spot on, nothing to fix there.",
+"checked": "no"
+},
+{
+"question": "E_104",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "That's one worry I don't have, mine always comes back completely normal without any pills.",
+"checked": "no"
+},
+{
+"question": "E_116",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I had a cold last week.",
+"checked": "yes"
+},
+{
+"question": "E_116",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, caught a cold from my grandson a few days ago.",
+"checked": "yes"
+},
+{
+"question": "E_116",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, I've still got a bit of that cold now.",
+"checked": "yes"
+},
+{
+"question": "E_116",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I did have a cold, started about ten days back.",
+"checked": "yes"
+},
+{
+"question": "E_116",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "I've been sniffling and sneezing since Monday, went through two boxes of tissues.",
+"checked": "yes"
+},
+{
+"question": "E_116",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My nose was all stuffed up and runny just a few days ago.",
+"checked": "yes"
+},
+{
+"question": "E_116",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "The kids brought home a bug, and I've had the sniffles and sore throat since Friday.",
+"checked": "yes"
+},
+{
+"question": "E_116",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Still a bit bunged up, started sneezing about five days ago, typical winter thing.",
+"checked": "yes"
+},
+{
+"question": "E_116",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I haven't had a cold recently.",
+"checked": "no"
+},
+{
+"question": "E_116",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I've not had a cold in months, actually.",
+"checked": "no"
+},
+{
+"question": "E_116",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, no colds for me lately.",
+"checked": "no"
+},
+{
+"question": "E_116",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't had one in the last two weeks, or even this year.",
+"checked": "no"
+},
+{
+"question": "E_116",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "Been fit as a fiddle all month, not so much as a sniffle.",
+"checked": "no"
+},
+{
+"question": "E_116",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My nose has been perfectly clear and my throat's felt fine for ages.",
+"checked": "no"
+},
+{
+"question": "E_116",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Everyone at the office is sneezing, but somehow I've escaped it completely this whole month.",
+"checked": "no"
+},
+{
+"question": "E_116",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Last time I had the sniffles was way back in spring.",
+"checked": "no"
+},
+{
+"question": "E_124",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I've had asthma since I was about six.",
+"checked": "yes"
+},
+{
+"question": "E_124",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, the doctor gave me a blue inhaler after a bad chest infection.",
+"checked": "yes"
+},
+{
+"question": "E_124",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yep, asthma. I still carry my puffer everywhere, especially in winter.",
+"checked": "yes"
+},
+{
+"question": "E_124",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I don't have asthma as far as I know, but I have had to use a bronchodilator before.",
+"checked": "yes"
+},
+{
+"question": "E_124",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "My blue puffer goes everywhere with me, love, it's in my handbag right now.",
+"checked": "yes"
+},
+{
+"question": "E_124",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Back in school I always sat out cross-country until I'd taken two puffs.",
+"checked": "yes"
+},
+{
+"question": "E_124",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "There was that night in 2019 they put me on a nebuliser to open my airways.",
+"checked": "yes"
+},
+{
+"question": "E_124",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Mum still nags me to pack my inhaler every time I go to football.",
+"checked": "yes"
+},
+{
+"question": "E_124",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, never had asthma and never needed one of those inhalers.",
+"checked": "no"
+},
+{
+"question": "E_124",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, my lungs have always been fine, nothing like that.",
+"checked": "no"
+},
+{
+"question": "E_124",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't, not asthma and not any kind of bronchodilator.",
+"checked": "no"
+},
+{
+"question": "E_124",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Never. My brother's got asthma, but I've never had it or used anything for it.",
+"checked": "no"
+},
+{
+"question": "E_124",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My breathing's always been grand, and I've never once held an inhaler in my life.",
+"checked": "no"
+},
+{
+"question": "E_124",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "That's my sister's department, love. My chest has never given me a day's bother.",
+"checked": "no"
+},
+{
+"question": "E_124",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Ran marathons for twenty years and never needed so much as a single puff of anything.",
+"checked": "no"
+},
+{
+"question": "E_124",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Doctors have checked my lungs loads of times and never found a thing or prescribed anything for them.",
+"checked": "no"
+},
+{
+"question": "E_157",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, both arms, both legs, and all around my lips, since yesterday.",
+"checked": "yes"
+},
+{
+"question": "E_157",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, it's like pins and needles in my hands, feet and mouth.",
+"checked": "yes"
+},
+{
+"question": "E_157",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, my arms and legs keep going numb, and my mouth tingles too.",
+"checked": "yes"
+},
+{
+"question": "E_157",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Definitely. It's been happening all week, all four limbs and around my mouth. Really weird.",
+"checked": "yes"
+},
+{
+"question": "E_157",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "It's like pins and needles all over my hands, feet and lips since this morning.",
+"checked": "yes"
+},
+{
+"question": "E_157",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My lips feel like the dentist jabbed them, and all four limbs are fizzing too.",
+"checked": "yes"
+},
+{
+"question": "E_157",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Both hands and both feet keep going to sleep, and my lips are all prickly.",
+"checked": "yes"
+},
+{
+"question": "E_157",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Ever since Tuesday I can barely feel my fingers or toes, and my lips are buzzing.",
+"checked": "yes"
+},
+{
+"question": "E_157",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I haven't had any numbness or tingling anywhere.",
+"checked": "no"
+},
+{
+"question": "E_157",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, arms, legs and mouth all feel completely normal.",
+"checked": "no"
+},
+{
+"question": "E_157",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not at all, nothing like that lately, thank goodness.",
+"checked": "no"
+},
+{
+"question": "E_157",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't, no. It's mainly this headache that's bothering me.",
+"checked": "no"
+},
+{
+"question": "E_157",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My hands, feet and lips all feel exactly the way they always do.",
+"checked": "no"
+},
+{
+"question": "E_157",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I can feel every finger and toe perfectly well, and my lips are grand.",
+"checked": "no"
+},
+{
+"question": "E_157",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Nothing funny going on there, love. It's only my tummy that's playing up.",
+"checked": "no"
+},
+{
+"question": "E_157",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "All four limbs and my lips are working and feeling perfectly normal, thanks.",
+"checked": "no"
+},
+{
+"question": "E_81",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I've had anxiety for years now.",
+"checked": "yes"
+},
+{
+"question": "E_81",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do, I've been on tablets for it since university.",
+"checked": "yes"
+},
+{
+"question": "E_81",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, pretty much constantly. I worry about everything, and my doctor's diagnosed it.",
+"checked": "yes"
+},
+{
+"question": "E_81",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Unfortunately I do. It's been a long-term thing since my divorce.",
+"checked": "yes"
+},
+{
+"question": "E_81",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "My mind's been racing with worry nearly every single day since I was a teenager.",
+"checked": "yes"
+},
+{
+"question": "E_81",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I've been seeing a therapist for years because I just can't stop fretting.",
+"checked": "yes"
+},
+{
+"question": "E_81",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Honestly, I can't remember the last day I wasn't on edge about something.",
+"checked": "yes"
+},
+{
+"question": "E_81",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "The doctor put me on sertraline ages ago for my constant worrying, and I still need it.",
+"checked": "yes"
+},
+{
+"question": "E_81",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I don't have anxiety.",
+"checked": "no"
+},
+{
+"question": "E_81",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, I'm pretty relaxed most of the time, to be honest.",
+"checked": "no"
+},
+{
+"question": "E_81",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not me. I get nervous before exams, but nothing ongoing.",
+"checked": "no"
+},
+{
+"question": "E_81",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I don't, never been diagnosed or struggled with anything like that.",
+"checked": "no"
+},
+{
+"question": "E_81",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "I'm about as laid-back as they come, love. Nothing much ever rattles me.",
+"checked": "no"
+},
+{
+"question": "E_81",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My wife says I'm so calm it drives her mad, and she's right.",
+"checked": "no"
+},
+{
+"question": "E_81",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I sleep like a baby and hardly ever fret about anything.",
+"checked": "no"
+},
+{
+"question": "E_81",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Worrying's never been my thing. I just take each day as it comes and feel fine.",
+"checked": "no"
+},
+{
+"question": "E_111",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I honestly thought I was going to die.",
+"checked": "yes"
+},
+{
+"question": "E_111",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I did, when the chest pain hit I was terrified that was it.",
+"checked": "yes"
+},
+{
+"question": "E_111",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, it felt like I was dying, really scary.",
+"checked": "yes"
+},
+{
+"question": "E_111",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Absolutely. I even told my husband I didn't think I'd make it.",
+"checked": "yes"
+},
+{
+"question": "E_111",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "I genuinely thought that was it for me, I was saying my goodbyes.",
+"checked": "yes"
+},
+{
+"question": "E_111",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My whole life flashed before my eyes and I was sure my number was up.",
+"checked": "yes"
+},
+{
+"question": "E_111",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I rang my daughter to tell her where the will was, just in case.",
+"checked": "yes"
+},
+{
+"question": "E_111",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Honestly, I didn't expect to see tomorrow morning. Scared me senseless.",
+"checked": "yes"
+},
+{
+"question": "E_111",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I never felt like I was dying.",
+"checked": "no"
+},
+{
+"question": "E_111",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, it's uncomfortable, but I wasn't scared for my life.",
+"checked": "no"
+},
+{
+"question": "E_111",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not at all, I just figured it was something that needed checking.",
+"checked": "no"
+},
+{
+"question": "E_111",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I wasn't afraid of that, it's more annoying than anything.",
+"checked": "no"
+},
+{
+"question": "E_111",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "It's just a nuisance, really. I never thought it was anything that serious.",
+"checked": "no"
+},
+{
+"question": "E_111",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I was more bothered about missing my shift than about my safety.",
+"checked": "no"
+},
+{
+"question": "E_111",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Never crossed my mind that I was in any real danger, love.",
+"checked": "no"
+},
+{
+"question": "E_111",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I figured I'd be right as rain in a day or two, so I stayed pretty calm.",
+"checked": "no"
+},
+{
+"question": "E_218",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, it gets worse when I'm active and eases off once I rest.",
+"checked": "yes"
+},
+{
+"question": "E_218",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Oh definitely, climbing stairs sets it off, and sitting down calms it.",
+"checked": "yes"
+},
+{
+"question": "E_218",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "It does. Walking the dog brings it on, stopping makes it settle.",
+"checked": "yes"
+},
+{
+"question": "E_218",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, whenever I push myself it flares up, then resting helps a lot.",
+"checked": "yes"
+},
+{
+"question": "E_218",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "I mow half the lawn, it kicks in, then ten minutes in my chair sorts it.",
+"checked": "yes"
+},
+{
+"question": "E_218",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Carrying groceries upstairs is murder, but once I flop on the couch I'm fine.",
+"checked": "yes"
+},
+{
+"question": "E_218",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My wife makes me stop on every hill until it passes, and it always does.",
+"checked": "yes"
+},
+{
+"question": "E_218",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Sitting around, I feel grand. Chasing my grandkids, it hits me hard every time.",
+"checked": "yes"
+},
+{
+"question": "E_218",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, moving around doesn't make it worse, and resting doesn't help either.",
+"checked": "no"
+},
+{
+"question": "E_218",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not really, it feels the same whether I'm exercising or just sitting.",
+"checked": "no"
+},
+{
+"question": "E_218",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nah, activity has nothing to do with it, from what I can tell.",
+"checked": "no"
+},
+{
+"question": "E_218",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "It doesn't. I can jog and it's no different than lying on the sofa.",
+"checked": "no"
+},
+{
+"question": "E_218",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "I did a whole spin class and it stayed exactly like it was at breakfast.",
+"checked": "no"
+},
+{
+"question": "E_218",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Gardening or napping, it's all the same, it just does whatever it wants.",
+"checked": "no"
+},
+{
+"question": "E_218",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Honestly it bugs me most in my armchair, and hauling boxes changes nothing.",
+"checked": "no"
+},
+{
+"question": "E_218",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I've tried taking it easy all week, and it hasn't budged, same as when I worked.",
+"checked": "no"
+},
+{
+"question": "E_67",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I wake up choking or gasping for air some nights.",
+"checked": "yes"
+},
+{
+"question": "E_67",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do, a few times a week I can't breathe and it wakes me.",
+"checked": "yes"
+},
+{
+"question": "E_67",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, happens at night, I jolt awake feeling like I'm suffocating.",
+"checked": "yes"
+},
+{
+"question": "E_67",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Oh, for sure. Last night I woke up totally out of breath again.",
+"checked": "yes"
+},
+{
+"question": "E_67",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "Around 3 a.m. I shoot upright, clawing for air, and it scares my husband silly.",
+"checked": "yes"
+},
+{
+"question": "E_67",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I've started sleeping by the open window because I keep waking up gasping.",
+"checked": "yes"
+},
+{
+"question": "E_67",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Twice this week I was sound asleep, then suddenly couldn't get any air in.",
+"checked": "yes"
+},
+{
+"question": "E_67",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My partner says I bolt up spluttering in the night, and I remember the panic.",
+"checked": "yes"
+},
+{
+"question": "E_67",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I don't wake up choking or short of breath.",
+"checked": "no"
+},
+{
+"question": "E_67",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Never had that happen, my breathing's fine all night.",
+"checked": "no"
+},
+{
+"question": "E_67",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, nothing like that wakes me up.",
+"checked": "no"
+},
+{
+"question": "E_67",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not at all, I haven't had any trouble breathing while sleeping.",
+"checked": "no"
+},
+{
+"question": "E_67",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "I sleep like a log till the alarm, breathing easy the whole way.",
+"checked": "no"
+},
+{
+"question": "E_67",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "The only thing getting me up at night is my bladder, honestly.",
+"checked": "no"
+},
+{
+"question": "E_67",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My wife says I snooze peacefully all night, and I never stir till morning.",
+"checked": "no"
+},
+{
+"question": "E_67",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Once I'm out, I'm out. Air goes in and out just fine until sunrise.",
+"checked": "no"
+},
+{
+"question": "E_217",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, lying down makes it worse, and sitting up eases it.",
+"checked": "yes"
+},
+{
+"question": "E_217",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "It does, I feel much better once I sit upright.",
+"checked": "yes"
+},
+{
+"question": "E_217",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, flat on my back is awful, sitting up really helps.",
+"checked": "yes"
+},
+{
+"question": "E_217",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Definitely. Whenever I lie down it gets bad, then getting up settles it.",
+"checked": "yes"
+},
+{
+"question": "E_217",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "I've been sleeping in the recliner because the bed just sets it off.",
+"checked": "yes"
+},
+{
+"question": "E_217",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I stack four pillows now, otherwise it gets so much worse at bedtime.",
+"checked": "yes"
+},
+{
+"question": "E_217",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Soon as my head hits the mattress it starts, and propping myself upright calms it.",
+"checked": "yes"
+},
+{
+"question": "E_217",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Last night I ended up perched on the edge of the bed just to get relief.",
+"checked": "yes"
+},
+{
+"question": "E_217",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, lying down doesn't make it any worse.",
+"checked": "no"
+},
+{
+"question": "E_217",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not really, sitting up or lying flat feels exactly the same.",
+"checked": "no"
+},
+{
+"question": "E_217",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nah, my position doesn't change anything.",
+"checked": "no"
+},
+{
+"question": "E_217",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "It doesn't. Actually, I feel a bit better when I'm lying down.",
+"checked": "no"
+},
+{
+"question": "E_217",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "I stretch out flat on the sofa and that's when I feel my best.",
+"checked": "no"
+},
+{
+"question": "E_217",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Sitting, sprawled, curled up, it couldn't care less how I am.",
+"checked": "no"
+},
+{
+"question": "E_217",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "One flat pillow, on my back all night, and it's no different than daytime.",
+"checked": "no"
+},
+{
+"question": "E_217",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Propping myself up did nothing at all, so I went back to lying flat.",
+"checked": "no"
+},
+{
+"question": "E_91",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I took my temperature and it was 101.5.",
+"checked": "yes"
+},
+{
+"question": "E_91",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do, I've been burning up since last night.",
+"checked": "yes"
+},
+{
+"question": "E_91",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, I've had a fever for two days now.",
+"checked": "yes"
+},
+{
+"question": "E_91",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Think so, I feel really feverish, hot and shivery all over.",
+"checked": "yes"
+},
+{
+"question": "E_91",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "The thermometer said 39.2 this morning, so I came straight in.",
+"checked": "yes"
+},
+{
+"question": "E_91",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Mum felt my forehead and said I'm absolutely boiling.",
+"checked": "yes"
+},
+{
+"question": "E_91",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I'm sweating buckets one minute and shivering under three blankets the next, reading 102.",
+"checked": "yes"
+},
+{
+"question": "E_91",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My little gadget beeped red at 38.8 around lunchtime.",
+"checked": "yes"
+},
+{
+"question": "E_91",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I haven't had a fever.",
+"checked": "no"
+},
+{
+"question": "E_91",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, I checked and my temperature's normal.",
+"checked": "no"
+},
+{
+"question": "E_91",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not that I've noticed, I don't feel hot at all.",
+"checked": "no"
+},
+{
+"question": "E_91",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I don't, no chills or anything like that either.",
+"checked": "no"
+},
+{
+"question": "E_91",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "Thermometer read 36.7 this morning, bang on normal for me.",
+"checked": "no"
+},
+{
+"question": "E_91",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My daughter felt my forehead and said I'm cool as a cucumber.",
+"checked": "no"
+},
+{
+"question": "E_91",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Checked it three times today, never went above 98.6.",
+"checked": "no"
+},
+{
+"question": "E_91",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I've felt perfectly comfortable temperature-wise, not hot, not sweaty, no shivers.",
+"checked": "no"
+},
+{
+"question": "E_94",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I've had the chills since last night, can't seem to get warm.",
+"checked": "yes"
+},
+{
+"question": "E_94",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Oh, definitely. I was shivering so bad my teeth were clacking.",
+"checked": "yes"
+},
+{
+"question": "E_94",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, mostly in the evenings, then I get all sweaty after.",
+"checked": "yes"
+},
+{
+"question": "E_94",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, shivers on and off for two days now, it's miserable.",
+"checked": "yes"
+},
+{
+"question": "E_94",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "My teeth were chattering all night, even under three blankets.",
+"checked": "yes"
+},
+{
+"question": "E_94",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I keep shaking like a leaf and I can't warm up.",
+"checked": "yes"
+},
+{
+"question": "E_94",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My husband says the whole bed was trembling from me last night.",
+"checked": "yes"
+},
+{
+"question": "E_94",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I've been sat by the heater in two jumpers, still quaking.",
+"checked": "yes"
+},
+{
+"question": "E_94",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I haven't had any chills at all.",
+"checked": "no"
+},
+{
+"question": "E_94",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, no shivers. Just this cough that won't quit.",
+"checked": "no"
+},
+{
+"question": "E_94",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't had any of that, thankfully.",
+"checked": "no"
+},
+{
+"question": "E_94",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not once, I've felt a normal temperature the whole time.",
+"checked": "no"
+},
+{
+"question": "E_94",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "I've been perfectly toasty the whole time, honestly.",
+"checked": "no"
+},
+{
+"question": "E_94",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My body's stayed steady and comfortable, nothing like that going on.",
+"checked": "no"
+},
+{
+"question": "E_94",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Haven't needed so much as an extra blanket, and nothing's been trembling.",
+"checked": "no"
+},
+{
+"question": "E_94",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "If anything I've been comfy in a T-shirt, teeth perfectly still.",
+"checked": "no"
+},
+{
+"question": "E_34",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I've got breast cancer and I'm having chemo at the moment.",
+"checked": "yes"
+},
+{
+"question": "E_34",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do, unfortunately. It's in my lung and they're still treating it.",
+"checked": "yes"
+},
+{
+"question": "E_34",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, prostate cancer. Found it back in the spring, still dealing with it.",
+"checked": "yes"
+},
+{
+"question": "E_34",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Sadly I do, it's in the bowel and it's ongoing.",
+"checked": "yes"
+},
+{
+"question": "E_34",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "I've got my next round of chemo on Tuesday for the tumour.",
+"checked": "yes"
+},
+{
+"question": "E_34",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "The oncologist says the lymphoma's still growing, so we're switching treatment.",
+"checked": "yes"
+},
+{
+"question": "E_34",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "They found a tumour in my pancreas last month, and it's malignant.",
+"checked": "yes"
+},
+{
+"question": "E_34",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I'm halfway through radiation, love, the thing in my throat is still there.",
+"checked": "yes"
+},
+{
+"question": "E_34",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I don't have any cancer right now.",
+"checked": "no"
+},
+{
+"question": "E_34",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, never had cancer in my life.",
+"checked": "no"
+},
+{
+"question": "E_34",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not anymore, I had it years ago but I'm all clear now.",
+"checked": "no"
+},
+{
+"question": "E_34",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I don't, thank goodness. Everything's come back fine.",
+"checked": "no"
+},
+{
+"question": "E_34",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "I beat it back in 2015 and every scan since has been clear.",
+"checked": "no"
+},
+{
+"question": "E_34",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Never in my life has a doctor found anything like that in me.",
+"checked": "no"
+},
+{
+"question": "E_34",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My screenings last month all came back completely clean, thank goodness.",
+"checked": "no"
+},
+{
+"question": "E_34",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I've been in full remission for six years, discharged from oncology and everything.",
+"checked": "no"
+},
+{
+"question": "E_109",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I had a DVT in my left leg about three years ago.",
+"checked": "yes"
+},
+{
+"question": "E_109",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, actually. Got one after my knee operation.",
+"checked": "yes"
+},
+{
+"question": "E_109",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, once, after a long flight to Australia.",
+"checked": "yes"
+},
+{
+"question": "E_109",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I did have deep vein thrombosis, back when I was pregnant.",
+"checked": "yes"
+},
+{
+"question": "E_109",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "I had a big clot in my calf after my hip surgery.",
+"checked": "yes"
+},
+{
+"question": "E_109",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My leg swelled right up once, scan showed a clot, months on blood thinners.",
+"checked": "yes"
+},
+{
+"question": "E_109",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Back in 2019 they found a clot deep in my thigh.",
+"checked": "yes"
+},
+{
+"question": "E_109",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Why do you think I wear these compression socks? That leg clot in May.",
+"checked": "yes"
+},
+{
+"question": "E_109",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I've never had a DVT.",
+"checked": "no"
+},
+{
+"question": "E_109",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, never had a blood clot in my legs or anywhere.",
+"checked": "no"
+},
+{
+"question": "E_109",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not that I've ever had, and I'd remember something like that.",
+"checked": "no"
+},
+{
+"question": "E_109",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't, though my mum did. Just not me.",
+"checked": "no"
+},
+{
+"question": "E_109",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My legs have always been fine, never once been told I had a clot.",
+"checked": "no"
+},
+{
+"question": "E_109",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "That's something my brother's dealt with, but I've been spared completely.",
+"checked": "no"
+},
+{
+"question": "E_109",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Doctors have never found a clot in me, not a single time.",
+"checked": "no"
+},
+{
+"question": "E_109",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I've never needed blood thinners or had a clot anywhere in my life.",
+"checked": "no"
+},
+{
+"question": "E_110",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I was stuck in bed for five days with my back.",
+"checked": "yes"
+},
+{
+"question": "E_110",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have. Couldn't get up for nearly a week after the operation.",
+"checked": "yes"
+},
+{
+"question": "E_110",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, about two weeks ago I was laid up for four days.",
+"checked": "yes"
+},
+{
+"question": "E_110",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I was, the flu flattened me for a good five days.",
+"checked": "yes"
+},
+{
+"question": "E_110",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "I was flat on my back from the 2nd to the 9th of this month.",
+"checked": "yes"
+},
+{
+"question": "E_110",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "After my hip op last fortnight, I spent a solid week in bed.",
+"checked": "yes"
+},
+{
+"question": "E_110",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My daughter had to bring me a bedpan from Monday through to Saturday recently.",
+"checked": "yes"
+},
+{
+"question": "E_110",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Earlier this month I was bedridden for almost a week, couldn't even shower.",
+"checked": "yes"
+},
+{
+"question": "E_110",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I've been up and about the whole time.",
+"checked": "no"
+},
+{
+"question": "E_110",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, nothing like that in the past month.",
+"checked": "no"
+},
+{
+"question": "E_110",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't, I've been going to work as usual.",
+"checked": "no"
+},
+{
+"question": "E_110",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not at all, the most I've had is one lazy Sunday.",
+"checked": "no"
+},
+{
+"question": "E_110",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "I've been walking the dog every single morning this past month.",
+"checked": "no"
+},
+{
+"question": "E_110",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Been on my feet at the shop all month, haven't missed a shift.",
+"checked": "no"
+},
+{
+"question": "E_110",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Longest I've stayed in bed lately is a Sunday lie-in till ten.",
+"checked": "no"
+},
+{
+"question": "E_110",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I was out dancing Saturday and gardening most of the month, love.",
+"checked": "no"
+},
+{
+"question": "E_45",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I've been coughing up blood since Tuesday, and it's frightening me.",
+"checked": "yes"
+},
+{
+"question": "E_45",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, a few streaks of blood when I cough in the mornings.",
+"checked": "yes"
+},
+{
+"question": "E_45",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Unfortunately, yeah. Bright red blood came up twice last night.",
+"checked": "yes"
+},
+{
+"question": "E_45",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "There's been blood coming up when I cough, about a spoonful or so.",
+"checked": "yes"
+},
+{
+"question": "E_45",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "The tissue had bright red streaks on it after my last hacking fit.",
+"checked": "yes"
+},
+{
+"question": "E_45",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My hankie looks like I've had a nosebleed, only it came from my chest.",
+"checked": "yes"
+},
+{
+"question": "E_45",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Twice this week the sink turned pink after I hacked up that gunk.",
+"checked": "yes"
+},
+{
+"question": "E_45",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Lately there's been red stuff mixed in with my phlegm, love, and it scares me.",
+"checked": "yes"
+},
+{
+"question": "E_45",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I haven't been coughing up any blood.",
+"checked": "no"
+},
+{
+"question": "E_45",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, it's a dry cough and there's never been blood.",
+"checked": "no"
+},
+{
+"question": "E_45",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I've not coughed up blood at all, thank goodness.",
+"checked": "no"
+},
+{
+"question": "E_45",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Definitely not, I'd have come in straight away if I'd seen blood.",
+"checked": "no"
+},
+{
+"question": "E_45",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "Whatever I hack up is just clear or a bit white, that's all.",
+"checked": "no"
+},
+{
+"question": "E_45",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My tissues have stayed perfectly clean, apart from ordinary snot.",
+"checked": "no"
+},
+{
+"question": "E_45",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Nothing red has ever come out of my chest, doc.",
+"checked": "no"
+},
+{
+"question": "E_45",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I check the hankie every time, and it's only ever plain old phlegm.",
+"checked": "no"
+},
+{
+"question": "E_155",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, my heart's been racing, especially when I lie down at night.",
+"checked": "yes"
+},
+{
+"question": "E_155",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do get palpitations, mostly after I climb the stairs.",
+"checked": "yes"
+},
+{
+"question": "E_155",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Oh yeah, it keeps skipping beats and it really worries me.",
+"checked": "yes"
+},
+{
+"question": "E_155",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "My heartbeat's definitely irregular lately, like it misses one and then thumps.",
+"checked": "yes"
+},
+{
+"question": "E_155",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "It's like a drum solo going off in my chest while I'm just sitting.",
+"checked": "yes"
+},
+{
+"question": "E_155",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My ticker keeps doing little flips and then galloping to catch up.",
+"checked": "yes"
+},
+{
+"question": "E_155",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "There's this fluttering under my ribs, like a trapped bird, most evenings.",
+"checked": "yes"
+},
+{
+"question": "E_155",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My watch keeps warning me my pulse is 140 while I'm watching telly.",
+"checked": "yes"
+},
+{
+"question": "E_155",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, my heart hasn't been racing or skipping at all.",
+"checked": "no"
+},
+{
+"question": "E_155",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, no palpitations that I've noticed.",
+"checked": "no"
+},
+{
+"question": "E_155",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't felt my heart beating fast or irregularly, honestly.",
+"checked": "no"
+},
+{
+"question": "E_155",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not at all, my heartbeat feels completely normal to me.",
+"checked": "no"
+},
+{
+"question": "E_155",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My ticker's been ticking along steady as a grandfather clock.",
+"checked": "no"
+},
+{
+"question": "E_155",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Everything in my chest feels calm and regular, same as always.",
+"checked": "no"
+},
+{
+"question": "E_155",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I honestly never notice it thumping away in there, it just does its job.",
+"checked": "no"
+},
+{
+"question": "E_155",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "The nurse took my pulse and it was slow and even, just how it feels to me.",
+"checked": "no"
+},
+{
+"question": "E_50",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I've been sweating way more than usual this past week.",
+"checked": "yes"
+},
+{
+"question": "E_50",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I have, I'm sweating buckets even when it's chilly.",
+"checked": "yes"
+},
+{
+"question": "E_50",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, loads of sweating, mostly at night, and it's embarrassing.",
+"checked": "yes"
+},
+{
+"question": "E_50",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Definitely, my sweating has gone up a lot since this started.",
+"checked": "yes"
+},
+{
+"question": "E_50",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "I've had to change my soaked sheets twice a night lately.",
+"checked": "yes"
+},
+{
+"question": "E_50",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My shirts are drenched by lunchtime, and I'm only sitting at a desk.",
+"checked": "yes"
+},
+{
+"question": "E_50",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I'm dripping like a tap, even with the window wide open in December.",
+"checked": "yes"
+},
+{
+"question": "E_50",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "My wife says the pillow's wringing wet every morning, and she's right.",
+"checked": "yes"
+},
+{
+"question": "E_50",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I'm not sweating any more than I normally do.",
+"checked": "no"
+},
+{
+"question": "E_50",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, no change in my sweating at all.",
+"checked": "no"
+},
+{
+"question": "E_50",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't noticed any extra sweating, to be honest.",
+"checked": "no"
+},
+{
+"question": "E_50",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not really, I sweat about the same as I always have.",
+"checked": "no"
+},
+{
+"question": "E_50",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My shirts and sheets have stayed as dry as ever.",
+"checked": "no"
+},
+{
+"question": "E_50",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "I'm bone dry, if anything I've been reaching for a cardigan.",
+"checked": "no"
+},
+{
+"question": "E_50",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Only the usual bit of dampness after the gym, same as always.",
+"checked": "no"
+},
+{
+"question": "E_50",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Nothing different there, I stay pretty dry unless it's roasting out.",
+"checked": "no"
+},
+{
+"question": "E_148",
+"yes": true,
+"roundabout": false,
+"tuning": true,
+"text": "Yes, I've felt nauseous all morning.",
+"checked": "yes"
+},
+{
+"question": "E_148",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "I do, I feel like I could vomit any minute.",
+"checked": "yes"
+},
+{
+"question": "E_148",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Yeah, the nausea's been awful, especially after I eat.",
+"checked": "yes"
+},
+{
+"question": "E_148",
+"yes": true,
+"roundabout": false,
+"tuning": false,
+"text": "Very much so, I feel sick and I've been retching since breakfast.",
+"checked": "yes"
+},
+{
+"question": "E_148",
+"yes": true,
+"roundabout": true,
+"tuning": true,
+"text": "My stomach's churning and I'd really like a bucket close by, please.",
+"checked": "yes"
+},
+{
+"question": "E_148",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Just the smell of food has me gagging and running for the toilet.",
+"checked": "yes"
+},
+{
+"question": "E_148",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "I feel dead queasy, like I've been on a rough ferry all day.",
+"checked": "yes"
+},
+{
+"question": "E_148",
+"yes": true,
+"roundabout": true,
+"tuning": false,
+"text": "Could we hurry? My breakfast is threatening to make a comeback.",
+"checked": "yes"
+},
+{
+"question": "E_148",
+"yes": false,
+"roundabout": false,
+"tuning": true,
+"text": "No, I don't feel nauseous at all.",
+"checked": "no"
+},
+{
+"question": "E_148",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Nope, no nausea and no urge to vomit.",
+"checked": "no"
+},
+{
+"question": "E_148",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "I haven't felt like throwing up, my stomach's fine.",
+"checked": "no"
+},
+{
+"question": "E_148",
+"yes": false,
+"roundabout": false,
+"tuning": false,
+"text": "Not at all, I'm not feeling sick in the slightest.",
+"checked": "no"
+},
+{
+"question": "E_148",
+"yes": false,
+"roundabout": true,
+"tuning": true,
+"text": "My stomach's perfectly settled, I could murder a bacon sandwich right now.",
+"checked": "no"
+},
+{
+"question": "E_148",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "The tummy's behaving itself, and I'm eating like a horse.",
+"checked": "no"
+},
+{
+"question": "E_148",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "Food's going down a treat and staying there, so all good.",
+"checked": "no"
+},
+{
+"question": "E_148",
+"yes": false,
+"roundabout": true,
+"tuning": false,
+"text": "My belly feels completely calm, it's just the other stuff bothering me.",
+"checked": "no"
+}
+]

@@ -42,6 +42,19 @@ diagnoses 1,681 others, over 40 random splits. It also tries starting from the m
 table in `results.json`, and a messy version where 1 answer in 10 is wrong.
 Results go to `learning_curve.json`.
 
+## Reading patients' own words
+
+~~~sh
+python make_replies.py --command "claude -p"   # writes replies.json, about 16 model calls
+python read_replies.py                         # Qwen reads them, needs the language service
+python read_replies.py --saved                 # same scoring from the saved readings, no Docker
+~~~
+
+A stronger model wrote 512 invented replies, half plain and half roundabout. The local Qwen
+0.5B model decides whether each means yes or no. A quarter choose the prompt and cutoff, and
+the rest are scored. Every test patient then answers with scored replies, and ModularAI sees
+only Qwen's readings. The replies are written by a model, so real patients may be harder to read.
+
 ## Limits
 
 - Findings are treated as independent once the condition is known.
