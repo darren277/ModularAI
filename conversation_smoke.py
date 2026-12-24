@@ -128,3 +128,38 @@ assert "budget" in call(question("Machine 42"))["question"]
 assert call(question("$50"), "comprehend")["observation"]["data"]["content"]["entity"] == "Machine 42"
 assert workspace(root + "/items") == items
 print("Integrated attention checks passed", state, flush=True)
+
+# An explicit request replaces the recorded payoffs with simulated ones.
+cid = str(uuid4())
+full = "Machine 42 is shaking. We have a budget of $100. What should we investigate first?"
+simulate = "Can you simulate those options before recommending one?"
+assert call(question(simulate))["status"] == "needs_clarification"
+opening = question(full)
+direct = call(opening)
+assert direct["routing"]["selected"] == "optimize" and "Check alignment" in direct["explanation"]
+ask = question(simulate)
+simulated = call(ask)
+assert simulated["status"] == "answered", simulated
+assert simulated["routing"]["selected"] == "simulate_then_optimize"
+assert simulated["incident_id"] == direct["incident_id"]
+assert simulated["inherited"]["budget"] == opening["request_id"]
+plan = workspace(root + "/items/" + simulated["plan_id"])["event"]["data"]
+assert workspace(root + "/items/" + plan["derived_from"][0])["event"]["type"] == "prediction.v1"
+# The demo alignment visit cannot start until hour 22 of 24.
+assert plan["content"]["decision"]["recommendation"] == "Check balance"
+assert call(ask) == simulated
+lower = call(question("What if we only have $50?"), "comprehend")
+assert lower["observation"]["data"]["content"]["simulation"]["budget"] == 50
+again = call(question(full + " Please simulate the options first."), "comprehend")
+assert "simulation" in again["observation"]["data"]["content"]
+assert "decision" in call(question(full), "comprehend")["observation"]["data"]["content"]
+plain = dict(profile, entity="Machine 44", scenario=None)
+workspace("/items", dict(workspace_id=ws, id=str(uuid4()), source="demo", type="constraint.v1",
+                         data={"content": {"language_profile": plain}}))
+for _ in range(80):
+    if len(workspace(root + "/language-profiles")) == 3:
+        break
+    sleep(.25)
+missing = call(question(full.replace("42", "44") + " Please simulate the options first."), "comprehend")
+assert missing["status"] == "needs_clarification" and "simulation" in missing["question"], missing
+print("Simulation request checks passed", root + "/conversations/" + cid, flush=True)

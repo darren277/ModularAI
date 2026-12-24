@@ -35,6 +35,21 @@ class LanguageProfile(BaseModel, extra="forbid"):
     aliases: list[Label] = Field(default_factory=list, max_length=12)
     explain: Effect
     actions: list[Action] = Field(min_length=1, max_length=32)
+    scenario: dict[str, JsonValue] | None = None
+
+    @model_validator(mode="after")
+    def check_scenario(self):
+        if self.scenario is None:
+            return self
+        # The simulator validates timing. Here the alternatives must stay the same.
+        rows = self.scenario.get("actions")
+        expected = sorted((a.name, a.cause, a.cost) for a in self.actions)
+        if not isinstance(rows, list) or not all(
+                isinstance(a, dict) and isinstance(a.get("name"), str) and isinstance(a.get("cause"), str)
+                and type(a.get("cost")) is int for a in rows
+        ) or sorted((a["name"], a["cause"], a["cost"]) for a in rows) != expected:
+            raise ValueError("Scenario must match the profile's action names, causes and costs")
+        return self
 
 
 class Data(BaseModel):
