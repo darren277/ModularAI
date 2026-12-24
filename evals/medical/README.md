@@ -1,0 +1,49 @@
+# Diagnosis comparison on synthetic patients
+
+**Research demo only. Do not use it for real patients.**
+
+ModularAI and a language model question the same synthetic patients, who all
+complain of shortness of breath and have one of 8 conditions. Each side sees the
+age and sex, asks up to 4 yes/no questions from the same list of 32, and names the
+likeliest condition after every answer.
+
+~~~sh
+python compare_patients.py --offline               # every test patient, no Docker
+python compare_patients.py --command "claude -p"   # both sides, first 40 patients
+~~~
+
+The second command needs the full local stack and makes about 450 model calls, 3 at a time.
+
+| Group | Symptom rates it uses |
+|---|---|
+| ModularAI, DDXPlus rates | Counted from separate DDXPlus patients |
+| ModularAI, the model's rates | A table the model wrote from its own knowledge |
+| Model, own knowledge | None, only the starting odds |
+| Model, given DDXPlus rates | The same table as the first group |
+
+## How ModularAI does it
+
+Each answer updates an exact Bayesian network in the existing Julia service. Exactly
+one condition is present, so three yes/no bits name it and every finding depends on
+those bits. That fits the service's limit of 16 variables with age and 4 answers.
+
+The next question is the one expected to leave the least uncertainty. The script works
+this out, because no ModularAI service does it yet. Every step goes through the
+workspace, so each belief is saved with a link to the evidence behind it.
+
+## Limits
+
+- Findings are treated as independent once the condition is known.
+- DDXPlus comes from a medical knowledge base, and its patients follow simple rules.
+  Doing well here does not show that anything works on real patients.
+- Every DDXPlus pneumonia patient has a rash, so the rash questions are left out.
+- Sex is shown to the model but ModularAI ignores it. It is close to even in all 8 conditions.
+- Every patient has one of the 8 conditions. Real patients may have something else, or two at once.
+
+## Data
+
+`patients.json` is derived from [DDXPlus (English)](https://doi.org/10.6084/m9.figshare.22687585)
+by Fansi Tchango, Goel, Wen, Martel and Ghosn, which its authors
+[release under CC-BY](https://github.com/mila-iqia/ddxplus). It keeps 8 conditions, 32 questions,
+age and sex. To rebuild it, download the evidence, validation and test files and run
+`python make_patients.py FOLDER`.
