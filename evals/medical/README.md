@@ -55,6 +55,18 @@ A stronger model wrote 512 invented replies, half plain and half roundabout. The
 the rest are scored. Every test patient then answers with scored replies, and ModularAI sees
 only Qwen's readings. The replies are written by a model, so real patients may be harder to read.
 
+### Comparing models on new replies
+
+~~~sh
+python make_replies.py --command "claude -p" --out replies_new.json --avoid replies.json
+python compare_readers.py --read "Qwen 0.5B"   # the stack's own model, several minutes
+python compare_readers.py                      # compare the saved readings, no Docker
+~~~
+
+`--host` reads with another llama.cpp server on the `modularai_default` network. Each model
+picks its prompt on the older replies, and the cutoff and ask-again rule were fixed before
+the new replies were read. `readers.json` holds the readings.
+
 ## Limits
 
 - Findings are treated as independent once the condition is known.

@@ -37,7 +37,7 @@ from concurrent.futures import ThreadPoolExecutor
 from urllib.request import Request,urlopen
 def read(m):
     body=dict(temperature=0,max_tokens=1,logprobs=True,top_logprobs=20,messages=[dict(role="system",content=m[0]),dict(role="user",content=m[1])])
-    r=json.load(urlopen(Request("http://language-model:8080/v1/chat/completions",json.dumps(body).encode(),{"Content-Type":"application/json"}),timeout=120))
+    r=json.load(urlopen(Request("http://"+sys.argv[1]+":8080/v1/chat/completions",json.dumps(body).encode(),{"Content-Type":"application/json"}),timeout=120))
     p={"yes":1e-9,"no":1e-9}
     for t in r["choices"][0]["logprobs"]["content"][0]["top_logprobs"]:
         w=t["token"].strip().lower()
@@ -47,10 +47,10 @@ with ThreadPoolExecutor(4) as pool: print(json.dumps(list(pool.map(read,json.loa
 '''
 
 
-def qwen(prompt, rows):
+def qwen(prompt, rows, host="language-model"):
     system, user = PROMPTS[prompt]
     messages = [[system, user.format(q=QUESTIONS[r["question"]], t=r["text"])] for r in rows]
-    done = subprocess.run(["docker", "exec", "-i", "modularai-linguistic-1", "python", "-c", LOOP], text=True,
+    done = subprocess.run(["docker", "exec", "-i", "modularai-linguistic-1", "python", "-c", LOOP, host], text=True,
                           input=json.dumps(messages), encoding="utf-8", capture_output=True, timeout=900)
     if done.returncode:
         raise SystemExit(done.stderr[-500:])
