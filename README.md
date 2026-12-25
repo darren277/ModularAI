@@ -1068,6 +1068,15 @@ still be asked. A question with a needs list is considered only if the message h
 of those words. Without the embedding model, only the complaint and age are used.
 python evals/medical/read_openings.py scores this on messages written by Claude.
 
+The patient can correct one answer at any time, even after the result, for example
+"no, I don't have a cough" or "I never said I had a fever". The first changes the answer
+and the second removes it, so it may be asked again. "You misread that" puts it back. The
+correction is saved as a new observation that weighs the conditions by how much better
+the new answer fits than the old one. The belief comes out as if the new answer had been
+given all along, and the old one stays in the history. If a message sounds like a
+correction but not which answer it means, nothing changes and the service asks.
+python evals/medical/read_corrections.py scores this.
+
 Findings are treated as independent once the
 condition is known, so the percentages run too confident. The profile's note is
 shown at the start and with the result.

@@ -97,3 +97,17 @@ then a second request marks what each message settles. Of the first 120, 40 set 
 symptoms are read and 80 were then used to fix how casual wording is understood, so only
 the fresh 80 are a clean score. The messages are written by a model, so real patients may
 be harder to read.
+
+## Correcting one answer
+
+~~~sh
+python make_corrections.py --command "claude -p"           # writes corrections.json, 34 model calls
+python make_corrections.py --command "claude -p" --fresh   # 70 more in corrections_new.json, 14 calls
+python read_corrections.py                                  # scores the fresh ones, needs the full stack
+~~~
+
+Each case is an interview part way through with one or two wrong answers on record, and a
+message that corrects them. A second request marks what each message changes, and the score
+uses that. The first 170 set how corrections are read, along with ordinary replies, so only
+the fresh 70 are a clean score. medical_demo.py --patients 40 also counts ordinary replies
+that were taken for corrections.
