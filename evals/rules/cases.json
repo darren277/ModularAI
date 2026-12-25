@@ -1,0 +1,5200 @@
+{
+ "test": [
+  {
+   "id": "51babca010f4b993d19f9162c906be6ea42748e2",
+   "source": "https://www.uscis.gov/greencard/eligibility-categories",
+   "text": "# Green Card through Employment\n\nYou may be eligible to apply as a Immigrant worker, if you are:\n\n* Are a second preference immigrant worker, meaning you:\n** Are a member of a profession that requires an advanced degree, or\n** Have exceptional ability in the sciences, arts, or business, or\n** Are seeking a national interest waiver",
+   "question": "Could I be eligible to apply as a Immigrant Worker?",
+   "cases": [
+    {
+     "scenario": "My profession involves medicinal research.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a second preference immigrant worker, meaning: are you a member of a profession that requires an advanced degree?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a a theoretical physicist.",
+     "said": [
+      [
+       "Are you a second preference immigrant worker, meaning: are you a member of a profession that requires an advanced degree?",
+       "No"
+      ],
+      [
+       "Do you have exceptional ability in the sciences, arts, or business?",
+       "No"
+      ],
+      [
+       "Are you seeking a national interest waiver?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a Are a member of a profession that requires an advanced degree",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a construction worker seeking a national interest waiver.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a second preference immigrant worker, meaning: are you a member of a profession that requires an advanced degree?",
+       "No"
+      ],
+      [
+       "Do you have exceptional ability in the sciences, arts, or business?",
+       "No"
+      ],
+      [
+       "Are you seeking a national interest waiver?",
+       "Yes"
+      ],
+      [
+       "Are you a Are a member of a profession that requires an advanced degree",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I have a Ph.D in Physics from Brown University.",
+     "said": [
+      [
+       "Are you a second preference immigrant worker, meaning: are you a member of a profession that requires an advanced degree?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you have exceptional ability in the sciences, arts, or business?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I have not been to a university, and have no notable skills. I am not applying for any interest waiver. I will need to go to Japan for treatment for a rare condition.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a second preference immigrant worker, meaning: are you a member of a profession that requires an advanced degree?",
+       "No"
+      ],
+      [
+       "Do you have exceptional ability in the sciences, arts, or business?",
+       "No"
+      ],
+      [
+       "Are you seeking a national interest waiver?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "f8460eb1e4b4bbceedc3e383752eefbe8e14d44f",
+   "source": "https://www.benefits.gov/benefits/benefit-details/375",
+   "text": "Agricultural producers and owners of non-industrial private forestland and Tribes are eligible to apply for EQIP. Eligible land includes cropland, rangeland, pastureland, non-industrial private forestland and other farm or ranch lands.",
+   "question": "Am I eligible to apply for EQIP?",
+   "cases": [
+    {
+     "scenario": "I own farm land, but we haven't been farming on it or harvesting any woodland from the property.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an agricultural producer?",
+       "No"
+      ],
+      [
+       "Are you an owner of non-industrial private forestland?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "The land is cropland.",
+     "said": [
+      [
+       "Are you an agricultural producer?",
+       "No"
+      ],
+      [
+       "Are you an owner of non-industrial private forestland?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is the land cropland, rangeland, pastureland, non-industrial private forestland and other farm or ranch lands?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I produce agricultural goods",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an agricultural producer?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "The land is industrial public forestland.",
+     "said": [
+      [
+       "Are you an agricultural producer?",
+       "No"
+      ],
+      [
+       "Are you an owner of non-industrial private forestland?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is the land cropland, rangeland, pastureland, non-industrial private forestland and other farm or ranch lands?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am an accountant from a timber company currently applying for tax credits, and I do not own any private forest area. The energy supplier has nothing to do with my application.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an agricultural producer?",
+       "No"
+      ],
+      [
+       "Are you an owner of non-industrial private forestland?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "0b47842b7acbd8a4213a705cdb35d1b14a29da78",
+   "source": "https://www.doh.wa.gov/YouandYourFamily/Marijuana/MedicalMarijuana/PatientInformation/PossessionAmounts",
+   "text": "## Non-recognition card holders\n\nPatients and designated providers who aren't entered into the database are limited to four plants and six ounces of usable marijuana even if a higher number of plants is indicated on their authorization. Patients and designated providers who aren't entered into the database have only an affirmative defense to criminal prosecution.",
+   "question": "Can I purchase this amount of marijuana?",
+   "cases": [
+    {
+     "scenario": "I would only like to purchase three plants and I'd also only like to buy 3 ounces",
+     "said": [],
+     "evidence": [
+      [
+       "Do you want to purchase more than four plants and six ounces of usable marijuana?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I have questions about marijuana. Unfortunately, last time I checked I was not present in the database.",
+     "said": [
+      [
+       "Do you want to purchase more than four plants and six ounces of usable marijuana?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "are you entered into the database?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "Last time I called the woman was able to find me in the computer so all my information is in fact in the computer but I don't use any of the foreign profits I make to pay for my any of the costs associate with going to Cambridge.",
+     "said": [
+      [
+       "Do you want to purchase more than four plants and six ounces of usable marijuana?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "are you entered into the database?",
+       "Yes"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "There is a service I run.  It allows my customers to download music files.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you want to purchase more than four plants and six ounces of usable marijuana?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'd like to purchase eight plants  and 10 ounces of usable pot, but I'm not currently enrolled in the database",
+     "said": [],
+     "evidence": [
+      [
+       "Do you want to purchase more than four plants and six ounces of usable marijuana?",
+       "Yes"
+      ],
+      [
+       "are you entered into the database?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "dffa51d4440e80a48dcb08e50176d3a2d0da179a",
+   "source": "https://www.doh.wa.gov/YouandYourFamily/Marijuana/MedicalMarijuana/PatientInformation/PossessionAmounts",
+   "text": "# Medical Marijuana\n\nGrow in their home:\n\n* Four plants for personal medical use, and\n* Possess up to six ounces of usable marijuana produced from their plants.",
+   "question": "Can I purchase this amount of marijuana?",
+   "cases": [
+    {
+     "scenario": "I have four plants.  I could say that I like to smoke medically, but that'd be a lie.  I really don't smoke a lot, but once a month or so, my friends and I like to smoke and chill out.",
+     "said": [],
+     "evidence": [
+      [
+       "Are your four plants for personal medical use?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I have a few medical marijuana plants.  There are about four of them on my property and right now there is around a pound of weed ready to smoke.",
+     "said": [],
+     "evidence": [
+      [
+       "Are your four plants for personal medical use?",
+       "Yes"
+      ],
+      [
+       "Do you possess more than 6 ounces of usable marijuana produced from their plants?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "All of the four plants I have are for medical purposes, and I think I have currently have about 3 ounces from the plants",
+     "said": [],
+     "evidence": [
+      [
+       "Are your four plants for personal medical use?",
+       "Yes"
+      ],
+      [
+       "Do you possess more than 6 ounces of usable marijuana produced from their plants?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I've been growing weed for a couple years.  I have a couple bags of marijuana in my house right now, but some of it is for my friends.  I grow it mainly for me, but I give some to them when they stop by.",
+     "said": [
+      [
+       "Are your four plants for personal medical use?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you possess more than 6 ounces of usable marijuana produced from their plants?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I do not possess any marijuana.",
+     "said": [
+      [
+       "Are your four plants for personal medical use?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you possess more than 6 ounces of usable marijuana produced from their plants?",
+       "No"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "8bd298614f6a9bab79ce22e9243c25f6ac1c7dab",
+   "source": "https://www.gov.uk/tax-credits-if-moving-country-or-travelling/you-live-outside-the-uk",
+   "text": "## Your partner’s a Crown servant posted overseas\n\nYou may be able to claim tax credits if your partner’s a Crown servant posted outside the UK and you:\n\n* live with your partner while they work abroad\n* live in the UK while your partner works abroad",
+   "question": "May I be able to claim tax credits?",
+   "cases": [
+    {
+     "scenario": "I graduated from Withington Girls' School three years ago and my husband that I married last year and myself both work in Manchester.",
+     "said": [
+      [
+       "Do you live with your partner while they work abroad?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you live in the UK while your partner works abroad?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a 23 year old man from the United Kingdom. I do live with my partner when she works abroad, and my income went down by £10,000.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you live with your partner while they work abroad?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm living in London right now.  My husband is working overseas in Africa.  I asked for a transfer to be closer, but they don't have any branches near him.",
+     "said": [
+      [
+       "Do you live with your partner while they work abroad?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you live in the UK while your partner works abroad?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm currently living in France while my partner is working in Sweden.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you live with your partner while they work abroad?",
+       "No"
+      ],
+      [
+       "Do you live in the UK while your partner works abroad?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "My husband and I moved to London for a few years.  When he was working there, we lived in an apartment downtown.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you live with your partner while they work abroad?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "804a82b02e80cced6150f5a4d2c4664e2079b3d4",
+   "source": "https://www.gov.uk/housing-benefit/what-youll-get",
+   "text": "### Sharing bedrooms\n\nOne spare bedroom is allowed for:\n\n* an approved foster carer who is between placements but only for up to 52 weeks from the end of the last placement\n* a newly approved foster carer for up to 52 weeks from the date of approval if no child is placed with them during that time",
+   "question": "Am I allowed to have a spare bedroom?",
+   "cases": [
+    {
+     "scenario": "I am a newly appointed foster carer who is not between placements.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an approved foster carer who is between placements but only for up to 52 weeks from the end of the last placement?",
+       "No"
+      ],
+      [
+       "Are you a newly appointment foster carer?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "No, I do not do foster care. My sponsor is a facility of higher education.",
+     "said": [
+      [
+       "Are you an approved foster carer who is between placements but only for up to 52 weeks from the end of the last placement?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a newly appointment foster carer?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I have been a foster carer for the last ten years. My last placement was 18 weeks ago and I am hoping to get another child to help soon.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an approved foster carer who is between placements but only for up to 52 weeks from the end of the last placement?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I was just last month approved to be a foster care parent",
+     "said": [
+      [
+       "Are you an approved foster carer who is between placements but only for up to 52 weeks from the end of the last placement?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a newly appointment foster carer?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I have been a foster parent for over 12 years with my husband. We have fostered more than 30 children.",
+     "said": [
+      [
+       "Are you an approved foster carer who is between placements but only for up to 52 weeks from the end of the last placement?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a newly appointment foster carer?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "37df6e9609da4ab3ea30416c03a2e2057e4cb087",
+   "source": "https://www.benefits.gov/benefits/benefit-details/1499",
+   "text": "To be eligible, the business must be operated for profit and fall within the size standards set by the Small Business Administration (SBA).",
+   "question": "Is my business eligible?",
+   "cases": [
+    {
+     "scenario": "I am wondering about eligibility. My business is a charity, and it's only 14 grams.",
+     "said": [],
+     "evidence": [
+      [
+       "Is your business operated for profit?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a 63 year old man from the United States who runs his own business. My business is operated for profit, and it does fall within the size standards set by the Small Business Administration.",
+     "said": [],
+     "evidence": [
+      [
+       "Is your business operated for profit?",
+       "Yes"
+      ],
+      [
+       "Does it fall within the size standards set by the SBA?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "No my business has too many employees to meet the requirements for the Small Business Administration.",
+     "said": [
+      [
+       "Is your business operated for profit?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Does it fall within the size standards set by the SBA?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I run a 501(c)(3) organization that assists offshore workers like myself. I need a product that will be risk-free so as not to endanger the good work we do.",
+     "said": [],
+     "evidence": [
+      [
+       "Is your business operated for profit?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I just hired my third employee and believe we should have a banner year with profits nearing 55,000 for our new little savings and loan company, all done without the assistance of any governmental support!",
+     "said": [
+      [
+       "Is your business operated for profit?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Does it fall within the size standards set by the SBA?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "11ffab95dea1307297bacc470bd950312f0752ae",
+   "source": "https://www.gov.uk/claim-benefits-abroad/jobseekers-allowance",
+   "text": "#  3. Jobseeker's Allowance\n\nSome countries outside the EEA have social security agreements with the UK. This means that if you’ve paid enough National Insurance contributions in the UK, you may be able to get unemployment benefits in:\n\n* Bosnia and Herzegovina\n* Channel Islands\n* Kosovo\n* Macedonia",
+   "question": "May I be able to get unemployment benefits in this country?",
+   "cases": [
+    {
+     "scenario": "I am in Kosovo, but I have not paid enough National Insurance contributions in the UK.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you in Kosovo?",
+       "Yes"
+      ],
+      [
+       "Have you paid enough National Insurance contributions in the UK?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I just lost my job.  I was working full time at a pharmacy in Canada.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you in Kosovo?",
+       "No"
+      ],
+      [
+       "Are you in Macedonia?",
+       "No"
+      ],
+      [
+       "Are you in the Channel Islands?",
+       "No"
+      ],
+      [
+       "Are you in Bosnia and Herzegovina?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am in Bosnia and Herzegovina. I do not get the Guarantee Credit element of Pension Credit.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you in Kosovo?",
+       "No"
+      ],
+      [
+       "Are you in Macedonia?",
+       "No"
+      ],
+      [
+       "Are you in the Channel Islands?",
+       "No"
+      ],
+      [
+       "Are you in Bosnia and Herzegovina?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a 43 year old woman currently residing in Kosovo. I have paid a large amount of National Insurance in the United Kingdom.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you in Kosovo?",
+       "Yes"
+      ],
+      [
+       "Have you paid enough National Insurance contributions in the UK?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "Yes, I just moved to the Channel Islands. No, I am not married or getting married.",
+     "said": [
+      [
+       "Are you in Kosovo?",
+       "No"
+      ],
+      [
+       "Are you in Macedonia?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you in the Channel Islands?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "6caf9133bae99483d1b08da7c20158a258a69eb6",
+   "source": "https://www.benefits.gov/benefits/benefit-details/4396",
+   "text": "Medicare Savings Programs (MSP) are federally funded program administered by each individual state. These programs are for people with limited income and resources and help pay some or all of their Medicare premiums, deductibles, copayments and coinsurance.",
+   "question": "Is this benefit program suitable for me?",
+   "cases": [
+    {
+     "scenario": "I made over 5000 dollars tutoring last year.  I'm in school full time and I don't have a lot of bills.  I make plenty enough to pay everything.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you have limited income and resources?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a low income individual who does not participate in Medicare.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you have limited income and resources?",
+       "Yes"
+      ],
+      [
+       "Do you have Medicare premiums, deductibles, copayments and coinsurance expenses?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm 62 right now and I get Medicare.  I pay the premiums monthly online.",
+     "said": [
+      [
+       "Do you have limited income and resources?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you have Medicare premiums, deductibles, copayments and coinsurance expenses?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a 45 year old man from the United Kingdom. I do not have limited income and resources, and am quite well off.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you have limited income and resources?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I have no Medicare",
+     "said": [
+      [
+       "Do you have limited income and resources?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you have Medicare premiums, deductibles, copayments and coinsurance expenses?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "99b44e48be0094a0e470b1ad321af5eb912384d0",
+   "source": "https://www.dmv.org/nh-new-hampshire/safety-laws.php",
+   "text": "Riders who are 16 years old and under must wear a bicycle helmet if they are riding on public roads. All riders must also wear a piece of reflective outerwear if they are riding any time between 30 minutes after sunset and 30 minutes before sunrise.",
+   "question": "Do I have to wear a bicycle helmet?",
+   "cases": [
+    {
+     "scenario": "I live next to a dirt path that leads through the woods. Every morning, I go biking on my dirt path.",
+     "said": [],
+     "evidence": [
+      [
+       "Re you riding on public roads?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "With my new Butterfly Trek Madone I rocket through the streets in my village. People often say that a senior citizen ought not travel at such a ridiculous clip, but all I hear is the wind in my ears as I fly by them.",
+     "said": [],
+     "evidence": [
+      [
+       "Re you riding on public roads?",
+       "Yes"
+      ],
+      [
+       "Are you 16 or under?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I just celebrated my 15 birthday yesterday and it was a blast!",
+     "said": [
+      [
+       "Re you riding on public roads?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you 16 or under?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm eighteen right now and I ride my bike to work.  It's a two mile ride and I ride it a few times a week.",
+     "said": [
+      [
+       "Re you riding on public roads?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you 16 or under?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm fifteen.  Today is Monday and it's the first day of my paper route.  I plan on riding my bike to deliver the papers.",
+     "said": [
+      [
+       "Re you riding on public roads?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you 16 or under?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "1c807a7f8f756278846600ce17b5f0277ef54381",
+   "source": "https://www.humanservices.gov.au/individuals/subjects/payments-students-and-trainees",
+   "text": "## Main payments for students\n\nAustudy is the main income support payment if you’re 25 or older and a full time student or Australian Apprentice.",
+   "question": "Am I eligible for Austudy?",
+   "cases": [
+    {
+     "scenario": "I am a full time student at RMIT and not employed at this time.",
+     "said": [
+      [
+       "Are you 25 or older?",
+       "Yes"
+      ],
+      [
+       "Are you a full time student?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you an Australian Apprentice?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a 37 year old full-time student.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you 25 or older?",
+       "Yes"
+      ],
+      [
+       "Are you a full time student?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am twenty two years old.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you 25 or older?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I finished school years ago.  I got a job after school, but I was recently laid off.  I'm 35, right now and I had to get a new start as an apprentice.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you 25 or older?",
+       "Yes"
+      ],
+      [
+       "Are you a full time student?",
+       "No"
+      ],
+      [
+       "Are you an Australian Apprentice?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I work full time right now.  I wasn't able to go to school or take time off for training.  Right now I get the universal credit.",
+     "said": [
+      [
+       "Are you 25 or older?",
+       "Yes"
+      ],
+      [
+       "Are you a full time student?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you an Australian Apprentice?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "a8e12279a8a53c1722767c4fbdbdd378e5e43313",
+   "source": "https://www.benefits.gov/benefits/benefit-details/1071",
+   "text": "## General Program Requirements\n\nIn order to qualify for this benefit program, you must be a resident of the state of Indiana, under 19 years of age or be a primary care giver with a child under the age of 19, not covered by health insurance (including Medicaid), and a U.S. national, citizen, legal alien, or permanent resident.",
+   "question": "Do I qualify for this benefit?",
+   "cases": [
+    {
+     "scenario": "My eighteen year old daughter lives at home, but I do not have a spare room.",
+     "said": [
+      [
+       "Are you a resident of the state of Indiana?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "under 19 years of age or be a primary care giver with a child under the age of 19, not covered by health insurance (including Medicaid), and a U.S. national, citizen, legal alien, or permanent residen",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "No, I do not fit the listed criteria.",
+     "said": [
+      [
+       "Are you a resident of the state of Indiana?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "under 19 years of age or be a primary care giver with a child under the age of 19, not covered by health insurance (including Medicaid), and a U.S. national, citizen, legal alien, or permanent residen",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a resident of Iowa and have filled out the right form.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a resident of the state of Indiana?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a U.S. citizen who is 18.",
+     "said": [
+      [
+       "Are you a resident of the state of Indiana?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "under 19 years of age or be a primary care giver with a child under the age of 19, not covered by health insurance (including Medicaid), and a U.S. national, citizen, legal alien, or permanent residen",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I live in Indianapolis, Indiana.",
+     "said": [
+      [
+       "Are you a resident of the state of Indiana?",
+       "Yes"
+      ],
+      [
+       "under 19 years of age or be a primary care giver with a child under the age of 19, not covered by health insurance (including Medicaid), and a U.S. national, citizen, legal alien, or permanent residen",
+       "No"
+      ]
+     ],
+     "evidence": [],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "ec02b514803c4ba4f91e21344054f0e9d3602a23",
+   "source": "https://www.gov.uk/claim-benefits-abroad/where-you-can-claim-benefits",
+   "text": "#  2. Where you can claim benefits\n\nThe following countries have benefits arrangements with the UK:\n\n* Cyprus\n* Czech Republic\n* Denmark\n* Estonia",
+   "question": "Does this country have benefits arrangements with the UK?",
+   "cases": [
+    {
+     "scenario": "I'm currently residing in Cyprus",
+     "said": [],
+     "evidence": [
+      [
+       "Are you in Cyprus?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "My husband and I both live in Denmark.  I'm originally from the US and I served in Vietnam.  I met him when I moved out of the US.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you in Cyprus?",
+       "No"
+      ],
+      [
+       "Are you in Czech Republic?",
+       "No"
+      ],
+      [
+       "Are you in Denmark?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am not currently in Cyprus, but I am in the Czech Republic right now",
+     "said": [],
+     "evidence": [
+      [
+       "Are you in Cyprus?",
+       "No"
+      ],
+      [
+       "Are you in Czech Republic?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am inquiring about how my retirement fund will be affected if I move to Italy.",
+     "said": [
+      [
+       "Are you in Cyprus?",
+       "No"
+      ],
+      [
+       "Are you in Czech Republic?",
+       "No"
+      ],
+      [
+       "Are you in Denmark?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you in Estonia?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I live in Tallinn and work for a company that makes all it's employees file their own contributions.",
+     "said": [
+      [
+       "Are you in Cyprus?",
+       "No"
+      ],
+      [
+       "Are you in Czech Republic?",
+       "No"
+      ],
+      [
+       "Are you in Denmark?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you in Estonia?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "0a5f519d6fc67082998702cce0c0d0be65875b16",
+   "source": "https://www.doh.wa.gov/YouandYourFamily/Marijuana/MedicalMarijuana/PatientInformation/PossessionAmounts",
+   "text": "## Possession Amounts\n\nAny adult aged 21 or older can purchase any combination of the following from a licensed retail marijuana store:\n\n* One ounce of usable marijuana\n* Sixteen ounces of marijuana-infused product in solid form\n* Seventy-two ounces of marijuana-infused product in liquid form, or\n* Seven grams of marijuana concentrate",
+   "question": "Can I purchase this amount of marijuana?",
+   "cases": [
+    {
+     "scenario": "I'm 20 years old right now, but my birthday is in a few month's time.",
+     "said": [
+      [
+       "Is it under one ounce?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you aged 21 or older?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "It is a two ounce bag.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it under one ounce?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "There is about half an ounce of marijuana.  I'm forty and I use it medicinally to treat chronic pain.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it under one ounce?",
+       "Yes"
+      ],
+      [
+       "Are you aged 21 or older?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am an 18 year old man from the United States with questions about marijuana. The home I'm eyeing is brand new.",
+     "said": [
+      [
+       "Is it under one ounce?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you aged 21 or older?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm going to use the weed for my eye problem.  I wanted to buy a couple ounces so it will last longer.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it under one ounce?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "f0b84e1f721f15f5db13d4a6069db76650d6bf0d",
+   "source": "https://www.benefits.gov/benefits/benefit-details/5935",
+   "text": "The Regional Conservation Partnership Program (RCPP) offers new opportunities for the NRCS, conservation partners and agricultural producers to work together to harness innovation, expand the conservation mission and demonstrate the value and efficacy of voluntary, private lands conservation.",
+   "question": "Does this program offer me opportunities?",
+   "cases": [
+    {
+     "scenario": "I am part of an exclusive circle that serves as leaders in preserving nature’s awe-inspiring wonder both today and for the next generation, which includes my son who is now thee years old.",
+     "said": [
+      [
+       "Are you involved with the NRCS?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a conservation partner?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm trying to get into the program.  I have been in the NRCS.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you involved with the NRCS?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a state patrolman for Florida.",
+     "said": [
+      [
+       "Are you involved with the NRCS?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a conservation partner?",
+       "No"
+      ],
+      [
+       "Are you an agricultural producer?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am curious about program opportunities. Unfortunately, I am not a conservation partner.",
+     "said": [
+      [
+       "Are you involved with the NRCS?",
+       "No"
+      ],
+      [
+       "Are you a conservation partner?",
+       "No"
+      ],
+      [
+       "Are you an agricultural producer?",
+       "Yes"
+      ]
+     ],
+     "evidence": [],
+     "yes": true
+    },
+    {
+     "scenario": "I am wondering if this program will present any new opportunities. Fortunately, I have been a conservation partner for quite some time.",
+     "said": [
+      [
+       "Are you involved with the NRCS?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a conservation partner?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "21ecb6d5b5856e513a78314773a1d98520850228",
+   "source": "https://www.benefits.gov/benefits/benefit-details/4396",
+   "text": "Below are general requirements for the MSP:\n\n* Reside in a state or the District of Columbia,\n* Are age 65 or older,\n* Receive Social Security Disability benefits, or\n* People with certain disabilities or permanent kidney failure (even if under age 65)",
+   "question": "Do I qualify for MSP?",
+   "cases": [
+    {
+     "scenario": "I don't live in the District of Columbia, and recently moved to California for work.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you Reside in a state or the District of Columbia?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "My son is 20.  He has a two year old daughter.  I am healthy enough to take care of her so I care for her while he goes to school.",
+     "said": [
+      [
+       "Do you Reside in a state or the District of Columbia?",
+       "Yes"
+      ],
+      [
+       "Are you age 65 or older?",
+       "Yes"
+      ],
+      [
+       "Do you receive Social Security Disability benefits?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you have a disability or permanent kidney failure?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I currently reside in Florida and do not receive any disability benefits,",
+     "said": [
+      [
+       "Do you Reside in a state or the District of Columbia?",
+       "Yes"
+      ],
+      [
+       "Are you age 65 or older?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you receive Social Security Disability benefits?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm 68 right now and I've been retired for three years.  I get social security and it helps, but I have a lot of medical bills.  My kidneys aren't working properly and I've been on dialysis for two years.",
+     "said": [
+      [
+       "Do you Reside in a state or the District of Columbia?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you age 65 or older?",
+       "Yes"
+      ],
+      [
+       "Do you receive Social Security Disability benefits?",
+       "Yes"
+      ],
+      [
+       "Do you have a disability or permanent kidney failure?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I reside in Virginia",
+     "said": [
+      [
+       "Do you Reside in a state or the District of Columbia?",
+       "Yes"
+      ],
+      [
+       "Are you age 65 or older?",
+       "No"
+      ]
+     ],
+     "evidence": [],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "bcfffd52c77fe637de5068e37f22911ba28910fd",
+   "source": "https://www.gov.uk/national-minimum-wage-rates",
+   "text": "### Apprentices\n\nApprentices are entitled to the minimum wage for their age if they both:\n\n* are aged 19 or over\n* have completed the first year of their apprenticeship",
+   "question": "Am I entitled to the minimum wage for my age?",
+   "cases": [
+    {
+     "scenario": "I just finished my first full year of apprenticeship out of school (college) and could really use a solid income.",
+     "said": [
+      [
+       "Are you are aged 19 or over?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Have you completed the first year of your apprenticeship?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am currently 24 years of age, but have not began working on finishing my apprenticeship.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you are aged 19 or over?",
+       "Yes"
+      ],
+      [
+       "Have you completed the first year of your apprenticeship?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm still in high school, but I work part time.  I work about 20 hours a week and I'm only 17.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you are aged 19 or over?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm 20 right now and I'm in the second year of my apprenticeship.  I started right after I finished high school.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you are aged 19 or over?",
+       "Yes"
+      ],
+      [
+       "Have you completed the first year of your apprenticeship?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm in the middle of my first year of my apprencticeship.  I also run a business exporting goods.  I don't make a lot of money and my exports were only worth 2,000 last year.",
+     "said": [
+      [
+       "Are you are aged 19 or over?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Have you completed the first year of your apprenticeship?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "9e50dd5ac16aba9c7b61d2a051a3146fc182a203",
+   "source": "https://www.benefits.gov/benefits/benefit-details/4386",
+   "text": "In order to qualify for this benefit program, you must meet the following requirements:\n\n* Be at least age 50, but not yet age 60\n* Have been married to the deceased spouse for not less than 9 months immediately prior to the day in which the deceased spouse died, unless an exception applies\n* Be unmarried, unless the marriage can be disregarded\n* Not be entitled to an equal or higher Social Security retirement benefit based on your own work",
+   "question": "Do I qualify for this benefit program?",
+   "cases": [
+    {
+     "scenario": "I am a 54 year old man from the United Kingdom. I have been married to the deceased spouse for 20 years.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you at least age 50 but not yet age 60?",
+       "Yes"
+      ],
+      [
+       "Have you been married to the deceased spousse for more than 9 months?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am 47 years old and broke, I'll follow all the steps you want me to if it means I'll get some money in my pocket.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you at least age 50 but not yet age 60?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I was married to my husband for six months.  He died not too long after we were married.",
+     "said": [
+      [
+       "Are you at least age 50 but not yet age 60?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Have you been married to the deceased spousse for more than 9 months?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a 46 year old man whose wife recently passed away. I have been married to her for over 10 years.",
+     "said": [
+      [
+       "Are you at least age 50 but not yet age 60?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Have you been married to the deceased spousse for more than 9 months?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm an older woman, 49 as of last January.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you at least age 50 but not yet age 60?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "c310b78c0236d73937aa88bcb8f50f9fb76e02b2",
+   "source": "https://www.benefits.gov/benefits/benefit-details/348",
+   "text": "To qualify for assistance, applicants must meet all loan eligibility requirements including:\n\n* Be a family farmer;\n* Have a satisfactory history of meeting credit obligations;\n* For direct farm ownership loans, all applicants must have participated in the business operations of a farm for at least three years out of the 10 years prior to the date the application is submitted;\n* Be a citizen, non-citizen national or legal resident alien of the United States, including Puerto Rico, the U.S. Virgin Islands, Guam, American Samoa, and certain former Pacific Trust Territories",
+   "question": "Do I qualify for assistance?",
+   "cases": [
+    {
+     "scenario": "I am a 40 year old man who currently works part-time at a restaurant. Unfortunately, I have not been so good with paying off my credit cards and loans on time.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a family farmer?",
+       "Yes"
+      ],
+      [
+       "Do you have a satisfactory history of meeting credit obligations?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'd like to know if I qualify for assistance. I am a 3rd generation dairy farmer residing in a bed sit accomodation with two other roommates. I do not have any children, I can't afford them.  I had to get a direct farm ownership loan a couple years ago and I have been outstanding meeting all the payments and obligations.  I was born and raised in the US and I'm a proud citizen.  I need to know and hope I qualify, because not only do I want to be a proud citizen, I want to be a proud farmer with much success.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a family farmer?",
+       "Yes"
+      ],
+      [
+       "Do you have a satisfactory history of meeting credit obligations?",
+       "Yes"
+      ],
+      [
+       "Do you have a direct farm ownership loan?",
+       "Yes"
+      ],
+      [
+       "Are you a citizen?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm a commercial farmer, not a family farmer",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a family farmer?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a family farmer born in Idaho. I have been paying on my direct farm ownership loan for five years and have never been late or missed a payment.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a family farmer?",
+       "Yes"
+      ],
+      [
+       "Do you have a satisfactory history of meeting credit obligations?",
+       "Yes"
+      ],
+      [
+       "Do you have a direct farm ownership loan?",
+       "Yes"
+      ],
+      [
+       "Are you a citizen?",
+       "No"
+      ],
+      [
+       "Are you a non-citizen national or legal resident alien of the United States",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I bought by home so my kids could live closer to the school they attend but the loan was for a single detached home not a farm or anything like that.",
+     "said": [
+      [
+       "Are you a family farmer?",
+       "Yes"
+      ],
+      [
+       "Do you have a satisfactory history of meeting credit obligations?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you have a direct farm ownership loan?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "0cf7287d9eaa8a88038d10d068e13b78cfecf0d5",
+   "source": "https://www.gov.uk/national-minimum-wage-rates",
+   "text": "### Apprentices\n\nApprentices are entitled to the apprentice rate if they’re either:\n\n* aged under 19\n* aged 19 or over and in the first year of their apprenticeship",
+   "question": "Am I entitled to the apprentice rate?",
+   "cases": [
+    {
+     "scenario": "I am 18 years old. I already own my own home, and want to trade equity for cash. The marijuana is out of view from the public. Yes, I earned my doctorate already.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you aged under 19?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm 20 but I'm not a part of any apprenticeship",
+     "said": [],
+     "evidence": [
+      [
+       "Are you aged under 19?",
+       "No"
+      ],
+      [
+       "Are youaged 19 or over and in the first year of their apprenticeship",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm wanting to get a good job so I'm in an apprenticeship.  I'm twenty right now and I'm in my first year.",
+     "said": [
+      [
+       "Are you aged under 19?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are youaged 19 or over and in the first year of their apprenticeship",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am 17 years old and I know I havent failed to report any changes within the last 30 days.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you aged under 19?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm 18 years old and have not begun my apprenticeship yet.",
+     "said": [
+      [
+       "Are you aged under 19?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are youaged 19 or over and in the first year of their apprenticeship",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "e7e47ea8e2330ce7ed13e3bd2f082cf955e4e7a7",
+   "source": "https://www.benefits.gov/benefits/benefit-details/1507",
+   "text": "* Eligible Veterans / Servicemember\n* Current Reserve and National Guard members (after 6 years of creditable service)\n* Certain surviving spouses",
+   "question": "May I qualify for VA-guaranteed loans?",
+   "cases": [
+    {
+     "scenario": "i am a eligible veteran because I served in World War 2.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an eligible veteran?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am not married.",
+     "said": [
+      [
+       "Are you an eligible veteran?",
+       "No"
+      ],
+      [
+       "Are you a Current Reserve and National Guard members (after 6 years of creditable service)?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you the surviving spouse of an eligible veteran or servicemember?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "My husband was a member of the US Air Force.  He served in the sixties.  Two years ago, he passed away.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an eligible veteran?",
+       "No"
+      ],
+      [
+       "Are you a Current Reserve and National Guard members (after 6 years of creditable service)?",
+       "No"
+      ],
+      [
+       "Are you the surviving spouse of an eligible veteran or servicemember?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I finished school ten years ago.  I'm working now, but ever since graduation, I've been a member of the National Guard.",
+     "said": [
+      [
+       "Are you an eligible veteran?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a Current Reserve and National Guard members (after 6 years of creditable service)?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I served in the military for 15 years",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an eligible veteran?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "7df5767df863752bcaa573688dd09133944100ca",
+   "source": "https://www.gov.uk/income-tax-rates",
+   "text": "#  1. Current rates and allowances\n\nIf you don’t claim Marriage Allowance and you or your partner were born before 6 April 1935, you may be able to claim Married Couple’s Allowance.",
+   "question": "Could I be able to claim Married Couple’s Allowance.?",
+   "cases": [
+    {
+     "scenario": "I've been married for fifty two years.  My wife was a baker and she was born on April 2, 1932.  I don't claim the marriage allowance though.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you claim Marriage Allowance?",
+       "No"
+      ],
+      [
+       "Were you or your partner were born before 6 April 1935?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a 30 year old woman from the United Kingdom who is curious about Married Couple's Allowance. Me and my wife were born in 1988, but the chemicals are used by the UK Military.",
+     "said": [
+      [
+       "Do you claim Marriage Allowance?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Were you or your partner born before 6 April 1935?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I've worked all my life.  My wife and I are both in our forties.  We don't claim the marriage allowance, but we have always had National Insurance taken out of our pay.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you claim Marriage Allowance?",
+       "No"
+      ],
+      [
+       "Were you or your partner were born before 6 April 1935?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "My wife and I recently celebrated our 50th year of marriage. Times are quite tough, so we would like to lower our tax bill if possible.",
+     "said": [
+      [
+       "Do you claim Marriage Allowance?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Were you or your partner born before 6 April 1935?",
+       "Yes"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I was born on 5 April 1935.",
+     "said": [
+      [
+       "Do you claim Marriage Allowance?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Were you or your partner were born before 6 April 1935?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "d40b71a1a616e9099b8c7c11a9ae3da877b8240e",
+   "source": "https://www.dmv.org/nh-new-hampshire/safety-laws.php",
+   "text": "You ARE allowed to make emergency calls to 911, and bluetooth devices can still be used while driving.",
+   "question": "Can I make a call while behind the wheel of a vehicle?",
+   "cases": [
+    {
+     "scenario": "I really want to call this girl who's friends with Mindy that I met at my Yoga class the other day and tell her about this rad party that Paul's cousin Mark is throwing at his fathers awesome beach house!",
+     "said": [
+      [
+       "Are you using a bluetooth device while driving?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is it an emergency call to 911?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I was making a phone call to my boss.  I work 20 hours a week and wanted to ask for more hours.",
+     "said": [
+      [
+       "Are you using a bluetooth device while driving?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is it an emergency call?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I always use a bluetooth device when I drive.  I never use it to make a call though, unless I really need to.  I used it last month when someone tried to run me off the road.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you using a bluetooth device while driving?",
+       "Yes"
+      ],
+      [
+       "Is it an emergency call?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm driving down the 101 and I'd like to inform the police that someone just sideswiped me.",
+     "said": [
+      [
+       "Are you using a bluetooth device while driving?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is it an emergency call to 911?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a 40 year old man from the United States. I do not use a bluetooth device while driving, and I am not trying to call 911. I am trying to call my mother.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you using a bluetooth device while driving?",
+       "No"
+      ],
+      [
+       "Is it an emergency call to 911?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "6e1a34c184b0bc6bdd033ad0780a5f6a66cbc633",
+   "source": "https://www.benefits.gov/benefits/benefit-details/4382",
+   "text": "Social Security Disability Insurance Benefits are a federally funded program administered by the U.S. Social Security Administration (SSA). Social Security pays disability benefits to you and certain members of your family if you have worked long enough and have a medical condition that has prevented you from working or is expected to prevent you from working for at least 12 months or end in death. Studies show that a 20-year-old worker has a 1-in-4 chance of becoming disabled before reaching full retirement age.",
+   "question": "Is this program suitable for me?",
+   "cases": [
+    {
+     "scenario": "I am a healthy 24 year old working man who has no medical problems.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you have a medical condition that has prevented you from working or is expected to prevent you from working for at least 12 months or end in death?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am curious about programs. It seems I've worked for long enough (almost 30 years), and I am a patient.",
+     "said": [
+      [
+       "Do you have a medical condition that has prevented you from working or is expected to prevent you from working for at least 12 months or end in death?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Have you worked long enough?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I want to apply, but I don't think I was in the work force for long enough.",
+     "said": [
+      [
+       "Do you have a medical condition that has prevented you from working or is expected to prevent you from working for at least 12 months or end in death?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Have you worked long enough?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I think the Tax Credit Office reimbursed me with less than I was entitled to. I have been working and studying as an apprentice for three months now, and recently purchased a car for commuting.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you have a medical condition that has prevented you from working or is expected to prevent you from working for at least 12 months or end in death?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I made sure to determine that I have, indeed, worked the appropriate amount of time to be eligible.",
+     "said": [
+      [
+       "Do you have a medical condition that has prevented you from working or is expected to prevent you from working for at least 12 months or end in death?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Have you worked long enough?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "e61ae6e3d9eeb217d1a14a23296dcb45f1c99222",
+   "source": "https://www.uscis.gov/greencard/eligibility-categories",
+   "text": "# Green Card\n\nYou may be eligible to apply as a Immediate relative  of a U.S. citizen, if you are the:\n\n* Spouse of a U.S. citizen\n* Unmarried child under the age of 21 of a U.S. citizen\n* Parent of a U.S. citizen who is at least 21 years old",
+   "question": "Could I be eligible to apply?",
+   "cases": [
+    {
+     "scenario": "Due to the added expense of my twenty-three year old son attending college, we decided not to donate to charity this year.",
+     "said": [
+      [
+       "Are you the spouse of a U.S. citizen?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you the parent of a U.S. citizen who is at least 21 years old?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a 39 year old woman from the United Kingdom. My husband is a U.S. citizen, and I don't bring any income to the UK to spend on anything other than my living costs and course fees.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you the spouse of a U.S. citizen?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "My entire family and I are Canadian citizens.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you the spouse of a U.S. citizen?",
+       "No"
+      ],
+      [
+       "Are you the parent of a U.S. citizen who is at least 21 years old?",
+       "No"
+      ],
+      [
+       "Are you an unmarried child under the age of 21 of a U.S. citizen?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a single college student about to celebrate my 20th birthday. Some of my friends are parents already but I do not have any children of my own.",
+     "said": [
+      [
+       "Are you the spouse of a U.S. citizen?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you the parent of a U.S. citizen who is at least 21 years old?",
+       "No"
+      ],
+      [
+       "Are you an unmarried child under the age of 21 of a U.S. citizen?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a single parent and I have a 23 year old daughter.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you the spouse of a U.S. citizen?",
+       "No"
+      ],
+      [
+       "Are you the parent of a U.S. citizen who is at least 21 years old?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "73f3c09505d0fccc97a74a68b007e957139a5d45",
+   "source": "https://www.gov.uk/national-insurance-if-you-go-abroad",
+   "text": "#  National Insurance if you go abroad\n\nYou might be able to carry on paying National Insurance if you’re:\n\n* usually self-employed in the UK\n* working abroad temporarily (for up to 2 years)",
+   "question": "Am I be able to carry on paying National Insurance?",
+   "cases": [
+    {
+     "scenario": "I'll be working abroad for at least a few years",
+     "said": [
+      [
+       "Are you usually self-employed in the UK?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you working abroad temporarily (for up to 2 years)?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I run my own construction company.  I'm based in London and we use Centrepay.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you usually self-employed in the UK?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I've moved abroad as of about six months ago, but I no longer have a job. My spouse is working full time while I take care of the children and our home.",
+     "said": [
+      [
+       "Are you usually self-employed in the UK?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you working abroad temporarily (for up to 2 years)?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I have a job outside of the UK for two months, and don't work for myself when I am at home in the UK.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you usually self-employed in the UK?",
+       "No"
+      ],
+      [
+       "Are you working abroad temporarily (for up to 2 years)?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I work in the UK and I am self-employed",
+     "said": [],
+     "evidence": [
+      [
+       "Are you usually self-employed in the UK?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "4c4ef3025b7a7f1faf1f5d6c0df40b1972cce03f",
+   "source": "https://www.benefits.gov/benefits/benefit-details/348",
+   "text": "FSA provides guaranteed and direct loans. Under a guaranteed loan, a commercial lender makes and services the loan, and FSA guarantees it against loss up to a maximum of 95 percent of loan value. For those not yet meeting the qualifications for a loan guarantee from a commercial lender, FSA also makes direct loans, which are serviced by an FSA Official. FSA has the responsibility of providing credit counseling and supervision to its direct borrowers by making a thorough assessment of the farming operation.",
+   "question": "Does an FSA loan meet my needs?",
+   "cases": [
+    {
+     "scenario": "I need a direct loan.",
+     "said": [
+      [
+       "Are you a farmer?",
+       "Yes"
+      ],
+      [
+       "Do you meet the qualifications for a loan guarantee from a commercial lender?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you need a direct loan?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I doe not need a direct loan. I don't meet the qualifications for a loan guarantee from a commercial lender.",
+     "said": [
+      [
+       "Are you a farmer?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you meet the qualifications for a loan guarantee from a commercial lender?",
+       "No"
+      ],
+      [
+       "Do you need a direct loan?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I work in the urban city at a Finance firm.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a farmer?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I own and run a farm and I meet all of the guidelines for a loan guarantee from a commercial lender",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a farmer?",
+       "Yes"
+      ],
+      [
+       "Do you meet the qualifications for a loan guarantee from a commercial lender?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I need a direct loan for groceries for my house.",
+     "said": [
+      [
+       "Are you a farmer?",
+       "Yes"
+      ],
+      [
+       "Do you meet the qualifications for a loan guarantee from a commercial lender?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you need a direct loan?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "3d1d4fcbcf2bd8109cdbfba02be5af173d1618e5",
+   "source": "https://www.uscis.gov/greencard/eligibility-categories",
+   "text": "# Green Card as a Special Immigrant\n\nYou may be eligible to apply as Afghanistan or Iraq national, if you:\n\n* Served as an Afghan or Iraqi translator for the U.S. government\n* Were employed by or for the U.S. government in Iraq on or after March 20, 2003, for at least one year\n* Were an Afghan employed by the International Security Assistance Force (ISAF)",
+   "question": "Could I be eligible to apply?",
+   "cases": [
+    {
+     "scenario": "I am an Afghanistan citizen.  In the past I worked for the ISAF.  I have maybe 200,000 in pension savings.",
+     "said": [
+      [
+       "Did you serve as an Afghan or Iraqi translator for the U.S. government?",
+       "No"
+      ],
+      [
+       "Were employed by or for the U.S. government in Iraq on or after March 20, 2003, for at least one year?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Were you an Afghan employed by the International Security Assistance Force (ISAF)?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "My parents were born in Iraq.  I was born in the US, but I grew up learning the language of my family.  When I was older, I served in the army as a translator.",
+     "said": [],
+     "evidence": [
+      [
+       "Did you serve as an Afghan or Iraqi translator for the U.S. government?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I was employed the U.S. government as a contractor in Iraq on May 28, 2006 for two years.",
+     "said": [
+      [
+       "Did you serve as an Afghan or Iraqi translator for the U.S. government?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Were employed by or for the U.S. government in Iraq on or after March 20, 2003, for at least one year?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am not an Afghan that was employed by the ISAF, and I've never been employed for the US government in Iraq",
+     "said": [
+      [
+       "Did you serve as an Afghan or Iraqi translator for the U.S. government?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Were employed by or for the U.S. government in Iraq on or after March 20, 2003, for at least one year?",
+       "No"
+      ],
+      [
+       "Were you an Afghan employed by the International Security Assistance Force (ISAF)?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I was an Afghan employed by the ISAF.",
+     "said": [
+      [
+       "Did you serve as an Afghan or Iraqi translator for the U.S. government?",
+       "No"
+      ],
+      [
+       "Were employed by or for the U.S. government in Iraq on or after March 20, 2003, for at least one year?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Were you an Afghan employed by the International Security Assistance Force (ISAF)?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "d3e0e01354295bca50c59e1b6f7bf6dc093fe6ba",
+   "source": "https://www.gov.uk/housing-benefit/supporting-your-claim",
+   "text": "Provide any 2 of the following:\n\n* UK photocard driving licence\n* current passport\n* birth or marriage certificate\n* biometric residence permit",
+   "question": "Can I provide this document?",
+   "cases": [
+    {
+     "scenario": "I am not employed by a company that has a commitment with the NIH. Nor am I asking for mandatory reconsideration because it's been 4 months past the date of the decision. However, I'm reaching out because I have a license and I wanted to see if I could provide this documentation.",
+     "said": [],
+     "evidence": [
+      [
+       "do you have a license?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I don't have all three documents. Is two enough?",
+     "said": [
+      [
+       "do you have a license?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "do you have 2 of the other 3?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am wondering about documents. Unfortunately, 2 of the other 3 are nowhere to be found, but I am selling some of the following.",
+     "said": [
+      [
+       "do you have a license?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "do you have 2 of the other 3?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I just obtained my drivers license.",
+     "said": [],
+     "evidence": [
+      [
+       "do you have a license?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I do not have a license at the moment",
+     "said": [
+      [
+       "do you have a license?",
+       "No"
+      ],
+      [
+       "do you have 2 of the other 3?",
+       "Yes"
+      ]
+     ],
+     "evidence": [],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "3bd16db3b618a4b29fec60ebf8961131e9bf83bc",
+   "source": "https://www.uscis.gov/greencard/eligibility-categories",
+   "text": "# Green Card\n\nYou may be eligible to apply as a Fiancé(e) of a U.S. citizen or the fiancé(e)’s child, if you are:\n\n* Person admitted to the U.S. as a fiancé(e) of a U.S. citizen (K-1 nonimmigrant)\n* Person admitted to the U.S. as the child of a fiancé(e) of a U.S. citizen (K-2 nonimmigrant)",
+   "question": "Could I be eligible to apply?",
+   "cases": [
+    {
+     "scenario": "My mother is a fiancee U.S. citizen.",
+     "said": [
+      [
+       "Are you a U.S citizen fiance(e)?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a child of a fiance(e) U.S citizen?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm a US citizen.  I'm not working right now.  I've been out of work for three months.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a U.S citizen fiance(e)?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a Canadian citizen fiance. I am not the child of a fiance(e) U.S. citizen.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a U.S citizen fiance(e)?",
+       "No"
+      ],
+      [
+       "Are you a child of a fiance(e) U.S citizen?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a 36 year old man from the United States who is wondering about eligibility. My mother is a fiance(e) U.S. citizen, and my son was born 4 years ago.",
+     "said": [
+      [
+       "Are you a U.S citizen fiance(e)?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a child of a fiance(e) U.S citizen?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am engaged to a U.S. citizen but have bad credit. My company has 100 employees",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a U.S citizen fiance(e)?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "117ef3536eb23aabd03f420e058430f18781b361",
+   "source": "https://www.uscis.gov/greencard/eligibility-categories",
+   "text": "# Green Card through Other Categories\n\nYou may be eligible to apply through Section 13 (diplomat), if were stationed in the United States as a foreign  diplomat or high ranking official and are unable to return home.",
+   "question": "Could I be eligible to apply?",
+   "cases": [
+    {
+     "scenario": "I applied to go home, but I was told that I was ineligible.",
+     "said": [
+      [
+       "Were you stationed in the United States as a foreign diplomat or high ranking official?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you able to return home?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I traveled to the US as an ambassador.  After two years in the US, I was able to return home, where I am now.",
+     "said": [],
+     "evidence": [
+      [
+       "Were you stationed in the United States as a foreign diplomat or high ranking official?",
+       "Yes"
+      ],
+      [
+       "Are you able to return home?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I have never been stationed in the US as an official or diplomat",
+     "said": [],
+     "evidence": [
+      [
+       "Were you stationed in the United States as a foreign diplomat or high ranking official?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am not able to return home after being stationed in the USA as a foreign diplomat.",
+     "said": [],
+     "evidence": [
+      [
+       "Were you stationed in the United States as a foreign diplomat or high ranking official?",
+       "Yes"
+      ],
+      [
+       "Are you able to return home?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am returning home to Florida within the next couple days.",
+     "said": [
+      [
+       "Were you stationed in the United States as a foreign diplomat or high ranking official?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you able to return home?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "e675e6273690fd2be00b04074feb65bd1b9be3cf",
+   "source": "https://www.gov.uk/housing-benefit/eligibility",
+   "text": "If you’re single and under 35, you can only get Housing Benefit for bed-sit accommodation or a single room in shared accommodation.",
+   "question": "Can I get Housing Benefit?",
+   "cases": [
+    {
+     "scenario": "I live in a three bedroom detached house on my farm land is eligible for Agricultural Management Assistance.",
+     "said": [
+      [
+       "Are you single and under 35?",
+       "Yes"
+      ],
+      [
+       "Are you living in a bed sit accomodation?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you live in a single room in shared accomodation?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm married and have two kids.  The older one is in school near us in the UK.  I'm sure I met the deadline.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you single and under 35?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a 25 year old single man who lives in a single room in shared accomodation.",
+     "said": [
+      [
+       "Are you single and under 35?",
+       "Yes"
+      ],
+      [
+       "Are you living in a bed sit accomodation?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you live in a single room in shared accomodation?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I take care of small children in exchange for a room and nobody in my family is a veteran.",
+     "said": [
+      [
+       "Are you single and under 35?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you living in a bed sit accomodation?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a single, 24 year old man from the United Kingdom. I am not living in a bed sit accommodation and do not live in a single room in shared accommodation either.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you single and under 35?",
+       "Yes"
+      ],
+      [
+       "Are you living in a bed sit accomodation?",
+       "No"
+      ],
+      [
+       "Do you live in a single room in shared accomodation?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "7d01ebc13a82404a97147b31e8f435cf86a40a2d",
+   "source": "https://www.gov.uk/claim-benefits-abroad/where-you-can-claim-benefits",
+   "text": "#  2. Where you can claim benefits\n\nThe following countries have benefits arrangements with the UK:\n\n* Spain\n* Sweden",
+   "question": "Does this country have benefits arrangements with the UK?",
+   "cases": [
+    {
+     "scenario": "I am a 47 year old man and the country is Italy.",
+     "said": [
+      [
+       "Is this country Spain?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is this country Sweden?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a 40 year old Spanish man who has lived in Spain his entire life. The country in question is Spain.",
+     "said": [],
+     "evidence": [
+      [
+       "Is this country Spain?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "My mother is quite spry for a woman in her 90's, in fact I'm in Upsala visiting her now!",
+     "said": [
+      [
+       "Is this country Spain?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is this country Sweden?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "The country isn't Sweden, it's Norway, which is a neighbor to Sweden",
+     "said": [
+      [
+       "Is this country Spain?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is this country Sweden?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I live in Spain",
+     "said": [],
+     "evidence": [
+      [
+       "Is this country Spain?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "7231f332f094125962d475e0f31a2d63fb032edc",
+   "source": "http://legislature.maine.gov/statutes/7/title7sec2452.html",
+   "text": "2. Home cultivation.  The following provisions apply to the home cultivation of marijuana for personal use by a person who is 21 years of age or older.\n* A person may cultivate up to 6 flowering marijuana plants at that person's place of residence, on property owned by that person or on another person's property with written permission of the owner of the property. [IB 2015, c. 5, §1 (NEW).]",
+   "question": "May I cultivate these marijuana plants at  my home?",
+   "cases": [
+    {
+     "scenario": "Right now, I'm nineteen.  I live with two roommates and we have a couple of plants.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you over 21 years old?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm a 35 year old homeowner and can decide for myself whether I'd like to grow marijuana on my ranch.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you over 21 years old?",
+       "Yes"
+      ],
+      [
+       "Do you own your property or have the owner's permission to grow the marijuana?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am 25 years old and rent an apartment with a roommate.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you over 21 years old?",
+       "Yes"
+      ],
+      [
+       "Do you own your property or have the owner's permission to grow the marijuana?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm currently 20 years old",
+     "said": [],
+     "evidence": [
+      [
+       "Are you over 21 years old?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I own the farm for the marijuana",
+     "said": [
+      [
+       "Are you over 21 years old?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you own your property or have the owner's permission to grow the marijuana?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "4a82abeca4b39fb6ada731389bf76480493b98a7",
+   "source": "https://www.gov.uk/tax-credits-if-moving-country-or-travelling/you-live-outside-the-uk",
+   "text": "#  3. You live outside the UK\n\nYou could get tax credits if you’re a Crown servant posted overseas or you live abroad with your child and get UK benefits or the State Pension.",
+   "question": "Could I get tax credits?",
+   "cases": [
+    {
+     "scenario": "For the moment, I'm not living in the United Kingdom. I chose to live overseas with my child for a while so that I could expand their horizon and show them the world. I have been getting State Pension while away, however.",
+     "said": [
+      [
+       "Do you live outside the UK?",
+       "Yes"
+      ],
+      [
+       "Are you a crown servant posted overseas?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you live abroad with your child and get UK benefits or the State Pension.",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm not a Crown Servant, nor have I been posted overseas. Additionally, I don't live abroad with my child or get State Pension or UK benefits.",
+     "said": [
+      [
+       "Do you live outside the UK?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a crown servant posted overseas?",
+       "No"
+      ],
+      [
+       "Do you live abroad with your child and get UK benefits or the State Pension.",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I have lived in the UK for twenty years as a national.  I'm working right now as a foster carer and I do get the credit for that.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you live outside the UK?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm posted in another country as a crown servant.  My home state is Utah.",
+     "said": [
+      [
+       "Do you live outside the UK?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a crown servant posted overseas?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm living in Rome but I'm getting my pension.  I have no health issues right now.",
+     "said": [
+      [
+       "Do you live outside the UK?",
+       "Yes"
+      ],
+      [
+       "Are you a crown servant posted overseas?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you live abroad with your child and get UK benefits or the State Pension.",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "a5a1987df8d343b2b026765f5da50326499f45f4",
+   "source": "https://www.gov.uk/tax-foreign-income/study-in-the-uk",
+   "text": "## When you need to pay tax\n\nYou may need to pay tax on your foreign income in the normal way if you:\n\n* are from a country without a double-taxation agreement for students\n* have other income that you don’t bring to the UK\n* bring it to the UK and spend it on things other than living costs and course fees\n* plan to stay in the UK as your permanent home (‘domicile’)",
+   "question": "Do I need to pay tax on my foreign income?",
+   "cases": [
+    {
+     "scenario": "I live in Italy for most of the year.  Because I only stay in the UK for two months of the year, I keep most of my money back home.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you from a country without a double-taxation agreement for students?",
+       "No"
+      ],
+      [
+       "Do you have other income that you don’t bring to the UK?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I belong to a country that doesn't have double-taxation for students. I do not follow the country's rules about registering and looking for work and the country is not Barbados, Bosnia, Bermuda, Canada or Herzegovina",
+     "said": [],
+     "evidence": [
+      [
+       "Are you from a country without a double-taxation agreement for students?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I plan to live in the UK permanently and I do not have any income that doesn't also come to the UK. All of the money I bring to the UK is spent on living costs and course fees. Considering all of this, do I need to pay taxes on my foreign income?",
+     "said": [
+      [
+       "Are you from a country without a double-taxation agreement for students?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you have other income that you don’t bring to the UK?",
+       "No"
+      ],
+      [
+       "Do you bring income to the UK and spend it on things other than living costs and course fees?",
+       "No"
+      ],
+      [
+       "Do you plan to stay in the UK as your permanent home (‘domicile’)?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I bring income into the UK and spend it on electronics. I do not have documentation from a physician.",
+     "said": [
+      [
+       "Are you from a country without a double-taxation agreement for students?",
+       "No"
+      ],
+      [
+       "Do you have other income that you don’t bring to the UK?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you bring income to the UK and spend it on things other than living costs and course fees?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "My course is going to take another three months.  After that, I plan on leaving the UK and returning home.",
+     "said": [
+      [
+       "Are you from a country without a double-taxation agreement for students?",
+       "No"
+      ],
+      [
+       "Do you have other income that you don’t bring to the UK?",
+       "No"
+      ],
+      [
+       "Do you bring income to the UK and spend it on things other than living costs and course fees?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you plan to stay in the UK as your permanent home (‘domicile’)?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "f942e5c481ed293de83523f82c35cdb60d7b1c64",
+   "source": "https://www.gov.uk/tax-credits-appeals-complaints/dispute-tax-credits-overpayment",
+   "text": "## If you don’t agree with the decision\n\nYou need to do this within 30 days of getting your dispute decision letter unless there are exceptional circumstances, for example you were in hospital.",
+   "question": "Can I send the Tax Credit Office new information?",
+   "cases": [
+    {
+     "scenario": "the country is Mauritius and its not within 30 days within me getting my dispute decision letter",
+     "said": [
+      [
+       "Is it  within 30 days of getting your dispute decision letter?",
+       "No"
+      ],
+      [
+       "Were there exceptional circumstances?",
+       "No"
+      ]
+     ],
+     "evidence": [],
+     "yes": false
+    },
+    {
+     "scenario": "I received the decision letter four days ago.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it  within 30 days of getting your dispute decision letter?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I have questions about the Tax Credit Office. Fortunately, there were a few circumstances that were exceptional.",
+     "said": [
+      [
+       "Is it  within 30 days of getting your dispute decision letter?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Were there exceptional circumstances?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I received a complaint determination notification about 6 months ago, but I did not agree with the result.",
+     "said": [
+      [
+       "Is it  within 30 days of getting your dispute decision letter?",
+       "No"
+      ],
+      [
+       "Were there exceptional circumstances?",
+       "No"
+      ]
+     ],
+     "evidence": [],
+     "yes": false
+    },
+    {
+     "scenario": "I received the dispute letter three days ago. I live in an area where Universal Credit is unavailable.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it  within 30 days of getting your dispute decision letter?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "d90548b369b253425a0463da3533a80885d1fb17",
+   "source": "https://www.gov.uk/paternity-pay-leave/eligibility",
+   "text": "#  4. Eligibility\n\nYou must be taking time off to look after the child and be one of the following:\n\n* the father\n* the husband or partner of the mother (or adopter)\n* the child’s adopter\n* the intended parent (if you’re having a baby through a surrogacy arrangement)",
+   "question": "Am I eligible for paternity pay and leave?",
+   "cases": [
+    {
+     "scenario": "I adopted my son from China last month, and he is arriving in my country now.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you the baby's father?",
+       "No"
+      ],
+      [
+       "Are you the husband or partner of the mother (or adopter)?",
+       "No"
+      ],
+      [
+       "Are you the child's adopter?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'll be adopting the baby after it is born.",
+     "said": [
+      [
+       "Are you the baby's father?",
+       "No"
+      ],
+      [
+       "Are you the husband or partner of the mother (or adopter)?",
+       "No"
+      ],
+      [
+       "Are you the child's adopter?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you the the intended parent (if you’re having a baby through a surrogacy arrangement)",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "My wife and I hired au pair, to look after our older daughter and she can now look after our newborn son since I won't be able to take time off work to do it, that is until she goes on holiday in a few months to see her family in China.",
+     "said": [
+      [
+       "Are you the baby's father?",
+       "No"
+      ],
+      [
+       "Are you the husband or partner of the mother (or adopter)?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you taking time off to look after the child?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "Yes, I am the baby's biological father.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you the baby's father?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "My roommate is pregnant with her first baby. I would like to take time off work to help her take care of it, since the father is overseas in the military.",
+     "said": [
+      [
+       "Are you the baby's father?",
+       "No"
+      ],
+      [
+       "Are you the husband or partner of the mother (or adopter)?",
+       "No"
+      ],
+      [
+       "Are you the child's adopter?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you the the intended parent (if you’re having a baby through a surrogacy arrangement)",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "2884b38c52fb3b538569756bbac7269963aa638d",
+   "source": "https://www.gov.uk/paternity-pay-leave/eligibility",
+   "text": "## Paternity Pay\n\nYou must:\n\n* have worked for your employer continuously for at least 26 weeks by the end of the 15th week before the expected week of childbirth (known as the ‘qualifying week’)\n* be employed by your employer up to the date of birth\n* earn at least £113 a week (before tax)\n* give the correct notice",
+   "question": "Am I eligible for paternity pay?",
+   "cases": [
+    {
+     "scenario": "Our baby was delivered while I was still working full-time for the company. I made a decent amount of money, and I made sure to give the proper notice.",
+     "said": [],
+     "evidence": [
+      [
+       "have you worked for your employer continuously for at least 26 weeks by the end of the 15th week before the expected week of childbirth (known as the ‘qualifying week’)?",
+       "Yes"
+      ],
+      [
+       "Have you been employed by your employer up to the date of birth?",
+       "Yes"
+      ],
+      [
+       "Did you earn at least £113 a week (before tax)?",
+       "Yes"
+      ],
+      [
+       "Did you give the correct notice?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I work at a bank.  I worked steadily almost everyday up until my son was born.",
+     "said": [
+      [
+       "have you worked for your employer continuously for at least 26 weeks by the end of the 15th week before the expected week of childbirth (known as the ‘qualifying week’)?",
+       "Yes"
+      ],
+      [
+       "Have you been employed by your employer up to the date of birth?",
+       "Yes"
+      ],
+      [
+       "Did you earn at least £113 a week (before tax)?",
+       "Yes"
+      ],
+      [
+       "Did you give the correct notice?",
+       "No"
+      ]
+     ],
+     "evidence": [],
+     "yes": false
+    },
+    {
+     "scenario": "I was employed until I gave birth.",
+     "said": [
+      [
+       "have you worked for your employer continuously for at least 26 weeks by the end of the 15th week before the expected week of childbirth (known as the ‘qualifying week’)?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Have you been employed by your employer up to the date of birth?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I work, but I don't get a lot of hours.  I'm only making 90 a week.",
+     "said": [
+      [
+       "have you worked for your employer continuously for at least 26 weeks by the end of the 15th week before the expected week of childbirth (known as the ‘qualifying week’)?",
+       "Yes"
+      ],
+      [
+       "Have you been employed by your employer up to the date of birth?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Did you earn at least £113 a week (before tax)?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "No, I have not been working for the last year. Yes, the business is a for profit online store.",
+     "said": [],
+     "evidence": [
+      [
+       "have you worked for your employer continuously for at least 26 weeks by the end of the 15th week before the expected week of childbirth (known as the ‘qualifying week’)?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "ae115361e50087714ca782052f02370e21b90227",
+   "source": "http://legislature.maine.gov/statutes/7/title7sec2452.html",
+   "text": "* Transfer or furnish, without remuneration, up to 2 1/2 ounces of marijuana or a combination of marijuana and marijuana concentrate, which may include no more than 5 grams of marijuana concentrate, and up to 6 immature plants or seedlings to a person who is 21 years of age or older; [2017, c. 1, §14 (AMD).]",
+   "question": "Can I possess this marijuana?",
+   "cases": [
+    {
+     "scenario": "It's a bag with 4 ounces.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it less than  2 1/2 ounces?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I use marijuana recreationally. It is 10 grams of marijuana concentrate.",
+     "said": [
+      [
+       "Is it less than  2 1/2 ounces?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is it less than 5 grams of marijuana concentrate?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I have 3.5 grams of legal marijuana concentrate.",
+     "said": [
+      [
+       "Is it less than  2 1/2 ounces?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is it less than 5 grams of marijuana concentrate?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm in California right now.  I represent a failing business selling marijuana.  The business have several pounds of it right now.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it less than  2 1/2 ounces?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I went to pick up from the local marijuana dispensary 8 grams of marijuana concentrate.",
+     "said": [
+      [
+       "Is it less than  2 1/2 ounces?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is it less than 5 grams of marijuana concentrate?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  }
+ ],
+ "dev": [
+  {
+   "id": "c01a595f8a56f2058ad2d6ccc1d381f1306185c5",
+   "source": "https://www.gov.uk/benefits-calculators",
+   "text": "Use an independent benefits calculator to find out:\n\n* what benefits you could get\n* how to claim\n* how your benefits will be affected if you start work",
+   "question": "Should I use an independent benefits calculator for this?",
+   "cases": [
+    {
+     "scenario": "I know all about my benefits and I have been working for the last 2 years",
+     "said": [
+      [
+       "Do you need to find out what benefits you could get?",
+       "No"
+      ],
+      [
+       "Do you need to figure out how to claim benefits?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you need to figure out how your benefits will be affected if you start work?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm pretty sure I'm eligible for some type of benefits.  I just don't know what I will be able to get.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you need to find out what benefits you could get?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I need to find out if there will be a change in my pension payments since my taxable turnover was only £72,000",
+     "said": [
+      [
+       "Do you need to find out what benefits you could get?",
+       "No"
+      ],
+      [
+       "Do you need to figure out how to claim benefits?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you need to figure out how your benefits will be affected if you start work?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I don't need to figure out how to claim benefits, I standing right next to a Rolls Royce Silver Ghost!",
+     "said": [],
+     "evidence": [
+      [
+       "Do you need to find out what benefits you could get?",
+       "Noe"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm not sure how to figure out claim benefits.",
+     "said": [
+      [
+       "Do you need to find out what benefits you could get?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you need to figure out how to claim benefits?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "383e069af14576defd006b051b347be9ad0196ad",
+   "source": "https://www.gov.uk/vat-businesses/charging-vat-to-charities",
+   "text": "## Items that qualify for the zero rate\n\nYou may be able to apply zero VAT when you sell the following to an eligible charity:\n\n* equipment for making ‘talking’ books and newspapers\n* lifeboats and associated equipment, including fuel\n* medicine or ingredients for medicine\n* resuscitation training models",
+   "question": "Can I apply zero VAT to this item?",
+   "cases": [
+    {
+     "scenario": "I am currently selling equipment used for boating and associated activities.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it equipment for making ‘talking’ books and newspapers?",
+       "No"
+      ],
+      [
+       "Are you selling lifeboats and associated equipment, including fuel?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I was born and raised in Belfast where have gotten my first job in a pharmacy that sells medication to low income individuals and families.",
+     "said": [
+      [
+       "Is it equipment for making ‘talking’ books and newspapers?",
+       "No"
+      ],
+      [
+       "Are you selling lifeboats and associated equipment, including fuel?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you selling medicine or ingredients for medicine?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "This program teaches CPR",
+     "said": [
+      [
+       "Is it equipment for making ‘talking’ books and newspapers?",
+       "No"
+      ],
+      [
+       "Are you selling lifeboats and associated equipment, including fuel?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you selling medicine or ingredients for medicine?",
+       "Yes"
+      ],
+      [
+       "Is it resuscitation training models",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "The equipment is for printing out newspapers for our local high school.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it equipment for making ‘talking’ books and newspapers?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "We exclusively sell manikins that are used to help people learn the basics of CPR.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it equipment for making ‘talking’ books and newspapers?",
+       "No"
+      ],
+      [
+       "Are you selling lifeboats and associated equipment, including fuel?",
+       "No"
+      ],
+      [
+       "Are you selling medicine or ingredients for medicine?",
+       "No"
+      ],
+      [
+       "Is it resuscitation training models",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "6de20194ab323890c078be39594a06a1e4e68db8",
+   "source": "https://www.benefits.gov/benefits/benefit-details/771",
+   "text": "## General Program Requirements\n\nIn order to qualify for this benefit program, you must be a Native American/American Indian who has been accepted or enrolled in an accredited degree program, college or university to study in the field of health care, and you or your family member must be enrolled in a federally recognized American Indian tribe or Alaska Native village.",
+   "question": "Do I qualify for this benefit program?",
+   "cases": [
+    {
+     "scenario": "I am a Nanticoke, of the Nanticoke Indian Tribe, and our people have been disgraced by the American governments lack in recognizing our tribe.",
+     "said": [
+      [
+       "Are you a Native American/American Indian?",
+       "Yes"
+      ],
+      [
+       "Have you been accepted or enrolled in an accredited degree program, college or university to study in the field of health care?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you or your family member enrolled in a federally recognized American Indian tribe or Alaska Native village?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I have lived in Minnesota all my life.  I just finished school and will be going to college for nursing in the fall.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a Native American/American Indian?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "We are Navajo",
+     "said": [
+      [
+       "Are you a Native American/American Indian?",
+       "Yes"
+      ],
+      [
+       "Have you been accepted or enrolled in an accredited degree program, college or university to study in the field of health care?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you or your family member enrolled in a federally recognized American Indian tribe or Alaska Native village?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I was turned down when I tired to enroll in Uni so I took a job as a fry cook at a fast food restaurant last week to help bring in some money until I can get everything figured out.",
+     "said": [
+      [
+       "Are you a Native American/American Indian?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Have you been accepted or enrolled in an accredited degree program, college or university to study in the field of health care?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "My family or I arent associated with any indian tribes or alaskan villages.",
+     "said": [
+      [
+       "Are you a Native American/American Indian?",
+       "Yes"
+      ],
+      [
+       "Have you been accepted or enrolled in an accredited degree program, college or university to study in the field of health care?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you or your family member enrolled in a federally recognized American Indian tribe or Alaska Native village?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "4997b5849900f91cab777a6eeb44055d2c03032e",
+   "source": "https://www.gov.uk/guidance/export-products-made-from-endangered-animals-special-rules",
+   "text": "#  Export products made from endangered animals: special rules\n\nIf the animal is classed as B, C or D, you don’t need to do anything.",
+   "question": "Can I export products made from this animal?",
+   "cases": [
+    {
+     "scenario": "I have a case of boots.  They are made of white tiger skin.  I'm supposed to be exporting them.",
+     "said": [
+      [
+       "Is this animal endangered?",
+       "Yes"
+      ],
+      [
+       "Is this animal classed as B, C or D?",
+       "No"
+      ]
+     ],
+     "evidence": [],
+     "yes": false
+    },
+    {
+     "scenario": "I want to export cow hides. I am a well employed person who has never been in state care. My wife is American.",
+     "said": [],
+     "evidence": [
+      [
+       "Is this animal endangered?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am currently exporting products made from rodents.",
+     "said": [
+      [
+       "Is this animal endangered?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is this animal animal is classed as B, C or D?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "The animal falls under the C classification",
+     "said": [
+      [
+       "Is this animal endangered?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is this animal animal is classed as B, C or D?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a 48 year old man from the United States with my own animal product export business. The animal we are making the products out of is endangered and is classed as A.",
+     "said": [],
+     "evidence": [
+      [
+       "Is this animal endangered?",
+       "Yes"
+      ],
+      [
+       "Is this animal animal is classed as B, C or D?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "a99e2fe2f6b849dda4ec5ce89679531c8d2f0e1d",
+   "source": "https://www.gov.uk/tax-on-pension/tax-when-you-live-abroad",
+   "text": "#  4. Tax when you live abroad\n\nIf you’re not a UK resident, you don’t usually pay UK tax on your pension. But you might have to pay tax in the country you live in. There are a few exceptions - for example, UK civil service pensions will always be taxed in the UK.",
+   "question": "Do I need to pay UK tax on my pension?",
+   "cases": [
+    {
+     "scenario": "I am not receiving a UK civil service pension. I will notify you of any changes to my business or the goods and services I provide.",
+     "said": [
+      [
+       "Are you a UK resident?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you receiving a UK civil service pension?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I was born in the UK and I've been a resident all of my life, and will be until I die",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a UK resident?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I worked for the state government.  I'm getting a pension from the UK right now.",
+     "said": [
+      [
+       "Are you a UK resident?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you receiving a UK civil service pension?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a 39 year old man from the United Kingdom who is curious about his pension. Fortunately, I am not receiving a UK civil service pension at this time.",
+     "said": [
+      [
+       "Are you a UK resident?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you receiving a UK civil service pension?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I live in the UK and my spouse died when he was 40. I haven't applied for reconsideration in due time.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a UK resident?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "2c7c37769eb365976fb91d3888ae8eaac206e47d",
+   "source": "https://www.gov.uk/maternity-pay-leave/eligibility",
+   "text": "## Statutory Maternity Pay\n\nTo qualify for SMP you must:\n\n* earn on average at least £113 a week\n* give the correct notice\n* give proof you’re pregnant\n* have worked for your employer continuously for at least 26 weeks continuing into the ‘qualifying week’ - the 15th week before the expected week of childbirth",
+   "question": "Do I qualify for SMP?",
+   "cases": [
+    {
+     "scenario": "I have worked at my current job for three years, earning about £400 per week. I have been working up to 15 weeks before the estimated date of my baby's birth, and I have given notice.",
+     "said": [
+      [
+       "Do you earn on average at least £113 a week?",
+       "Yes"
+      ],
+      [
+       "Did you give the correct notice?",
+       "Yes"
+      ],
+      [
+       "Did you give proof you’re pregnant?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Have you worked for your employer continuously for at least 26 weeks continuing into the ‘qualifying week’ - the 15th week before the expected week of childbirth?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I earn £400 a week and I gave the correct notice. Unfortunately, I did not provide proof that I was pregnant.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you earn on average at least £113 a week?",
+       "Yes"
+      ],
+      [
+       "Did you give the correct notice?",
+       "Yes"
+      ],
+      [
+       "Did you give proof you’re pregnant?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I found out I was pregnant and gave the right notice.  I had been at my job for about two months making 200 pounds per week until then.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you earn on average at least £113 a week?",
+       "Yes"
+      ],
+      [
+       "Did you give the correct notice?",
+       "Yes"
+      ],
+      [
+       "Did you give proof you’re pregnant?",
+       "Yes"
+      ],
+      [
+       "Have you worked for your employer continuously for at least 26 weeks continuing into the ‘qualifying week’ - the 15th week before the expected week of childbirth?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am expecting my baby within the next 5 months. Unfortunately, I did not give my employer notice.",
+     "said": [
+      [
+       "Do you earn on average at least £113 a week?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Did you give the correct notice?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I only earns £50 a week.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you earn on average at least £113 a week?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "1fd4dc9bc9c71abd49429b9fd3daa9a0ae05c9b8",
+   "source": "https://www.gov.uk/vat-businesses/charging-vat-to-charities",
+   "text": "## Items that qualify for the zero rate\n\nThe eligible items include:\n\n* medical, veterinary and scientific equipment\n* ambulances\n* goods for disabled people\n* motor vehicles for medical use",
+   "question": "Is this item eligible?",
+   "cases": [
+    {
+     "scenario": "No, it is a truck, I will be working for a hospital part time and using my truck. Yes, I study at a state university that has public funding.",
+     "said": [],
+     "evidence": [
+      [
+       "Is the item medical, veterinary and scientific equipment?",
+       "No"
+      ],
+      [
+       "Is the item an ambulance?",
+       "No"
+      ],
+      [
+       "Is the item goods for disabled people?",
+       "No"
+      ],
+      [
+       "is it motor vehicles for medical use",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am trying to purchase food for my blind aunt.",
+     "said": [],
+     "evidence": [
+      [
+       "Is the item medical, veterinary and scientific equipment?",
+       "No"
+      ],
+      [
+       "Is the item an ambulance?",
+       "No"
+      ],
+      [
+       "Is the item goods for disabled people?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I sell medical tools.  Our shop has things like pumps, diagnostic tools, and CPR dummies.",
+     "said": [],
+     "evidence": [
+      [
+       "Is the item medical, veterinary and scientific equipment?",
+       "yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "It is a truck for personal use. I study at a state university that has public funding.",
+     "said": [
+      [
+       "Is the item medical, veterinary and scientific equipment?",
+       "No"
+      ],
+      [
+       "Is the item an ambulance?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is the item goods for disabled people?",
+       "No"
+      ],
+      [
+       "Is it motor vehicles for medical use?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "The item is a scooter to help me move around. It is a piece of transport equipment and not for medical use. I am not disabled.",
+     "said": [
+      [
+       "Is the item medical, veterinary and scientific equipment?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is the item an ambulance?",
+       "No"
+      ],
+      [
+       "Is the item goods for disabled people?",
+       "No"
+      ],
+      [
+       "is it motor vehicles for medical use",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "395e049377c4b6d09a040239cfabd90a019d7c1f",
+   "source": "https://www.benefits.gov/benefits/benefit-details/286",
+   "text": "The Montgomery GI Bill (MGIB) is an educational assistance program enacted by Congress to attract high quality men and women into the Armed Forces. The MGIB-Active Duty program provides up to 36 months of education benefits to those who have served on active duty.",
+   "question": "Does this program meet my needs? Does this program apply to me?",
+   "cases": [
+    {
+     "scenario": "I'm work shadowing in a business office.  I was in trouble with the law before, and I'm trying to get a job to straighten myself out.",
+     "said": [
+      [
+       "Do you want to go into the armed forces?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you consider yourself a high quality person?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I want to join the army like my brother did.  I'm sixteen now so I'm reading more about it.  I think I'm smart and I am a kind person-or so I've been told.  I'm very motivated and I think I'd do well.  After serving, I'd like to go to university, and I know I can get help paying for college after I join.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you want to go into the armed forces?",
+       "Yes"
+      ],
+      [
+       "Do you consider yourself a high quality person?",
+       "Yes"
+      ],
+      [
+       "Do you want to receive educational benefits?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I do not want to join the armed forces.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you want to go into the armed forces?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm eighteen right now and I'm just finishing school.  I've always dreamed of joining the army and I want to be a career military man.  My parents want me to attend college, but that's not for me.  I have respect for them, but I want to proudly serve my country.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you want to go into the armed forces?",
+       "Yes"
+      ],
+      [
+       "Do you consider yourself a high quality person?",
+       "Yes"
+      ],
+      [
+       "Do you want to receive educational benefits?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I live in Barbados on my parents' farm.  We do okay on the farm, but I want to join the Navy.  Yet, I don't know if I qualify because I've been in trouble in the past.  I am healthy though.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you want to go into the armed forces?",
+       "Yes"
+      ],
+      [
+       "Do you consider yourself a high quality person?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "95222ed436cbf83e71c65f1021aee2a7e7211313",
+   "source": "https://www.benefits.gov/benefits/benefit-details/569",
+   "text": "If you are a female Vietnam Veteran with a child who has a birth defect or you are a child of a female Vietnam Veteran with a birth defect, the child may be eligible for VA-financed health care.",
+   "question": "Is my child eligible for VA-financed health care?",
+   "cases": [
+    {
+     "scenario": "I am a 45 year old woman with a single child with no birth defects.",
+     "said": [
+      [
+       "Are you a female Vietnam Veteran?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "does your child have a birth defect?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am not a Vietnam vet, but I do have a birth defect",
+     "said": [
+      [
+       "Are you a female Vietnam Veteran?",
+       "No"
+      ],
+      [
+       "Are you the child of a Vietnam Veteran?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you have a birth defect?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I'm a 68 year old man.  I'm retired now, but I worked all my life.  I also served in the military.  I was in active duty in Vietnam.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a female Vietnam Veteran?",
+       "No"
+      ],
+      [
+       "Are you the child of a Vietnam Veteran?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm lucky I was not born with any abnormalities because I am the son of a Vietnam War Veteran.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you a female Vietnam Veteran?",
+       "No"
+      ],
+      [
+       "Are you the child of a Vietnam Veteran?",
+       "Yes"
+      ],
+      [
+       "Do you have a birth defect?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I have questions about my child. Unfortunately, my only son was born with muscular dystrophy.",
+     "said": [
+      [
+       "Are you a female Vietnam Veteran?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "does your child have a birth defect?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "45c0b83ec88820c3c9c4a8d3b94d1051fce9e3ec",
+   "source": "https://www.benefits.gov/benefits/benefit-details/1503",
+   "text": "In order to qualify for this benefit program, homeowners and renters must have sustained physical damage and be located in a disaster declared county.",
+   "question": "Do I qualify for this loan?",
+   "cases": [
+    {
+     "scenario": "I am not located in a disaster county and haven’t sustained any physical damage.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you located in a disaster declared county?",
+       "No"
+      ],
+      [
+       "Did you sustain physical damage?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I have questions about loans. Fortunately, I didn't experience any physical damage to my business whatsoever and I don't live in a disaster area",
+     "said": [],
+     "evidence": [
+      [
+       "Are you located in a disaster declared county?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am located in a disaster declared country. My residence was unaffected by damages.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you located in a disaster declared county?",
+       "Yes"
+      ],
+      [
+       "Did your residence suffer sustained physical damage?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "There was a bad winter storm in the area.  A tree fell through the window and when I was moving it, I cut my arm enough to need stitches.  The storm was bad enough to make our area a disaster zone.",
+     "said": [
+      [
+       "Are you located in a disaster declared county?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Did your residence suffer sustained physical damage?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "My home was damaged by the disaster, but as far as I know, there was no official declaration that my county was listed as a disaster area.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you located in a disaster declared county?",
+       "No"
+      ],
+      [
+       "Did you sustain physical damage?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "566837f88b9807265aac87e768200b3ba7b63c4a",
+   "source": "https://www.gov.uk/benefits-calculators",
+   "text": "## What you’ll need\n\nYou’ll need accurate information about your:\n\n* savings\n* income, including your partner’s (from payslips, for example)\n* existing benefits and pensions (including anyone living with you)\n* outgoings (such as rent, mortgage, childcare payments)",
+   "question": "Do I need information about this?",
+   "cases": [
+    {
+     "scenario": "I need to call the hospital.  I'm not feeling well.  I don't know offhand how much I made this year.",
+     "said": [
+      [
+       "Is this information about your savings?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you have accurate info about your income?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I wanted to know more about savings that I have.  I know about all my other benefits.",
+     "said": [
+      [
+       "Is this information about your savings?",
+       "Yes"
+      ],
+      [
+       "Do you have accurate info about your income?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you have info about your existing benefits?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "The information is regarding my checking account, not my savings.",
+     "said": [],
+     "evidence": [
+      [
+       "Is this information about your savings?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "The information is about my savings. I do not have info about my existing benefits.",
+     "said": [
+      [
+       "Is this information about your savings?",
+       "Yes"
+      ],
+      [
+       "Do you have accurate info about your income?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you have info about your existing benefits?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "The information I am inquiring about regards my savings, and the information I have about my income is not up to date. I have been approved as a care provider for the elderly, and I do not live in government-supported housing. The airport manager's representative will be available from 6:00 am to 11:00 pm.",
+     "said": [],
+     "evidence": [
+      [
+       "Is this information about your savings?",
+       "Yes"
+      ],
+      [
+       "Do you have accurate info about your income?",
+       "No"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "b7cf719d78a47a7a2613fe4dc23b6221d0af64cc",
+   "source": "https://www.gov.uk/maternity-pay-leave/eligibility",
+   "text": "## Statutory Maternity Leave\n\nYou qualify for Statutory Maternity Leave if:\n\n* you’re an employee not a ‘worker’\n* you give your employer the correct notice",
+   "question": "Do I qualify for Statutory Maternity Leave?",
+   "cases": [
+    {
+     "scenario": "I am a worker, not an employee.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an employee and not a worker?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a 27 year old man woman is expecting her first child in 14 weeks. I am an employee, but unfortunately I did not give the correct notice.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an employee and not a worker?",
+       "Yes"
+      ],
+      [
+       "Do you give your employer the correct notice?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I'm going to have my baby in two months.  I'm still working right now and I just turned in the notice.",
+     "said": [
+      [
+       "Are you an employee and not a worker?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you give your employer the correct notice?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a 53 year old woman from the United Kingdom. I am a worker, not an employee.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an employee and not a worker?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am quite curious about qualifications for Statutory Maternity Leave. Unfortunately, I don't bother to provide my employer with the correct notice whatsoever.",
+     "said": [
+      [
+       "Are you an employee and not a worker?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Do you give your employer the correct notice?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "ebedfa074ae01f664445d24dd4b744f4209e6927",
+   "source": "https://www.gov.uk/vat-businesses/charging-vat-to-charities",
+   "text": "## Items that qualify for the zero rate\n\nThe eligible items include:\n\n* rescue equipment\n* resuscitation training dummies",
+   "question": "Is this item eligible?",
+   "cases": [
+    {
+     "scenario": "I am inquiring if my home is eligible for renovations.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it rescue equipment?",
+       "No"
+      ],
+      [
+       "Is it a resuscitation training dummy?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a 34 year old man with a training dummy manufacturing business. The item is a resuscitation training dummy.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it rescue equipment?",
+       "No"
+      ],
+      [
+       "Is it a resuscitation training dummy?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am a 56 year old man with a business who manufactures rescue equipment. The item is rescue equipment.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it rescue equipment?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "We needed to purchase this.  It's an air tank used for patients.",
+     "said": [],
+     "evidence": [
+      [
+       "Is it rescue equipment?",
+       "No"
+      ],
+      [
+       "Is it a resuscitation training dummy?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am very curious about item eligibility. The item in question is a resuscitation training dummy.",
+     "said": [
+      [
+       "Is it rescue equipment?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Is it a resuscitation training dummy?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "431941c0ec688baea67e3b36ac0a0ba78b338628",
+   "source": "https://www.gov.uk/getting-help-with-your-tax-credits-claim/authorisation",
+   "text": "## If you act for a lot of clients\n\nYou can get urgent authorisation online if you’re an intermediary organisation and you have a completed TC689.",
+   "question": "Can I get urgent authorisation online?",
+   "cases": [
+    {
+     "scenario": "I am a 47 year old man from the United States. Unfortunately, I am not an intermediary organisation.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an intermediary organisation?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a 45 year old woman from the United Kingdom. I am an intermediary organisation, but I have not completed TC689.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an intermediary organisation?",
+       "Yes"
+      ],
+      [
+       "Have you  completed TC689?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "We are an intermediary organisation.  I have completed all the forms, including the TC689.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an intermediary organisation?",
+       "Yes"
+      ],
+      [
+       "Have you  completed TC689?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I am not an intermediary organization.",
+     "said": [],
+     "evidence": [
+      [
+       "Are you an intermediary organisation?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I haven't yet been able to complete the TC689",
+     "said": [
+      [
+       "Are you an intermediary organisation?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Have you  completed TC689?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "88556f63d7e24ced050ae922f6613fedc75437d2",
+   "source": "https://www.gov.uk/holiday-entitlement-rights/taking-holiday-before-leaving-a-job",
+   "text": "## Taking more leave than the entitlement\n\nIf a worker has taken more leave than they’re entitled to, their employer must not take money from their final pay unless it’s been agreed beforehand in writing. The rules in this situation should be outlined in the employment contract, company handbook or intranet site.",
+   "question": "Can my employer take money from my final pay?",
+   "cases": [
+    {
+     "scenario": "I have questions regarding my employer. I said yes to it before, but it isn't for Winter Fuel Payment.",
+     "said": [
+      [
+       "Did you take more leave than they’re entitled to?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Did you agree to it beforehand?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I really don't like when my wages are docked prior to my having any knowledge on the matter.",
+     "said": [
+      [
+       "Did you take more leave than they’re entitled to?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Did you agree to it beforehand?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I did not take more leave that I was supposed to take",
+     "said": [],
+     "evidence": [
+      [
+       "Did you take more leave than they’re entitled to?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "My boss reduced my last check. I took way too much holiday. We did have an agreement in my contract concerning this though.",
+     "said": [],
+     "evidence": [
+      [
+       "Did you take more leave than they’re entitled to?",
+       "Yes"
+      ],
+      [
+       "Did you agree to it beforehand?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "It was not agreed upon beforehand",
+     "said": [
+      [
+       "Did you take more leave than they’re entitled to?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Did you agree to it beforehand?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "860c8f7cadd849e8d263ecba19f76c4af440b88c",
+   "source": "https://www.gov.uk/maternity-pay-leave/eligibility",
+   "text": "## Statutory Maternity Pay\n\nYou can still get Statutory Maternity Leave and SMP if your baby:\n\n* is born early\n* is stillborn after the start of your 24th week of pregnancy\n* dies after being born",
+   "question": "Can I get Statutory Maternity Leave?",
+   "cases": [
+    {
+     "scenario": "I was still living in the country when my baby was born.  Unfortunately, he was stillborn in my 26th week.",
+     "said": [
+      [
+       "Was your baby born early?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Was your baby stillborn after the start of your 24th week of pregnancy?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "My baby was not born early nor stillborn, but the baby died shortly after being born.",
+     "said": [],
+     "evidence": [
+      [
+       "Was your baby born early?",
+       "No"
+      ],
+      [
+       "Was your baby stillborn after the start of your 24th week of pregnancy?",
+       "No"
+      ],
+      [
+       "Did your baby die after being born?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I have questions about Statutory Maternity Leave. Unfortunately, my baby was born a little early with some problems.",
+     "said": [],
+     "evidence": [
+      [
+       "Was your baby born early?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I recently miscarried my first pregnancy at 19 weeks.",
+     "said": [],
+     "evidence": [
+      [
+       "Was your baby born early?",
+       "No"
+      ],
+      [
+       "Was your baby stillborn after the start of your 24th week of pregnancy?",
+       "No"
+      ],
+      [
+       "Did your baby die after being born?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I miscarried on the 7th month.",
+     "said": [
+      [
+       "Was your baby born early?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Was your baby stillborn after the start of your 24th week of pregnancy?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "af015f11aa9ae8ff434e4c5d5bf9b02de8a1da08",
+   "source": "https://www.gov.uk/guidance/export-products-made-from-endangered-animals-special-rules",
+   "text": "#  Export products made from endangered animals: special rules\n\nIf animal is classed as Annex A, you must apply for an Article 10 certificate unless any of the following apply:\n\n* your goods are antiques made before 1947\n* you’re giving your goods away\n* you’re using or displaying goods for non-commercial reasons like scientific research or in an educational display",
+   "question": "Can I export products made from this animal?",
+   "cases": [
+    {
+     "scenario": "I have been making fur coats out of animals for the last few years. None of the animals used in my clothing are endangered in any way, shape or form.",
+     "said": [],
+     "evidence": [
+      [
+       "Is this animal endangered?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "My goods are antiques made in 1942. I do not have at least 10 qualifying years on my National Insurance record.",
+     "said": [
+      [
+       "Is this animal endangered?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are your goods antiques made before 1947?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "My goods and antiques were made in 1966.",
+     "said": [
+      [
+       "Is this animal endangered?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are your goods antiques made before 1947?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "The animal I am trying to export has never been declared endangered.",
+     "said": [],
+     "evidence": [
+      [
+       "Is this animal endangered?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "The animal that I would like to send is considered to be endangered, but the antique was made in 1937",
+     "said": [],
+     "evidence": [
+      [
+       "Is this animal endangered?",
+       "Yes"
+      ],
+      [
+       "Are your goods antiques made before 1947?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "ac40162e1dc6c936d60476a8fc84f905a8f7caba",
+   "source": "https://www.benefits.gov/benefits/benefit-details/286",
+   "text": "You may be an eligible Veteran if:\n\n* You have an Honorable Discharge, and\n* You have a High School Diploma (or equivalent) - or 12 hours of college credit, and\n* You meet the requirements under one of the four categories, listed on the Department of Veterans Affairs (VA) Montgomery GI Bill Active Duty page",
+   "question": "May I be an eligible Veteran?",
+   "cases": [
+    {
+     "scenario": "No, I didn't serve in the military and am not eligible.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you have an honorable discharge?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I served my time in the army.  I was discharged a few years ago.  I was injured when we were ambushed in action.  I have a civilian job right now, but I don't think I meet the other requirements.",
+     "said": [
+      [
+       "Do you have an honorable discharge?",
+       "Yes"
+      ],
+      [
+       "do you have a high school diploma?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "do you meet the eligible requirements?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "The tax credit office admitted they made a mistake when they realized i didnt have my high school diploma.",
+     "said": [
+      [
+       "Do you have an honorable discharge?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "do you have a high school diploma?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am inquiring about information regarding my ability to receive benefits as a person who fought in the Vietnam War.",
+     "said": [
+      [
+       "Do you have an honorable discharge?",
+       "Yes"
+      ],
+      [
+       "do you have a high school diploma?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "do you meet the eligible requirements?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I was in the military for more than 12 years until last year when I was dishonorably discharged for sexual misconduct.  It also cost me my marriage. I remarried a British lady 3 months ago and moved to London. I am currently trying to get a job in London, as my wife and I don't have any plans to leave the UK for at least 5 years.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you have an honorable discharge?",
+       "No"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": "3e736618f875de698bb1014c687ea46902070cc4",
+   "source": "https://www.gov.uk/vat-businesses/charging-vat-to-charities",
+   "text": "### Equipment for medical and veterinary use\n\nYou may also be able to zero-rate some other medical and veterinary equipment when you sell it to:\n\n* charities that provide rescue or first aid services to humans or animals\n* someone buying it specifically for donation to one of these bodies",
+   "question": "May I be able to zero-rate this medical equipment?",
+   "cases": [
+    {
+     "scenario": "I still have the equipment.  It's in my storage right now.",
+     "said": [],
+     "evidence": [
+      [
+       "Did you sell the equipment to charities that provide rescue or first aid services to humans or animals?",
+       "No"
+      ],
+      [
+       "Did you sell the equipment tosomeone buying it specifically for donation to one of these bodies?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "Yes, it was sold to be donated. Yes, we are registered as a whole family.",
+     "said": [],
+     "evidence": [
+      [
+       "Did you sell the equipment to charities that provide rescue or first aid services to humans or animals?",
+       "No"
+      ],
+      [
+       "Did you sell the equipment to someone buying it specifically for donation to one of these bodies?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "I sold medical equipment to a charity that provides first aid to the elderly. My sponsor is still alive.",
+     "said": [],
+     "evidence": [
+      [
+       "Did you sell the equipment to charities that provide rescue or first aid services to humans or animals?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "This business doesn't sell to any charities or people who donate to them",
+     "said": [],
+     "evidence": [
+      [
+       "Did you sell the equipment to charities that provide rescue or first aid services to humans or animals?",
+       "No"
+      ],
+      [
+       "Did you sell the equipment to someone buying it specifically for donation to one of these bodies?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I have not sold any equipment, all my equipment is in my garage but I will sell to someone who will donate it",
+     "said": [
+      [
+       "Did you sell the equipment to charities that provide rescue or first aid services to humans or animals?",
+       "No"
+      ]
+     ],
+     "evidence": [
+      [
+       "Did you sell the equipment to someone buying it specifically for donation to one of these bodies?",
+       "Yes"
+      ]
+     ],
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": "dcfc9d862b10481985cf05fa3025666f944d5910",
+   "source": "https://www.uscis.gov/travel-documents",
+   "text": "# Refugee Travel Document\n\nHave refugee or asylee status but are not a lawful permanent resident (Green Card holder); or",
+   "question": "Do I have to have a refugee travel document to return to the United States?",
+   "cases": [
+    {
+     "scenario": "I am wondering about documents. Unfortunately, I don't hold a Green Card, but my age does make me qualified.",
+     "said": [
+      [
+       "Do you have refugee or asylee status?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a lawful permanent resident (Green Card holder)?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "At the moment, I do not have either asylum or refugee ranking",
+     "said": [],
+     "evidence": [
+      [
+       "Do you have refugee or asylee status?",
+       "No"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I am a legal green card carrier.",
+     "said": [
+      [
+       "Do you have refugee or asylee status?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a lawful permanent resident (Green Card holder)?",
+       "Yes"
+      ]
+     ],
+     "yes": false
+    },
+    {
+     "scenario": "I arrived to the US last year.  I applied for a Green Card, but at the moment I'm still classified as a refugee.",
+     "said": [],
+     "evidence": [
+      [
+       "Do you have refugee or asylee status?",
+       "Yes"
+      ],
+      [
+       "Are you a lawful permanent resident (Green Card holder)?",
+       "No"
+      ]
+     ],
+     "yes": true
+    },
+    {
+     "scenario": "Yes, I got my green card last year. I am only 18.",
+     "said": [
+      [
+       "Do you have refugee or asylee status?",
+       "Yes"
+      ]
+     ],
+     "evidence": [
+      [
+       "Are you a lawful permanent resident (Green Card holder)?",
+       "Yes"
+      ]
+     ],
+     "yes": false
+    }
+   ]
+  }
+ ]
+}
