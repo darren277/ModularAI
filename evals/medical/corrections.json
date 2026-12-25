@@ -1,0 +1,3288 @@
+[
+{
+"id": 401,
+"age": 32,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false
+},
+"asking": "E_116",
+"change": {
+"E_53": true
+},
+"text": "um actually it does hurt, thats why im here",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 402,
+"age": 62,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": true
+},
+"asking": "E_220",
+"change": {
+"E_123": null
+},
+"text": "Hang on, I never told you I had COPD. Where did that come from?",
+"checked": {
+"E_123": null
+}
+},
+{
+"id": 403,
+"age": 67,
+"kind": "two",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": false,
+"E_81": false
+},
+"asking": "E_196",
+"change": {
+"E_151": true,
+"E_220": true
+},
+"text": "my ankles are all puffed up tho. and it hurts more when i take a big breath, you've got both of those down wrong",
+"checked": {
+"E_151": true,
+"E_220": true
+}
+},
+{
+"id": 404,
+"age": 45,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": true
+},
+"asking": "E_220",
+"change": {
+"E_123": false
+},
+"text": "no no, my lungs dont have that COPD thing. take it off",
+"checked": {
+"E_123": false
+}
+},
+{
+"id": 405,
+"age": 38,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true
+},
+"asking": "E_123",
+"change": {
+"E_116": false
+},
+"text": "Scratch what I said about being sick with a cold, I haven't had one lately.",
+"checked": {
+"E_116": false
+}
+},
+{
+"id": 406,
+"age": 8,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": true
+},
+"asking": "E_77",
+"change": {
+"E_53": true,
+"E_124": false
+},
+"text": "wait. i AM hurting. and ive never had asthma or needed a puffer, not once",
+"checked": {
+"E_53": true,
+"E_124": false
+}
+},
+{
+"id": 407,
+"age": 23,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": true,
+"E_220": false
+},
+"asking": "E_118",
+"change": {
+"E_53": true,
+"E_123": false
+},
+"text": "Sorry, I need to fix two things: I am in pain with this problem, and I do not have COPD.",
+"checked": {
+"E_53": true,
+"E_123": false
+}
+},
+{
+"id": 408,
+"age": 24,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false
+},
+"asking": "E_116",
+"change": {
+"E_53": true
+},
+"text": "yeah it hurts. you put that it didnt",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 409,
+"age": 59,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true,
+"E_123": true,
+"E_79": true,
+"E_220": false
+},
+"asking": "E_118",
+"change": {
+"E_116": false
+},
+"text": "nah no cold, not in the past couple weeks",
+"checked": {
+"E_116": false
+}
+},
+{
+"id": 410,
+"age": 78,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": true,
+"E_106": false,
+"E_201": false,
+"E_105": false
+},
+"asking": "E_77",
+"change": {
+"E_151": false
+},
+"text": "Nothing's actually swollen, I must have tapped the wrong button on that one.",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 411,
+"age": 61,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true,
+"E_123": true,
+"E_79": true,
+"E_220": false
+},
+"asking": "E_118",
+"change": {
+"E_116": false
+},
+"text": "nah no cold lately, not even a sniffle. you've got that down wrong",
+"checked": {
+"E_116": false
+}
+},
+{
+"id": 412,
+"age": 21,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": true,
+"E_118": false
+},
+"asking": "E_123",
+"change": {
+"E_77": null
+},
+"text": "hang on, I never said anything about bringing up more gunk or it changing colour. that's been taken down wrong",
+"checked": {
+"E_77": null
+}
+},
+{
+"id": 413,
+"age": 65,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": true
+},
+"asking": "E_196",
+"change": {
+"E_151": null
+},
+"text": "Where did you get that I'm puffy or swollen? I didn't say that.",
+"checked": {
+"E_151": null
+}
+},
+{
+"id": 414,
+"age": 73,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": false,
+"E_106": true,
+"E_201": true
+},
+"asking": "E_77",
+"change": {
+"E_201": false
+},
+"text": "i dont actually have a cough",
+"checked": {
+"E_201": false
+}
+},
+{
+"id": 415,
+"age": 55,
+"kind": "two",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": true
+},
+"asking": "E_77",
+"change": {
+"E_53": false,
+"E_220": false
+},
+"text": "Sorry, I'm not actually hurting anywhere to do with why I came. And taking a big breath doesn't make anything hurt either.",
+"checked": {
+"E_53": false,
+"E_220": false
+}
+},
+{
+"id": 416,
+"age": 60,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": true,
+"E_77": false
+},
+"asking": "E_196",
+"change": {
+"E_151": null
+},
+"text": "the swelling one isnt right, i never told u that",
+"checked": {
+"E_151": null
+}
+},
+{
+"id": 417,
+"age": 42,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": false
+},
+"asking": "E_116",
+"change": {
+"E_53": null
+},
+"text": "Excuse me, I believe my answer about having any pain was recorded incorrectly. I did not say that.",
+"checked": {
+"E_53": null
+}
+},
+{
+"id": 418,
+"age": 24,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": true,
+"E_118": false,
+"E_123": true
+},
+"asking": "E_214",
+"change": {
+"E_53": true
+},
+"text": "um actually it does hurt, the thing im here about",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 419,
+"age": 39,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": true,
+"E_118": false
+},
+"asking": "E_123",
+"change": {
+"E_77": null
+},
+"text": "wot? never said nothing about spit or phlegm, u read me wrong",
+"checked": {
+"E_77": null
+}
+},
+{
+"id": 420,
+"age": 26,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false
+},
+"asking": "E_79",
+"change": {
+"E_53": null
+},
+"text": "That bit about me and pain, you must have misheard. I didn't say that.",
+"checked": {
+"E_53": null
+}
+},
+{
+"id": 421,
+"age": 37,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false,
+"E_105": true
+},
+"asking": "E_196",
+"change": {
+"E_106": true
+},
+"text": "wait my heart does have failure, they told me that. you've got it down wrong",
+"checked": {
+"E_106": true
+}
+},
+{
+"id": 422,
+"age": 108,
+"kind": "two",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": true,
+"E_106": false,
+"E_201": false,
+"E_105": true
+},
+"asking": "E_5",
+"change": {
+"E_151": false,
+"E_196": false
+},
+"text": "Nah nothing's puffed up anywhere. And no operation lately either, both of those are wrong.",
+"checked": {
+"E_151": false,
+"E_196": false
+}
+},
+{
+"id": 423,
+"age": 61,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false
+},
+"asking": "E_116",
+"change": {
+"E_53": true
+},
+"text": "actually it does hurt, thats why im here",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 424,
+"age": 43,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": false
+},
+"asking": "E_157",
+"change": {
+"E_53": true,
+"E_124": false
+},
+"text": "Sorry, I mixed two up. I am in pain with this problem, and I've never had asthma or needed an inhaler.",
+"checked": {
+"E_53": true,
+"E_124": false
+}
+},
+{
+"id": 425,
+"age": 47,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false
+},
+"asking": "E_220",
+"change": {
+"E_151": null
+},
+"text": "the swelling thing... i never said that. u must of misread",
+"checked": {
+"E_151": null
+}
+},
+{
+"id": 426,
+"age": 32,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false,
+"E_79": true
+},
+"asking": "E_104",
+"change": {
+"E_53": true
+},
+"text": "hang on, I am sore. Put me down as hurting.",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 427,
+"age": 73,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": false
+},
+"asking": "E_81",
+"change": {
+"E_157": true
+},
+"text": "That tingly numb feeling in my arms, legs and round my mouth? I have had that, actually.",
+"checked": {
+"E_157": true
+}
+},
+{
+"id": 428,
+"age": 29,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false
+},
+"asking": "E_157",
+"change": {
+"E_53": false
+},
+"text": "no no, nothing hurts. dont know why it says it does",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 429,
+"age": 10,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": true
+},
+"asking": "E_118",
+"change": {
+"E_77": false
+},
+"text": "The mucus bit is off. I'm not coughing up any coloured gunk or more than normal.",
+"checked": {
+"E_77": false
+}
+},
+{
+"id": 430,
+"age": 27,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": false,
+"E_157": true,
+"E_81": false,
+"E_111": false
+},
+"asking": "E_155",
+"change": {
+"E_157": false
+},
+"text": "pins and needles all over and round the mouth? nope. not me",
+"checked": {
+"E_157": false
+}
+},
+{
+"id": 431,
+"age": 0,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false
+},
+"asking": "E_201",
+"change": {
+"E_53": false
+},
+"text": "no no, im not hurting anywhere. you've got that down wrong",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 432,
+"age": 4,
+"kind": "two",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false,
+"E_105": false,
+"E_5": false
+},
+"asking": "E_196",
+"change": {
+"E_53": false,
+"E_151": false
+},
+"text": "Sorry, I need to fix two things. Nothing actually hurts, and I'm not puffed up or swollen anywhere either.",
+"checked": {
+"E_53": false,
+"E_151": false
+}
+},
+{
+"id": 433,
+"age": 60,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false
+},
+"asking": "E_201",
+"change": {
+"E_157": true
+},
+"text": "actually i have been getting pins and needles in my arms, legs and round my lips lately",
+"checked": {
+"E_157": true
+}
+},
+{
+"id": 434,
+"age": 49,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false
+},
+"asking": "E_123",
+"change": {
+"E_124": null
+},
+"text": "that inhaler/asthma answer isnt right, i never said that. think it got taken down wrong",
+"checked": {
+"E_124": null
+}
+},
+{
+"id": 435,
+"age": 59,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false
+},
+"asking": "E_123",
+"change": {
+"E_53": true
+},
+"text": "it does hurt tho",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 436,
+"age": 49,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": true,
+"E_214": false
+},
+"asking": "E_104",
+"change": {
+"E_201": false
+},
+"text": "not coughing. scratch that",
+"checked": {
+"E_201": false
+}
+},
+{
+"id": 437,
+"age": 53,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": true,
+"E_214": false
+},
+"asking": "E_104",
+"change": {
+"E_201": false
+},
+"text": "Apologies, I believe I gave the wrong response earlier; I don't in fact have a cough.",
+"checked": {
+"E_201": false
+}
+},
+{
+"id": 438,
+"age": 67,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false
+},
+"asking": "E_201",
+"change": {
+"E_53": false
+},
+"text": "wait i aint in any pain",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 439,
+"age": 24,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": false
+},
+"asking": "E_157",
+"change": {
+"E_53": true,
+"E_124": false
+},
+"text": "Ya got it backwards hun. I am hurting, and I've never had asthma or needed a puffer in my life.",
+"checked": {
+"E_53": true,
+"E_124": false
+}
+},
+{
+"id": 440,
+"age": 41,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true,
+"E_123": false,
+"E_79": false
+},
+"asking": "E_77",
+"change": {
+"E_124": true
+},
+"text": "Oh, I forgot, I did have to use one of those blue inhalers a while back.",
+"checked": {
+"E_124": true
+}
+},
+{
+"id": 441,
+"age": 52,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_123": true,
+"E_118": true,
+"E_214": false
+},
+"asking": "E_116",
+"change": {
+"E_53": null
+},
+"text": "hang on, where it's got me down about hurting anywhere, I never told you that. must of been read wrong",
+"checked": {
+"E_53": null
+}
+},
+{
+"id": 442,
+"age": 0,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": false,
+"E_81": false
+},
+"asking": "E_196",
+"change": {
+"E_220": true
+},
+"text": "actually it does hurt more when i take a big breath, you've got that one wrong",
+"checked": {
+"E_220": true
+}
+},
+{
+"id": 443,
+"age": 49,
+"kind": "two",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": true,
+"E_21": false,
+"E_77": false
+},
+"asking": "E_196",
+"change": {
+"E_53": false,
+"E_220": false
+},
+"text": "nah nothing hurts. not when i breathe in deep either",
+"checked": {
+"E_53": false,
+"E_220": false
+}
+},
+{
+"id": 444,
+"age": 68,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false
+},
+"asking": "E_220",
+"change": {
+"E_53": false
+},
+"text": "Sorry, I think I tapped the wrong button earlier. I'm not actually in any pain.",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 445,
+"age": 24,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false,
+"E_105": true
+},
+"asking": "E_196",
+"change": {
+"E_105": false
+},
+"text": "ive never had a heart attack or angina, take that off",
+"checked": {
+"E_105": false
+}
+},
+{
+"id": 446,
+"age": 23,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false
+},
+"asking": "E_105",
+"change": {
+"E_106": true
+},
+"text": "My heart failure, I do have that. I should have said so.",
+"checked": {
+"E_106": true
+}
+},
+{
+"id": 447,
+"age": 76,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false
+},
+"asking": "E_201",
+"change": {
+"E_53": false
+},
+"text": "im not hurting anywhere tho",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 448,
+"age": 34,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": false,
+"E_157": true,
+"E_81": false,
+"E_111": false
+},
+"asking": "E_155",
+"change": {
+"E_157": false
+},
+"text": "The pins and needles thing around my mouth and arms and legs, that hasn't happened to me.",
+"checked": {
+"E_157": false
+}
+},
+{
+"id": 449,
+"age": 48,
+"kind": "two",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false,
+"E_105": false
+},
+"asking": "E_5",
+"change": {
+"E_53": false,
+"E_151": false
+},
+"text": "no pain and nothing's swollen. u got both them wrong",
+"checked": {
+"E_53": false,
+"E_151": false
+}
+},
+{
+"id": 450,
+"age": 20,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": true
+},
+"asking": "E_77",
+"change": {
+"E_53": true,
+"E_124": false
+},
+"text": "Wait. I am in pain! And I don't have asthma, never needed an inhaler in my life.",
+"checked": {
+"E_53": true,
+"E_124": false
+}
+},
+{
+"id": 451,
+"age": 67,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false
+},
+"asking": "E_116",
+"change": {
+"E_53": true
+},
+"text": "actually yeah it does hurt, i said no before but theres pain and thats why im here",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 452,
+"age": 19,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": false,
+"E_157": true,
+"E_81": true
+},
+"asking": "E_214",
+"change": {
+"E_53": true,
+"E_157": false
+},
+"text": "Sorry, two things. I am in pain, that's why I came in. And that pins and needles business round my mouth and arms and legs, I haven't had that.",
+"checked": {
+"E_53": true,
+"E_157": false
+}
+},
+{
+"id": 453,
+"age": 61,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": true
+},
+"asking": "E_214",
+"change": {
+"E_201": false
+},
+"text": "no cough. dunno why its got me down as coughing",
+"checked": {
+"E_201": false
+}
+},
+{
+"id": 454,
+"age": 60,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_123": true,
+"E_118": false,
+"E_116": false,
+"E_106": false
+},
+"asking": "E_79",
+"change": {
+"E_124": null
+},
+"text": "hang on, the inhaler thing. i never said that",
+"checked": {
+"E_124": null
+}
+},
+{
+"id": 455,
+"age": 38,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false,
+"E_105": true,
+"E_196": false,
+"E_79": false
+},
+"asking": "E_148",
+"change": {
+"E_106": null
+},
+"text": "That heart failure answer isn't right, I don't think I ever told you that. Must've been read wrong.",
+"checked": {
+"E_106": null
+}
+},
+{
+"id": 456,
+"age": 60,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false
+},
+"asking": "E_116",
+"change": {
+"E_53": true
+},
+"text": "it hurts tho",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 457,
+"age": 0,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false,
+"E_105": true,
+"E_196": true
+},
+"asking": "E_5",
+"change": {
+"E_105": false
+},
+"text": "Just to mention, I've never had a heart attack, nor angina. Please amend that.",
+"checked": {
+"E_105": false
+}
+},
+{
+"id": 458,
+"age": 6,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": false
+},
+"asking": "E_81",
+"change": {
+"E_201": true
+},
+"text": "oh and i AM coughing, you've got that down wrong",
+"checked": {
+"E_201": true
+}
+},
+{
+"id": 459,
+"age": 71,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_123": false,
+"E_77": true
+},
+"asking": "E_118",
+"change": {
+"E_124": false,
+"E_123": true
+},
+"text": "ive never had asthma or used a puffer. its COPD i got, u have them backwards",
+"checked": {
+"E_124": false,
+"E_123": true
+}
+},
+{
+"id": 460,
+"age": 63,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true,
+"E_123": true
+},
+"asking": "E_79",
+"change": {
+"E_116": false
+},
+"text": "Cold? Nah, not had one lately.",
+"checked": {
+"E_116": false
+}
+},
+{
+"id": 461,
+"age": 53,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_123": true
+},
+"asking": "E_118",
+"change": {
+"E_124": false
+},
+"text": "no i've never had asthma or used an inhaler, not once. that's wrong",
+"checked": {
+"E_124": false
+}
+},
+{
+"id": 462,
+"age": 39,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": false,
+"E_157": true,
+"E_81": false
+},
+"asking": "E_111",
+"change": {
+"E_157": false
+},
+"text": "That tingling and numb thing in my arms, legs and round my mouth, I haven't had that at all.",
+"checked": {
+"E_157": false
+}
+},
+{
+"id": 463,
+"age": 31,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": true,
+"E_118": false
+},
+"asking": "E_123",
+"change": {
+"E_77": null
+},
+"text": "hang on I never said anything about coughing up more gunk or weird coloured stuff",
+"checked": {
+"E_77": null
+}
+},
+{
+"id": 464,
+"age": 84,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": false,
+"E_106": false,
+"E_5": false
+},
+"asking": "E_105",
+"change": {
+"E_151": false
+},
+"text": "not swollen. nowhere",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 465,
+"age": 48,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": true
+},
+"asking": "E_21",
+"change": {
+"E_220": false
+},
+"text": "Actually, taking a big breath doesn't make it hurt any worse.",
+"checked": {
+"E_220": false
+}
+},
+{
+"id": 466,
+"age": 0,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false
+},
+"asking": "E_220",
+"change": {
+"E_151": true
+},
+"text": "wait, i am puffed up in places, you've got me down as not",
+"checked": {
+"E_151": true
+}
+},
+{
+"id": 467,
+"age": 42,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false
+},
+"asking": "E_79",
+"change": {
+"E_123": true
+},
+"text": "Sorry, I should tell you I do have COPD. I think I pressed the wrong one.",
+"checked": {
+"E_123": true
+}
+},
+{
+"id": 468,
+"age": 10,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true
+},
+"asking": "E_106",
+"change": {
+"E_151": false
+},
+"text": "nah nothings swelled up on me",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 469,
+"age": 31,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": true
+},
+"asking": "E_21",
+"change": {
+"E_220": false
+},
+"text": "deep breaths dont make it worse tho",
+"checked": {
+"E_220": false
+}
+},
+{
+"id": 470,
+"age": 45,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": true
+},
+"asking": "E_77",
+"change": {
+"E_53": true,
+"E_124": false
+},
+"text": "Two mistakes there, dear: I am in pain with what I came about, and I've never had asthma or needed a puffer.",
+"checked": {
+"E_53": true,
+"E_124": false
+}
+},
+{
+"id": 471,
+"age": 38,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false
+},
+"asking": "E_105",
+"change": {
+"E_151": false
+},
+"text": "no swelling anywhere, dunno how that got ticked",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 472,
+"age": 46,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": true
+},
+"asking": "E_118",
+"change": {
+"E_77": null
+},
+"text": "hang on, I never said anything about coughing up coloured gunk",
+"checked": {
+"E_77": null
+}
+},
+{
+"id": 473,
+"age": 108,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false
+},
+"asking": "E_157",
+"change": {
+"E_220": true
+},
+"text": "Actually it does hurt more when I take a big breath in.",
+"checked": {
+"E_220": true
+}
+},
+{
+"id": 474,
+"age": 20,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": true,
+"E_196": false,
+"E_201": true
+},
+"asking": "E_77",
+"change": {
+"E_201": null
+},
+"text": "cough?? i didnt say that",
+"checked": {
+"E_201": null
+}
+},
+{
+"id": 475,
+"age": 74,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false
+},
+"asking": "E_79",
+"change": {
+"E_53": true
+},
+"text": "I am sore though, and that's why I've come in. You've got me down as not hurting.",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 476,
+"age": 109,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": false,
+"E_81": false
+},
+"asking": "E_196",
+"change": {
+"E_151": null
+},
+"text": "The puffiness thing is wrong, that's not what I told you. Think it got read wrong.",
+"checked": {
+"E_151": null
+}
+},
+{
+"id": 477,
+"age": 47,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false
+},
+"asking": "E_116",
+"change": {
+"E_53": true
+},
+"text": "yes it hurts. thats why im here",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 478,
+"age": 46,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false
+},
+"asking": "E_105",
+"change": {
+"E_106": true
+},
+"text": "Sorry, my mistake earlier. I do actually have heart failure, the doctor told me so.",
+"checked": {
+"E_106": true
+}
+},
+{
+"id": 479,
+"age": 14,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": false,
+"E_157": true
+},
+"asking": "E_81",
+"change": {
+"E_157": false
+},
+"text": "no pins and needles, take that off",
+"checked": {
+"E_157": false
+}
+},
+{
+"id": 480,
+"age": 78,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": true,
+"E_214": true
+},
+"asking": "E_124",
+"change": {
+"E_53": false
+},
+"text": "Oh wait, I'm not actually in any pain with this, please change that one.",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 481,
+"age": 43,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": true,
+"E_214": false
+},
+"asking": "E_104",
+"change": {
+"E_201": false
+},
+"text": "nah no cough, dunno how that got ticked",
+"checked": {
+"E_201": false
+}
+},
+{
+"id": 482,
+"age": 68,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_123": true,
+"E_118": true
+},
+"asking": "E_214",
+"change": {
+"E_53": true
+},
+"text": "Actually I am hurting, and it's the reason I came in today.",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 483,
+"age": 3,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": true
+},
+"asking": "E_220",
+"change": {
+"E_53": true
+},
+"text": "wait it does hurt tho. thats why im here",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 484,
+"age": 57,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false
+},
+"asking": "E_123",
+"change": {
+"E_53": true
+},
+"text": "I'm sorry, I think I told you nothing hurts, but I do have some soreness that's part of why I've come.",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 485,
+"age": 86,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false
+},
+"asking": "E_79",
+"change": {
+"E_124": true,
+"E_116": true
+},
+"text": "hang on, ive used an inhaler before. also had a cold just last week or so",
+"checked": {
+"E_124": true,
+"E_116": true
+}
+},
+{
+"id": 486,
+"age": 30,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": true,
+"E_196": true,
+"E_5": false
+},
+"asking": "E_201",
+"change": {
+"E_106": null
+},
+"text": "heart failure?? i never said that",
+"checked": {
+"E_106": null
+}
+},
+{
+"id": 487,
+"age": 36,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": true
+},
+"asking": "E_21",
+"change": {
+"E_220": null
+},
+"text": "That bit about it hurting more on a big breath, I didn't say that. You've got it wrong.",
+"checked": {
+"E_220": null
+}
+},
+{
+"id": 488,
+"age": 33,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": true
+},
+"asking": "E_79",
+"change": {
+"E_157": null
+},
+"text": "the pins and needles thing, numb arms legs n mouth... u read me wrong",
+"checked": {
+"E_157": null
+}
+},
+{
+"id": 489,
+"age": 65,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": false,
+"E_106": true
+},
+"asking": "E_201",
+"change": {
+"E_106": false
+},
+"text": "My heart is not failing. Please take that off, it's a no.",
+"checked": {
+"E_106": false
+}
+},
+{
+"id": 490,
+"age": 24,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true
+},
+"asking": "E_106",
+"change": {
+"E_151": false
+},
+"text": "im not puffy or swollen anywhere, that ones wrong",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 491,
+"age": 28,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true,
+"E_123": false
+},
+"asking": "E_79",
+"change": {
+"E_124": true,
+"E_116": false
+},
+"text": "wait no i do have asthma, use an inhaler. and i havent had a cold lately, thats wrong",
+"checked": {
+"E_124": true,
+"E_116": false
+}
+},
+{
+"id": 492,
+"age": 79,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false
+},
+"asking": "E_157",
+"change": {
+"E_53": null
+},
+"text": "I never said anything hurt. Where'd that come from?",
+"checked": {
+"E_53": null
+}
+},
+{
+"id": 493,
+"age": 75,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": false
+},
+"asking": "E_81",
+"change": {
+"E_157": true
+},
+"text": "Actually that tingling thing, arms, legs, round my mouth... yeah I have been getting that. I shouldn't have said otherwise.",
+"checked": {
+"E_157": true
+}
+},
+{
+"id": 494,
+"age": 79,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true
+},
+"asking": "E_123",
+"change": {
+"E_124": false
+},
+"text": "nah ive never had asthma or needed a puffer",
+"checked": {
+"E_124": false
+}
+},
+{
+"id": 495,
+"age": 60,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_123": true,
+"E_118": true,
+"E_214": true
+},
+"asking": "E_106",
+"change": {
+"E_124": false,
+"E_118": false
+},
+"text": "Hang on. No asthma, never used an inhaler in my life. Never had pneumonia neither.",
+"checked": {
+"E_124": false,
+"E_118": false
+}
+},
+{
+"id": 496,
+"age": 19,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true
+},
+"asking": "E_123",
+"change": {
+"E_124": true
+},
+"text": "oh I forgot, I was given a blue inhaler a few years back so that one should be a yes",
+"checked": {
+"E_124": true
+}
+},
+{
+"id": 497,
+"age": 28,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": false,
+"E_157": true
+},
+"asking": "E_81",
+"change": {
+"E_157": false
+},
+"text": "the pins and needles one is wrong. havent had any of that",
+"checked": {
+"E_157": false
+}
+},
+{
+"id": 498,
+"age": 54,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": true,
+"E_106": true,
+"E_5": true
+},
+"asking": "E_220",
+"change": {
+"E_196": false
+},
+"text": "I haven't had any operation this past month, please fix that.",
+"checked": {
+"E_196": false
+}
+},
+{
+"id": 499,
+"age": 10,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false,
+"E_79": false
+},
+"asking": "E_77",
+"change": {
+"E_53": null
+},
+"text": "u got the pain one wrong, i didnt say that",
+"checked": {
+"E_53": null
+}
+},
+{
+"id": 500,
+"age": 41,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false,
+"E_79": true,
+"E_104": true
+},
+"asking": "E_214",
+"change": {
+"E_104": null
+},
+"text": "Excuse me, the blood pressure entry isn't something I told you. I think it's been taken down incorrectly.",
+"checked": {
+"E_104": null
+}
+},
+{
+"id": 501,
+"age": 58,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_123": true,
+"E_118": false,
+"E_116": false,
+"E_106": true
+},
+"asking": "E_214",
+"change": {
+"E_124": false,
+"E_106": false
+},
+"text": "hang on, I've never had asthma or used a puffer, and my heart isn't failing either. both of those are wrong",
+"checked": {
+"E_124": false,
+"E_106": false
+}
+},
+{
+"id": 502,
+"age": 33,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false
+},
+"asking": "E_157",
+"change": {
+"E_53": false
+},
+"text": "nah nothing actually hurts",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 503,
+"age": 54,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": true
+},
+"asking": "E_106",
+"change": {
+"E_196": false
+},
+"text": "Sorry, I think there's been a mix-up. I haven't had any operation in the past month.",
+"checked": {
+"E_196": false
+}
+},
+{
+"id": 504,
+"age": 35,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true
+},
+"asking": "E_106",
+"change": {
+"E_151": false
+},
+"text": "im not swollen anywhere",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 505,
+"age": 64,
+"kind": "two",
+"record": {
+"E_53": true,
+"E_151": true
+},
+"asking": "E_196",
+"change": {
+"E_53": false,
+"E_151": false
+},
+"text": "wait no. no pain, and nothing's puffed up either",
+"checked": {
+"E_53": false,
+"E_151": false
+}
+},
+{
+"id": 506,
+"age": 20,
+"kind": "two",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": true,
+"E_21": true,
+"E_201": false
+},
+"asking": "E_196",
+"change": {
+"E_220": false,
+"E_21": false
+},
+"text": "Taking a big breath doesn't make it any worse, and I've never had a collapsed lung.",
+"checked": {
+"E_220": false,
+"E_21": false
+}
+},
+{
+"id": 507,
+"age": 56,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false
+},
+"asking": "E_201",
+"change": {
+"E_151": true
+},
+"text": "actually my ankle has blown up like a balloon, you've got me down as not puffy",
+"checked": {
+"E_151": true
+}
+},
+{
+"id": 508,
+"age": 62,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false
+},
+"asking": "E_201",
+"change": {
+"E_53": false
+},
+"text": "I'm not hurting. Don't know why it says I am.",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 509,
+"age": 18,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false
+},
+"asking": "E_201",
+"change": {
+"E_53": null
+},
+"text": "I never said I was in pain, I think that got read wrong",
+"checked": {
+"E_53": null
+}
+},
+{
+"id": 510,
+"age": 20,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": true,
+"E_118": false
+},
+"asking": "E_123",
+"change": {
+"E_77": false
+},
+"text": "oh the gunk i cough up is no different to normal, not more and not a funny colour. u got that wrong",
+"checked": {
+"E_77": false
+}
+},
+{
+"id": 511,
+"age": 58,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false
+},
+"asking": "E_79",
+"change": {
+"E_53": true
+},
+"text": "actually yeah it does hurt, thats why im here",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 512,
+"age": 14,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": false,
+"E_81": false
+},
+"asking": "E_196",
+"change": {
+"E_151": true
+},
+"text": "Hang on, I am puffy. There's definitely some swelling, I should have said so.",
+"checked": {
+"E_151": true
+}
+},
+{
+"id": 513,
+"age": 71,
+"kind": "two",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": false,
+"E_106": true
+},
+"asking": "E_201",
+"change": {
+"E_196": true,
+"E_106": false
+},
+"text": "wait i did have an operation a couple weeks back. and my hearts not failing, never been told that",
+"checked": {
+"E_196": true,
+"E_106": false
+}
+},
+{
+"id": 514,
+"age": 55,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false
+},
+"asking": "E_157",
+"change": {
+"E_53": false
+},
+"text": "Nothing hurts, honestly. Not sure how it got put down that I'm sore.",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 515,
+"age": 59,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false,
+"E_201": false
+},
+"asking": "E_81",
+"change": {
+"E_151": null
+},
+"text": "that bit about me not being swollen, i never said that. must of been read wrong",
+"checked": {
+"E_151": null
+}
+},
+{
+"id": 516,
+"age": 27,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": true
+},
+"asking": "E_79",
+"change": {
+"E_157": false
+},
+"text": "no no, no pins and needles or going numb. scrap that",
+"checked": {
+"E_157": false
+}
+},
+{
+"id": 517,
+"age": 58,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": false,
+"E_106": false,
+"E_5": false,
+"E_105": false
+},
+"asking": "E_104",
+"change": {
+"E_151": false
+},
+"text": "Sorry, I need to go back. I'm not actually swollen anywhere.",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 518,
+"age": 87,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true,
+"E_123": true,
+"E_79": false,
+"E_77": false
+},
+"asking": "E_220",
+"change": {
+"E_116": false,
+"E_79": true
+},
+"text": "didnt have no cold. an i do smoke tho",
+"checked": {
+"E_116": false,
+"E_79": true
+}
+},
+{
+"id": 519,
+"age": 20,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false,
+"E_105": false,
+"E_5": false,
+"E_196": false
+},
+"asking": "E_50",
+"change": {
+"E_151": false
+},
+"text": "nothing's swelled up",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 520,
+"age": 33,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false
+},
+"asking": "E_105",
+"change": {
+"E_151": false
+},
+"text": "I think I gave you the wrong idea earlier, dear. None of me is puffed up at all.",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 521,
+"age": 59,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": true,
+"E_106": false,
+"E_201": false,
+"E_105": true
+},
+"asking": "E_5",
+"change": {
+"E_105": false
+},
+"text": "never had any heart attack or chest pain thing, thats wrong",
+"checked": {
+"E_105": false
+}
+},
+{
+"id": 522,
+"age": 16,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false,
+"E_105": false,
+"E_5": false
+},
+"asking": "E_196",
+"change": {
+"E_151": false
+},
+"text": "Actually nothing's swollen. I must have tapped the wrong one.",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 523,
+"age": 55,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false,
+"E_79": false
+},
+"asking": "E_77",
+"change": {
+"E_53": true
+},
+"text": "no wait i am hurting, thats why im here",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 524,
+"age": 50,
+"kind": "two",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": true,
+"E_77": false
+},
+"asking": "E_196",
+"change": {
+"E_151": true,
+"E_220": false
+},
+"text": "my ankle's puffed up actually. and breathing in deep dont make it hurt any worse",
+"checked": {
+"E_151": true,
+"E_220": false
+}
+},
+{
+"id": 525,
+"age": 47,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": true,
+"E_79": false,
+"E_104": false
+},
+"asking": "E_201",
+"change": {
+"E_157": false
+},
+"text": "The tingling and numb business isn't me. Please take that off.",
+"checked": {
+"E_157": false
+}
+},
+{
+"id": 526,
+"age": 74,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_123": false
+},
+"asking": "E_77",
+"change": {
+"E_124": false
+},
+"text": "ive never used an inhaler in my life and i dont have asthma",
+"checked": {
+"E_124": false
+}
+},
+{
+"id": 527,
+"age": 25,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true
+},
+"asking": "E_106",
+"change": {
+"E_151": false
+},
+"text": "there's no swelling",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 528,
+"age": 102,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false,
+"E_79": true
+},
+"asking": "E_104",
+"change": {
+"E_123": true
+},
+"text": "Sorry, I should clarify that I have in fact been diagnosed with COPD.",
+"checked": {
+"E_123": true
+}
+},
+{
+"id": 529,
+"age": 56,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false
+},
+"asking": "E_116",
+"change": {
+"E_53": true
+},
+"text": "hang on. something does hurt. its the reason i came",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 530,
+"age": 21,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": true,
+"E_196": true,
+"E_5": true
+},
+"asking": "E_220",
+"change": {
+"E_196": false
+},
+"text": "that operation wasnt in the last month, it was way longer ago than that",
+"checked": {
+"E_196": false
+}
+},
+{
+"id": 531,
+"age": 67,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": true,
+"E_77": true,
+"E_21": true
+},
+"asking": "E_201",
+"change": {
+"E_21": null
+},
+"text": "wait no ive never had a collapsed lung, dont know where that came from",
+"checked": {
+"E_21": false
+}
+},
+{
+"id": 532,
+"age": 32,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": true,
+"E_79": true
+},
+"asking": "E_81",
+"change": {
+"E_157": null
+},
+"text": "That tingling thing isn't right, I never said I had pins and needles or numbness anywhere.",
+"checked": {
+"E_157": null
+}
+},
+{
+"id": 533,
+"age": 60,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": false
+},
+"asking": "E_201",
+"change": {
+"E_220": true
+},
+"text": "actually it does hurt more when i take a big breath",
+"checked": {
+"E_220": true
+}
+},
+{
+"id": 534,
+"age": 39,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": true,
+"E_196": false
+},
+"asking": "E_201",
+"change": {
+"E_151": false
+},
+"text": "nah nothing's puffed up on me",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 535,
+"age": 49,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false
+},
+"asking": "E_220",
+"change": {
+"E_53": false
+},
+"text": "Sorry, I should clarify that I'm not actually in any pain.",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 536,
+"age": 83,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false,
+"E_79": false,
+"E_77": false
+},
+"asking": "E_151",
+"change": {
+"E_53": true
+},
+"text": "hang on i AM hurting, you've got me down as pain free",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 537,
+"age": 51,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_123": true,
+"E_118": true,
+"E_214": true
+},
+"asking": "E_106",
+"change": {
+"E_123": false,
+"E_118": false
+},
+"text": "I don't have COPD. And I've never had pneumonia either, not once.",
+"checked": {
+"E_123": false,
+"E_118": false
+}
+},
+{
+"id": 538,
+"age": 47,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": true,
+"E_79": false
+},
+"asking": "E_104",
+"change": {
+"E_157": false
+},
+"text": "no numbness. no tingling. take that off",
+"checked": {
+"E_157": false
+}
+},
+{
+"id": 539,
+"age": 63,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": true
+},
+"asking": "E_220",
+"change": {
+"E_53": true
+},
+"text": "um yeah it does hurt, dunno why it says it dont",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 540,
+"age": 28,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": true
+},
+"asking": "E_77",
+"change": {
+"E_53": true,
+"E_124": false
+},
+"text": "you got it backwards luv, im sore alright, but no asthma and never used a puffer in me life",
+"checked": {
+"E_53": true,
+"E_124": false
+}
+},
+{
+"id": 541,
+"age": 93,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false
+},
+"asking": "E_157",
+"change": {
+"E_53": false
+},
+"text": "no no, i'm not hurting anywhere. dunno how that got ticked",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 542,
+"age": 34,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": true,
+"E_21": false,
+"E_77": true,
+"E_201": false
+},
+"asking": "E_118",
+"change": {
+"E_201": true
+},
+"text": "Actually I have been coughing, so that one's wrong.",
+"checked": {
+"E_201": true
+}
+},
+{
+"id": 543,
+"age": 20,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": true
+},
+"asking": "E_21",
+"change": {
+"E_151": null
+},
+"text": "i never said that about the swelling. thats been read wrong",
+"checked": {
+"E_151": null
+}
+},
+{
+"id": 544,
+"age": 61,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false
+},
+"asking": "E_157",
+"change": {
+"E_53": false
+},
+"text": "Sorry, I think there's a mix-up: I'm not actually in any pain, so please don't put me down as having some.",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 545,
+"age": 49,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false
+},
+"asking": "E_116",
+"change": {
+"E_53": true
+},
+"text": "um im actually hurting, u put that im not",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 546,
+"age": 78,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false
+},
+"asking": "E_220",
+"change": {
+"E_151": true
+},
+"text": "puffed up? yeah I am. you've got me down as not",
+"checked": {
+"E_151": true
+}
+},
+{
+"id": 547,
+"age": 26,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": false
+},
+"asking": "E_105",
+"change": {
+"E_151": false
+},
+"text": "No swelling. Take that off.",
+"checked": {
+"E_151": false
+}
+},
+{
+"id": 548,
+"age": 53,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false
+},
+"asking": "E_116",
+"change": {
+"E_53": true
+},
+"text": "Pardon me, but I must amend an earlier reply. I am indeed experiencing pain connected with today's visit.",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 549,
+"age": 49,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false
+},
+"asking": "E_157",
+"change": {
+"E_220": true
+},
+"text": "it DOES hurt more when i take a big breath tho",
+"checked": {
+"E_220": true
+}
+},
+{
+"id": 550,
+"age": 35,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false,
+"E_79": true,
+"E_104": false
+},
+"asking": "E_220",
+"change": {
+"E_79": false
+},
+"text": "I don't smoke. Never touch cigarettes, love, so whoever put that down has it wrong.",
+"checked": {
+"E_79": false
+}
+},
+{
+"id": 551,
+"age": 49,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true,
+"E_123": false,
+"E_79": true,
+"E_77": false
+},
+"asking": "E_220",
+"change": {
+"E_116": false,
+"E_77": true
+},
+"text": "nah i havent had no cold. but the stuff im coughing up is green n theres loads more of it than normal",
+"checked": {
+"E_116": false,
+"E_77": true
+}
+},
+{
+"id": 552,
+"age": 28,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_106": true,
+"E_196": true,
+"E_5": true
+},
+"asking": "E_220",
+"change": {
+"E_196": false
+},
+"text": "Hang on, I haven't had any operation in the past month.",
+"checked": {
+"E_196": false
+}
+},
+{
+"id": 553,
+"age": 50,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true,
+"E_123": false,
+"E_79": false
+},
+"asking": "E_77",
+"change": {
+"E_124": true,
+"E_116": false
+},
+"text": "Actually I do use an inhaler, have done for asthma. And there was no cold recently, that's wrong.",
+"checked": {
+"E_124": true,
+"E_116": false
+}
+},
+{
+"id": 554,
+"age": 55,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": false
+},
+"asking": "E_106",
+"change": {
+"E_196": true
+},
+"text": "i had an op like 2 weeks ago tho",
+"checked": {
+"E_196": true
+}
+},
+{
+"id": 555,
+"age": 50,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false
+},
+"asking": "E_157",
+"change": {
+"E_53": false
+},
+"text": "Sorry, I think there's been a mix-up. Nothing actually hurts, I'm not in any pain with what I came about.",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 556,
+"age": 72,
+"kind": "two",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true,
+"E_123": false
+},
+"asking": "E_79",
+"change": {
+"E_53": true,
+"E_116": false
+},
+"text": "no cold!! and yes it does hurt, the thing im here about is painful",
+"checked": {
+"E_116": false,
+"E_53": true
+}
+},
+{
+"id": 557,
+"age": 2,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false
+},
+"asking": "E_123",
+"change": {
+"E_53": null
+},
+"text": "That bit about me not being in pain, I never said that.",
+"checked": {
+"E_53": null
+}
+},
+{
+"id": 558,
+"age": 18,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": true,
+"E_123": false
+},
+"asking": "E_79",
+"change": {
+"E_124": true
+},
+"text": "wait, ive had a blue puffer before for my breathing",
+"checked": {
+"E_124": true
+}
+},
+{
+"id": 559,
+"age": 27,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false,
+"E_79": false
+},
+"asking": "E_77",
+"change": {
+"E_53": true
+},
+"text": "Well I am sore actually, that's partly why I've come in.",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 560,
+"age": 3,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false
+},
+"asking": "E_157",
+"change": {
+"E_151": true
+},
+"text": "my ankles are all puffed up, you've got me down as nothing swollen",
+"checked": {
+"E_151": true
+}
+},
+{
+"id": 561,
+"age": 20,
+"kind": "drop",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": true,
+"E_79": true,
+"E_81": false
+},
+"asking": "E_77",
+"change": {
+"E_157": null
+},
+"text": "wait no, i never said anything about tingling or going numb. thats wrong",
+"checked": {
+"E_157": null
+}
+},
+{
+"id": 562,
+"age": 7,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": false,
+"E_157": true
+},
+"asking": "E_81",
+"change": {
+"E_157": null
+},
+"text": "Sorry, I think the pins and needles one got taken down wrong. That's not what I told you.",
+"checked": {
+"E_157": null
+}
+},
+{
+"id": 563,
+"age": 45,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true
+},
+"asking": "E_77",
+"change": {
+"E_53": true
+},
+"text": "Actually I am hurting, and it's why I came in. You've got me down as pain free.",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 564,
+"age": 47,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": true,
+"E_77": true
+},
+"asking": "E_118",
+"change": {
+"E_77": false
+},
+"text": "nah the stuff i cough up is same as always, nothing extra. fix that",
+"checked": {
+"E_77": false
+}
+},
+{
+"id": 565,
+"age": 11,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false
+},
+"asking": "E_220",
+"change": {
+"E_53": false
+},
+"text": "Hang on, nothing actually hurts. Please change what you put for pain.",
+"checked": {
+"E_53": false
+}
+},
+{
+"id": 566,
+"age": 36,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false,
+"E_220": false,
+"E_157": true
+},
+"asking": "E_79",
+"change": {
+"E_157": false
+},
+"text": "I don't have any numbness or tingling, not in my arms, legs or mouth. You've marked that I do.",
+"checked": {
+"E_157": false
+}
+},
+{
+"id": 567,
+"age": 76,
+"kind": "drop",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false,
+"E_79": false,
+"E_77": false
+},
+"asking": "E_151",
+"change": {
+"E_124": null
+},
+"text": "who said that about asthma and inhalers? i didnt answer it like that",
+"checked": {
+"E_124": null
+}
+},
+{
+"id": 568,
+"age": 31,
+"kind": "flip",
+"record": {
+"E_53": false,
+"E_124": false,
+"E_116": false,
+"E_123": false
+},
+"asking": "E_79",
+"change": {
+"E_124": true
+},
+"text": "ive used a blue puffer before, you put that i never did",
+"checked": {
+"E_124": true
+}
+},
+{
+"id": 569,
+"age": 81,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": true,
+"E_196": false,
+"E_106": true,
+"E_201": true
+},
+"asking": "E_77",
+"change": {
+"E_201": false
+},
+"text": "no cough. dont know why its down that i got one",
+"checked": {
+"E_201": false
+}
+},
+{
+"id": 570,
+"age": 28,
+"kind": "flip",
+"record": {
+"E_53": true,
+"E_151": false
+},
+"asking": "E_220",
+"change": {
+"E_53": false
+},
+"text": "Oh dear, I'm not in any pain at all, love. I must have pressed the wrong button earlier.",
+"checked": {
+"E_53": false
+}
+}
+]

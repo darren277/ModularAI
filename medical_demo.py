@@ -80,7 +80,8 @@ def interview(patient, show=False):
                                  == (q, q in patient["yes"], roundabout)]))
     misread = sum((a["read_as"] == "yes") != (a["question"] in patient["yes"]) for a in result["answers"])
     return dict(id=patient["id"], condition=patient["condition"], found=result["likely"][0]["condition"],
-                probability=result["likely"][0]["probability"], misread=misread, again=again, seconds=asks)
+                probability=result["likely"][0]["probability"], misread=misread, again=again, seconds=asks,
+                changed=len(result["interview"].get("fixed", [])))
 
 
 def main():
@@ -97,7 +98,8 @@ def main():
         times = sorted(t for r in rows for t in r["seconds"])
         print(f"Right: {sum(r['found'] == r['condition'] for r in rows)} of {count}. "
               f"Dangerous conditions missed: {sum(r['found'] != r['condition'] for r in risky)} of {len(risky)}.")
-        print(f"Replies misread: {sum(r['misread'] for r in rows)} of {count * PROFILE['ask']}. Asked again: {sum(r['again'] for r in rows)}.")
+        print(f"Replies misread: {sum(r['misread'] for r in rows)} of {count * PROFILE['ask']}. Asked again: {sum(r['again'] for r in rows)}. "
+              f"Taken for corrections: {sum(r['changed'] for r in rows)}.")
         print(f"Seconds per turn with 4 interviews at once: typically {times[len(times) // 2]:.1f}, slowest {times[-1]:.1f}.")
         for (condition, found), n in Counter((r["condition"], r["found"]) for r in rows if r["found"] != r["condition"]).items():
             print(f"  {n} x {condition} taken for {found}")
