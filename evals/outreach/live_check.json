@@ -1,0 +1,23 @@
+{
+ "workspace": "outreach-ae49a5b4-136c-4004-91eb-67037bf284e6",
+ "people": 40,
+ "past_calls": 6400,
+ "seconds": 11.1,
+ "largest_gap_from_script": 1.6653345369377348e-16,
+ "largest_gap_from_trace": 1.1102230246251565e-16,
+ "same_choice": 40,
+ "called": 13,
+ "example": {
+  "chance": 0.669,
+  "starting_chance": 0.111,
+  "choice": "call this person",
+  "reasons": {
+   "consumer confidence above -40": 2.99,
+   "summer call": 2.8,
+   "employment falling": 2.11,
+   "interest rate below 2%": 1.31,
+   "not: reached by mobile": 0.8,
+   "not: bought in an earlier campaign": 0.81
+  }
+ }
+}
