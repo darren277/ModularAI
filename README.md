@@ -1060,8 +1060,15 @@ expected to leave the least uncertainty. A reply read as 10% to 90% yes is asked
 again once. The patient can also say "not sure", "you misread that", "stop" or
 "start over".
 
-Only the complaint and age are taken from the first message. Other symptoms
-mentioned there are not used. Findings are treated as independent once the
+The first message can also answer up to 4 of the questions. The embedding model
+shortlists the closest questions and Qwen reads the message against each one. Only
+answers it is at least 90% sure of count. They are listed as picked_up and shown to
+the patient, and "you misread that" straight away drops them all. Anything missed can
+still be asked. A question with a needs list is considered only if the message has one
+of those words. Without the embedding model, only the complaint and age are used.
+python evals/medical/read_openings.py scores this on messages written by Claude.
+
+Findings are treated as independent once the
 condition is known, so the percentages run too confident. The profile's note is
 shown at the start and with the result.
 

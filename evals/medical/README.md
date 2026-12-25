@@ -83,3 +83,17 @@ by Fansi Tchango, Goel, Wen, Martel and Ghosn, which its authors
 [release under CC-BY](https://github.com/mila-iqia/ddxplus). It keeps 8 conditions, 32 questions,
 age and sex. To rebuild it, download the evidence, validation and test files and run
 `python make_patients.py FOLDER`.
+
+## Picking up symptoms from the first message
+
+~~~sh
+python make_openings.py --command "claude -p"           # writes openings.json, 24 model calls
+python make_openings.py --command "claude -p" --fresh   # 80 more in openings_new.json, 16 calls
+python read_openings.py                                 # scores the fresh ones, needs the full stack
+~~~
+
+The model writes first messages that give an age, breathlessness and up to 4 other facts,
+then a second request marks what each message settles. Of the first 120, 40 set how
+symptoms are read and 80 were then used to fix how casual wording is understood, so only
+the fresh 80 are a clean score. The messages are written by a model, so real patients may
+be harder to read.

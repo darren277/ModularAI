@@ -20,6 +20,12 @@ from uuid import uuid4
 WORKSPACE, LANGUAGE = (f"http://127.0.0.1:{p}" for p in (18080, 18082))
 DATA, REPLIES = (json.loads((Path(__file__).parent / "evals" / "medical" / n).read_text(encoding="utf-8"))
                  for n in ("patients.json", "replies_new.json"))
+PAIN = """pain pains painful hurt hurts hurting ache aches aching achy sore soreness stabbing sharp cramp cramps
+tender burning""".split()
+# Qwen takes trouble breathing for pain, so these two questions need words of their own in the first message.
+NEEDS = {"E_53": PAIN, "E_220": ["breathe in", "breathing in", "breath in", "breaths in", "deep breath", "deep breaths",
+                                 "big breath", "big breaths", "inhale", "inhaling", "inhales", "breathe deep",
+                                 "breathe deeply", "breathing deeply"]}
 PROFILE = dict(
     complaint="shortness of breath",
     terms=["short of breath", "shortness of breath", "breathless", "breathlessness", "out of breath", "can't breathe",
@@ -27,7 +33,7 @@ PROFILE = dict(
            "can't catch my breath"],
     conditions={c: dict(odds=p, dangerous=c in DATA["dangerous"]) for c, p in DATA["odds"].items()},
     at_least=dict(years=50, rates=DATA["aged_50_or_over"]),
-    questions={q: dict(text=text, rates=DATA["rates"][q]) for q, text in DATA["questions"].items()}, ask=8,
+    questions={q: dict(text=text, rates=DATA["rates"][q], **({"needs": NEEDS[q]} if q in NEEDS else {})) for q, text in DATA["questions"].items()}, ask=8,
     note="This is a research demo built on synthetic patients, not medical advice. "
          "If someone really is struggling to breathe, call emergency services now.")
 ws = "medical-" + str(uuid4())
@@ -37,6 +43,16 @@ def call(base, path, body=None):
     data = None if body is None else json.dumps(body).encode()
     with urlopen(Request(base + path, data, {"Content-Type": "application/json"}), timeout=180) as r:
         return json.load(r)
+
+
+def load():
+    call(WORKSPACE, "/items", dict(id=str(uuid4()), workspace_id=ws, type="constraint.v1", source="medical-demo",
+                                   data=dict(content=dict(interview_profile=PROFILE))))
+    deadline = monotonic() + 45
+    while not call(WORKSPACE, f"/workspaces/{ws}/interview-profiles"):
+        if monotonic() > deadline:
+            raise SystemExit("Timed out. Is the full stack running?")
+        sleep(.25)
 
 
 def interview(patient, show=False):
@@ -71,13 +87,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--patients", type=int, default=1)
     count = parser.parse_args().patients
-    call(WORKSPACE, "/items", dict(id=str(uuid4()), workspace_id=ws, type="constraint.v1", source="medical-demo",
-                                   data=dict(content=dict(interview_profile=PROFILE))))
-    deadline = monotonic() + 45
-    while not call(WORKSPACE, f"/workspaces/{ws}/interview-profiles"):
-        if monotonic() > deadline:
-            raise SystemExit("Timed out. Is the full stack running?")
-        sleep(.25)
+    load()
     with ThreadPoolExecutor(4) as pool:
         rows = list(pool.map(lambda p: interview(p, count == 1), DATA["patients"][:count]))
     if count == 1:

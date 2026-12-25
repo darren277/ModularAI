@@ -23,6 +23,8 @@ class Age(BaseModel, extra="forbid"):
 class Question(BaseModel, extra="forbid"):
     text: str = Field(min_length=1, max_length=300)
     rates: dict[Label, Rate]
+    # An answer is only picked up from the first message if it has one of these words.
+    needs: list[Label] | None = Field(default=None, min_length=1, max_length=32)
 
 
 class InterviewProfile(BaseModel, extra="forbid"):
