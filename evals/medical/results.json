@@ -1,0 +1,8124 @@
+{
+ "label": "Claude Sonnet",
+ "workspace": "patients-c5f1c826-31f5-4dfb-b957-8cf168f62143",
+ "estimated": {
+  "aged_50_or_over": {
+   "Pulmonary embolism": 0.65,
+   "Pneumonia": 0.6,
+   "Acute pulmonary edema": 0.85,
+   "Heart attack": 0.85,
+   "Asthma attack": 0.25,
+   "COPD flare-up": 0.88,
+   "Spontaneous pneumothorax": 0.2,
+   "Panic attack": 0.15
+  },
+  "rates": {
+   "E_53": {
+    "Pulmonary embolism": 0.75,
+    "Pneumonia": 0.75,
+    "Acute pulmonary edema": 0.3,
+    "Heart attack": 0.9,
+    "Asthma attack": 0.3,
+    "COPD flare-up": 0.3,
+    "Spontaneous pneumothorax": 0.85,
+    "Panic attack": 0.65
+   },
+   "E_220": {
+    "Pulmonary embolism": 0.6,
+    "Pneumonia": 0.55,
+    "Acute pulmonary edema": 0.08,
+    "Heart attack": 0.12,
+    "Asthma attack": 0.08,
+    "COPD flare-up": 0.1,
+    "Spontaneous pneumothorax": 0.75,
+    "Panic attack": 0.2
+   },
+   "E_151": {
+    "Pulmonary embolism": 0.35,
+    "Pneumonia": 0.06,
+    "Acute pulmonary edema": 0.6,
+    "Heart attack": 0.15,
+    "Asthma attack": 0.03,
+    "COPD flare-up": 0.25,
+    "Spontaneous pneumothorax": 0.02,
+    "Panic attack": 0.02
+   },
+   "E_196": {
+    "Pulmonary embolism": 0.18,
+    "Pneumonia": 0.04,
+    "Acute pulmonary edema": 0.04,
+    "Heart attack": 0.03,
+    "Asthma attack": 0.02,
+    "COPD flare-up": 0.02,
+    "Spontaneous pneumothorax": 0.03,
+    "Panic attack": 0.02
+   },
+   "E_106": {
+    "Pulmonary embolism": 0.1,
+    "Pneumonia": 0.12,
+    "Acute pulmonary edema": 0.55,
+    "Heart attack": 0.2,
+    "Asthma attack": 0.04,
+    "COPD flare-up": 0.18,
+    "Spontaneous pneumothorax": 0.02,
+    "Panic attack": 0.02
+   },
+   "E_214": {
+    "Pulmonary embolism": 0.1,
+    "Pneumonia": 0.3,
+    "Acute pulmonary edema": 0.35,
+    "Heart attack": 0.08,
+    "Asthma attack": 0.9,
+    "COPD flare-up": 0.75,
+    "Spontaneous pneumothorax": 0.05,
+    "Panic attack": 0.1
+   },
+   "E_201": {
+    "Pulmonary embolism": 0.35,
+    "Pneumonia": 0.9,
+    "Acute pulmonary edema": 0.5,
+    "Heart attack": 0.15,
+    "Asthma attack": 0.75,
+    "COPD flare-up": 0.88,
+    "Spontaneous pneumothorax": 0.3,
+    "Panic attack": 0.1
+   },
+   "E_77": {
+    "Pulmonary embolism": 0.08,
+    "Pneumonia": 0.7,
+    "Acute pulmonary edema": 0.25,
+    "Heart attack": 0.04,
+    "Asthma attack": 0.3,
+    "COPD flare-up": 0.7,
+    "Spontaneous pneumothorax": 0.03,
+    "Panic attack": 0.03
+   },
+   "E_21": {
+    "Pulmonary embolism": 0.02,
+    "Pneumonia": 0.02,
+    "Acute pulmonary edema": 0.01,
+    "Heart attack": 0.01,
+    "Asthma attack": 0.02,
+    "COPD flare-up": 0.04,
+    "Spontaneous pneumothorax": 0.3,
+    "Panic attack": 0.02
+   },
+   "E_123": {
+    "Pulmonary embolism": 0.1,
+    "Pneumonia": 0.18,
+    "Acute pulmonary edema": 0.2,
+    "Heart attack": 0.12,
+    "Asthma attack": 0.08,
+    "COPD flare-up": 0.95,
+    "Spontaneous pneumothorax": 0.12,
+    "Panic attack": 0.04
+   },
+   "E_5": {
+    "Pulmonary embolism": 0.07,
+    "Pneumonia": 0.15,
+    "Acute pulmonary edema": 0.5,
+    "Heart attack": 0.12,
+    "Asthma attack": 0.05,
+    "COPD flare-up": 0.15,
+    "Spontaneous pneumothorax": 0.03,
+    "Panic attack": 0.03
+   },
+   "E_105": {
+    "Pulmonary embolism": 0.12,
+    "Pneumonia": 0.15,
+    "Acute pulmonary edema": 0.45,
+    "Heart attack": 0.55,
+    "Asthma attack": 0.07,
+    "COPD flare-up": 0.2,
+    "Spontaneous pneumothorax": 0.04,
+    "Panic attack": 0.06
+   },
+   "E_79": {
+    "Pulmonary embolism": 0.22,
+    "Pneumonia": 0.28,
+    "Acute pulmonary edema": 0.25,
+    "Heart attack": 0.4,
+    "Asthma attack": 0.22,
+    "COPD flare-up": 0.55,
+    "Spontaneous pneumothorax": 0.5,
+    "Panic attack": 0.28
+   },
+   "E_118": {
+    "Pulmonary embolism": 0.15,
+    "Pneumonia": 0.3,
+    "Acute pulmonary edema": 0.25,
+    "Heart attack": 0.15,
+    "Asthma attack": 0.3,
+    "COPD flare-up": 0.55,
+    "Spontaneous pneumothorax": 0.15,
+    "Panic attack": 0.12
+   },
+   "E_104": {
+    "Pulmonary embolism": 0.4,
+    "Pneumonia": 0.4,
+    "Acute pulmonary edema": 0.75,
+    "Heart attack": 0.68,
+    "Asthma attack": 0.22,
+    "COPD flare-up": 0.5,
+    "Spontaneous pneumothorax": 0.12,
+    "Panic attack": 0.2
+   },
+   "E_116": {
+    "Pulmonary embolism": 0.1,
+    "Pneumonia": 0.55,
+    "Acute pulmonary edema": 0.15,
+    "Heart attack": 0.08,
+    "Asthma attack": 0.5,
+    "COPD flare-up": 0.55,
+    "Spontaneous pneumothorax": 0.08,
+    "Panic attack": 0.08
+   },
+   "E_124": {
+    "Pulmonary embolism": 0.1,
+    "Pneumonia": 0.22,
+    "Acute pulmonary edema": 0.15,
+    "Heart attack": 0.08,
+    "Asthma attack": 0.95,
+    "COPD flare-up": 0.7,
+    "Spontaneous pneumothorax": 0.1,
+    "Panic attack": 0.15
+   },
+   "E_157": {
+    "Pulmonary embolism": 0.05,
+    "Pneumonia": 0.03,
+    "Acute pulmonary edema": 0.03,
+    "Heart attack": 0.05,
+    "Asthma attack": 0.04,
+    "COPD flare-up": 0.03,
+    "Spontaneous pneumothorax": 0.02,
+    "Panic attack": 0.55
+   },
+   "E_81": {
+    "Pulmonary embolism": 0.1,
+    "Pneumonia": 0.08,
+    "Acute pulmonary edema": 0.08,
+    "Heart attack": 0.1,
+    "Asthma attack": 0.15,
+    "COPD flare-up": 0.15,
+    "Spontaneous pneumothorax": 0.06,
+    "Panic attack": 0.65
+   },
+   "E_111": {
+    "Pulmonary embolism": 0.25,
+    "Pneumonia": 0.12,
+    "Acute pulmonary edema": 0.35,
+    "Heart attack": 0.4,
+    "Asthma attack": 0.3,
+    "COPD flare-up": 0.18,
+    "Spontaneous pneumothorax": 0.18,
+    "Panic attack": 0.7
+   },
+   "E_218": {
+    "Pulmonary embolism": 0.35,
+    "Pneumonia": 0.2,
+    "Acute pulmonary edema": 0.55,
+    "Heart attack": 0.55,
+    "Asthma attack": 0.4,
+    "COPD flare-up": 0.55,
+    "Spontaneous pneumothorax": 0.2,
+    "Panic attack": 0.08
+   },
+   "E_67": {
+    "Pulmonary embolism": 0.15,
+    "Pneumonia": 0.15,
+    "Acute pulmonary edema": 0.7,
+    "Heart attack": 0.2,
+    "Asthma attack": 0.65,
+    "COPD flare-up": 0.45,
+    "Spontaneous pneumothorax": 0.05,
+    "Panic attack": 0.2
+   },
+   "E_217": {
+    "Pulmonary embolism": 0.15,
+    "Pneumonia": 0.2,
+    "Acute pulmonary edema": 0.85,
+    "Heart attack": 0.2,
+    "Asthma attack": 0.35,
+    "COPD flare-up": 0.4,
+    "Spontaneous pneumothorax": 0.08,
+    "Panic attack": 0.08
+   },
+   "E_91": {
+    "Pulmonary embolism": 0.18,
+    "Pneumonia": 0.8,
+    "Acute pulmonary edema": 0.08,
+    "Heart attack": 0.05,
+    "Asthma attack": 0.15,
+    "COPD flare-up": 0.25,
+    "Spontaneous pneumothorax": 0.03,
+    "Panic attack": 0.03
+   },
+   "E_94": {
+    "Pulmonary embolism": 0.15,
+    "Pneumonia": 0.7,
+    "Acute pulmonary edema": 0.1,
+    "Heart attack": 0.1,
+    "Asthma attack": 0.1,
+    "COPD flare-up": 0.2,
+    "Spontaneous pneumothorax": 0.03,
+    "Panic attack": 0.2
+   },
+   "E_34": {
+    "Pulmonary embolism": 0.18,
+    "Pneumonia": 0.1,
+    "Acute pulmonary edema": 0.06,
+    "Heart attack": 0.06,
+    "Asthma attack": 0.03,
+    "COPD flare-up": 0.1,
+    "Spontaneous pneumothorax": 0.03,
+    "Panic attack": 0.02
+   },
+   "E_109": {
+    "Pulmonary embolism": 0.3,
+    "Pneumonia": 0.05,
+    "Acute pulmonary edema": 0.08,
+    "Heart attack": 0.07,
+    "Asthma attack": 0.03,
+    "COPD flare-up": 0.06,
+    "Spontaneous pneumothorax": 0.03,
+    "Panic attack": 0.02
+   },
+   "E_110": {
+    "Pulmonary embolism": 0.28,
+    "Pneumonia": 0.12,
+    "Acute pulmonary edema": 0.1,
+    "Heart attack": 0.05,
+    "Asthma attack": 0.03,
+    "COPD flare-up": 0.07,
+    "Spontaneous pneumothorax": 0.02,
+    "Panic attack": 0.03
+   },
+   "E_45": {
+    "Pulmonary embolism": 0.15,
+    "Pneumonia": 0.15,
+    "Acute pulmonary edema": 0.1,
+    "Heart attack": 0.03,
+    "Asthma attack": 0.02,
+    "COPD flare-up": 0.06,
+    "Spontaneous pneumothorax": 0.03,
+    "Panic attack": 0.01
+   },
+   "E_155": {
+    "Pulmonary embolism": 0.55,
+    "Pneumonia": 0.3,
+    "Acute pulmonary edema": 0.5,
+    "Heart attack": 0.45,
+    "Asthma attack": 0.35,
+    "COPD flare-up": 0.25,
+    "Spontaneous pneumothorax": 0.3,
+    "Panic attack": 0.85
+   },
+   "E_50": {
+    "Pulmonary embolism": 0.3,
+    "Pneumonia": 0.5,
+    "Acute pulmonary edema": 0.45,
+    "Heart attack": 0.65,
+    "Asthma attack": 0.25,
+    "COPD flare-up": 0.2,
+    "Spontaneous pneumothorax": 0.2,
+    "Panic attack": 0.6
+   },
+   "E_148": {
+    "Pulmonary embolism": 0.2,
+    "Pneumonia": 0.3,
+    "Acute pulmonary edema": 0.25,
+    "Heart attack": 0.5,
+    "Asthma attack": 0.1,
+    "COPD flare-up": 0.1,
+    "Spontaneous pneumothorax": 0.12,
+    "Panic attack": 0.5
+   }
+  }
+ },
+ "results": {
+  "ModularAI, DDXPlus rates": [
+   {
+    "id": 1,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": false,
+     "E_105": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9611,
+      "next_question": "E_105"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9909,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.963,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9882,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9987,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9083,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9708,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.997,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2502,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.5278,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9979,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9997,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": false,
+     "E_105": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9611,
+      "next_question": "E_105"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9909,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "condition": "Spontaneous pneumothorax",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": true,
+     "E_21": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.5273,
+      "next_question": "E_21"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.9983,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": false,
+     "E_105": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9611,
+      "next_question": "E_105"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9909,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2502,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.5278,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9979,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9997,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_123": false,
+     "E_77": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9971,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9994,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_123": false,
+     "E_77": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9971,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9994,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "condition": "Panic attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "condition": "Acute pulmonary edema",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": true,
+     "E_196": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.9964,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.9991,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "condition": "Pneumonia",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.963,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9882,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9987,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.963,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9882,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9987,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_123": false,
+     "E_77": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9971,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9994,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "condition": "Acute pulmonary edema",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": true,
+     "E_196": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.9964,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.9991,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": false,
+     "E_105": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9611,
+      "next_question": "E_105"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9909,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "condition": "Pneumonia",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2502,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4058,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.572,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.723,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.963,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9882,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9987,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2502,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.5278,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9979,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9997,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9083,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9708,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.997,
+      "next_question": null
+     }
+    ]
+   }
+  ],
+  "ModularAI, Claude Sonnet's rates": [
+   {
+    "id": 1,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "condition": "Heart attack",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2447,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.4685,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_123": true,
+     "E_124": false,
+     "E_77": false,
+     "E_201": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2263,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.6842,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.4466,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2676,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.435,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2447,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_123": false,
+     "E_124": false,
+     "E_217": false,
+     "E_91": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2263,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2678,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.3231,
+      "next_question": "E_217"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3758,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4287,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2447,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "condition": "Spontaneous pneumothorax",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.4685,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "condition": "Heart attack",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2447,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.4685,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_123": false,
+     "E_124": false,
+     "E_217": false,
+     "E_91": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2263,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2678,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.3231,
+      "next_question": "E_217"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3758,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4287,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_123": false,
+     "E_124": true,
+     "E_214": true,
+     "E_151": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2263,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2678,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.5242,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7963,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.8458,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_123": false,
+     "E_124": true,
+     "E_214": true,
+     "E_151": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2263,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2678,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.5242,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7963,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.8458,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "condition": "Panic attack",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2447,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "condition": "Acute pulmonary edema",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2447,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "condition": "Pneumonia",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": true,
+     "E_77": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Pneumonia",
+      "probability": 0.5437,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Pneumonia",
+      "probability": 0.8504,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_123": true,
+     "E_124": false,
+     "E_77": false,
+     "E_201": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2263,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.6842,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.4466,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2676,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.435,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_123": true,
+     "E_124": false,
+     "E_77": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2263,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.6842,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.4466,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.7309,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.875,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_123": false,
+     "E_124": true,
+     "E_214": true,
+     "E_151": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2263,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2678,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.5242,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7963,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.8458,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "condition": "Heart attack",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2447,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "condition": "Heart attack",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2447,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "condition": "Acute pulmonary edema",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2447,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.4685,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "condition": "Pneumonia",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": true,
+     "E_77": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Pneumonia",
+      "probability": 0.5437,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Pneumonia",
+      "probability": 0.8504,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "condition": "Heart attack",
+    "answers": {
+     "E_123": false,
+     "E_124": false,
+     "E_217": false,
+     "E_91": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2263,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2678,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.3231,
+      "next_question": "E_217"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3758,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4287,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_123": true,
+     "E_124": false,
+     "E_77": false,
+     "E_201": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2263,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.6842,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.4466,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2676,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.435,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7788,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9656,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9764,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_123": false,
+     "E_124": false,
+     "E_217": false,
+     "E_91": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2263,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2678,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.3231,
+      "next_question": "E_217"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3758,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4287,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_124": false,
+     "E_157": false,
+     "E_91": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3831,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2611,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.2739,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.2816,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.2447,
+      "next_question": null
+     }
+    ]
+   }
+  ],
+  "Claude Sonnet, own knowledge": [
+   {
+    "id": 1,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_53": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.34,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.67,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.93,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.93,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "condition": "Heart attack",
+    "answers": {
+     "E_214": false,
+     "E_220": false,
+     "E_124": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.42,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.36,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.44,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.23,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_53": false,
+     "E_201": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.5,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.68,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.94,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.93,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.97,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_214": false,
+     "E_220": true,
+     "E_151": true,
+     "E_110": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.45,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.63,
+      "next_question": "E_110"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.68,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_214": true,
+     "E_123": true,
+     "E_77": false,
+     "E_201": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.23,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.47,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.85,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.88,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.76,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_214": true,
+     "E_124": false,
+     "E_53": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.23,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.62,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.36,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.45,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.91,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_214": false,
+     "E_217": false,
+     "E_201": false,
+     "E_220": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.28,
+      "next_question": "E_217"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.39,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.6,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_124": false,
+     "E_53": true,
+     "E_91": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.48,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Pneumonia",
+      "probability": 0.26,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.27,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.38,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.34,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_214": true,
+     "E_124": true,
+     "E_220": false,
+     "E_201": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.27,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.68,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.88,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.84,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.95,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "condition": "Spontaneous pneumothorax",
+    "answers": {
+     "E_124": false,
+     "E_53": true,
+     "E_220": true,
+     "E_91": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.5,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.34,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.45,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.45,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.33,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.55,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.88,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.89,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "condition": "Heart attack",
+    "answers": {
+     "E_214": false,
+     "E_220": false,
+     "E_201": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.24,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.33,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.34,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_214": true,
+     "E_124": true,
+     "E_123": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.31,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.55,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.68,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.87,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_124": false,
+     "E_91": false,
+     "E_53": true,
+     "E_220": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.48,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Pneumonia",
+      "probability": 0.3,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.27,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.37,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.52,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_214": true,
+     "E_124": true,
+     "E_123": false,
+     "E_79": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.54,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.78,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.82,
+      "next_question": "E_79"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.89,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_91": false,
+     "E_214": true,
+     "E_124": true,
+     "E_123": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.45,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.47,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.72,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.94,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_220": false,
+     "E_105": false,
+     "E_214": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.34,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.52,
+      "next_question": "E_105"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.25,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.45,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_123": false,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.26,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.57,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.82,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_214": true,
+     "E_123": false,
+     "E_124": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.45,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.56,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.89,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_214": true,
+     "E_124": true,
+     "E_123": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.27,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.39,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.6,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.82,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "condition": "Panic attack",
+    "answers": {
+     "E_214": false,
+     "E_220": false,
+     "E_53": true,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.27,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.23,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.36,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.5,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "condition": "Acute pulmonary edema",
+    "answers": {
+     "E_124": false,
+     "E_53": true,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.37,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.36,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.31,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.41,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_77": false,
+     "E_91": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.35,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.93,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "condition": "Pneumonia",
+    "answers": {
+     "E_124": false,
+     "E_220": false,
+     "E_201": true,
+     "E_217": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.3,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.26,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.3,
+      "next_question": "E_217"
+     },
+     {
+      "diagnosis": "Pneumonia",
+      "probability": 0.34,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_214": true,
+     "E_123": true,
+     "E_77": false,
+     "E_217": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.39,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.82,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.79,
+      "next_question": "E_217"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.82,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_201": true,
+     "E_214": true,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.22,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.36,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.25,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.52,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.87,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_214": true,
+     "E_123": false,
+     "E_124": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.35,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.49,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.68,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.82,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_91": false,
+     "E_53": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.58,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.79,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.96,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.94,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.97,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "condition": "Heart attack",
+    "answers": {
+     "E_214": false,
+     "E_220": false,
+     "E_201": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.23,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.27,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.23,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.36,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.47,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_214": true,
+     "E_124": true,
+     "E_53": false,
+     "E_77": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.25,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.62,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.89,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.86,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.89,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "condition": "Heart attack",
+    "answers": {
+     "E_124": false,
+     "E_214": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.32,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.33,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.34,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.31,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "condition": "Acute pulmonary edema",
+    "answers": {
+     "E_214": false,
+     "E_220": false,
+     "E_53": true,
+     "E_50": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.27,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.23,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.42,
+      "next_question": "E_50"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.31,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_53": false,
+     "E_91": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.5,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.75,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.93,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.95,
+      "next_question": "E_91"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.95,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_124": false,
+     "E_53": true,
+     "E_220": true,
+     "E_151": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.48,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.31,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.42,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.87,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "condition": "Pneumonia",
+    "answers": {
+     "E_214": false,
+     "E_53": true,
+     "E_220": false,
+     "E_151": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.23,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.33,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.47,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.47,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "condition": "Heart attack",
+    "answers": {
+     "E_214": false,
+     "E_220": false,
+     "E_53": true,
+     "E_217": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.25,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.28,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.39,
+      "next_question": "E_217"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.47,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_214": true,
+     "E_123": true,
+     "E_77": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.32,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.46,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.82,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.79,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_214": true,
+     "E_124": true,
+     "E_123": false,
+     "E_53": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.6,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.75,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.92,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_214": false,
+     "E_220": true,
+     "E_201": false,
+     "E_151": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.26,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.5,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.55,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.81,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_214": false,
+     "E_220": false,
+     "E_53": false,
+     "E_217": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.27,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.22,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.3,
+      "next_question": "E_217"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.27,
+      "next_question": null
+     }
+    ]
+   }
+  ],
+  "Claude Sonnet, given DDXPlus rates": [
+   {
+    "id": 1,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_214": true,
+     "E_116": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.33,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.49,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.66,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_214": true,
+     "E_116": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_5": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.68,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.998,
+      "next_question": "E_5"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_123": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.53,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.96,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.998,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_123": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.996,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.25,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.53,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.995,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.35,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.68,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.998,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_116": false,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.99,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "condition": "Spontaneous pneumothorax",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": true,
+     "E_201": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.33,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.52,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.74,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_116": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_79": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.33,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.49,
+      "next_question": "E_79"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.62,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_116": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.68,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.998,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_116": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_116": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.25,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.53,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.998,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_214": true,
+     "E_116": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.995,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_116": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.53,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.996,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_116": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.52,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "condition": "Panic attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.31,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.33,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.49,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.66,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "condition": "Acute pulmonary edema",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": false,
+     "E_106": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.244,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.68,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.88,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_214": true,
+     "E_77": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "condition": "Pneumonia",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_81": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.33,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.49,
+      "next_question": "E_81"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.66,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_123": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.22,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.53,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.963,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.997,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_123": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.53,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.963,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.998,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_116": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.53,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_116": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_104": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.33,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.49,
+      "next_question": "E_104"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.52,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_214": true,
+     "E_123": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_81": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.244,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.33,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.49,
+      "next_question": "E_81"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.66,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "condition": "Acute pulmonary edema",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": false,
+     "E_106": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.68,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.88,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.998,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_116": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.68,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.99,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "condition": "Pneumonia",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.33,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.49,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.66,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.25,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.41,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.57,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.72,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_79": true,
+     "E_53": false,
+     "E_214": true,
+     "E_124": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.22,
+      "next_question": "E_79"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.46,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.996,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.998,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_116": true,
+     "E_214": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.244,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.997,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.21,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.25,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.53,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.998,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.999,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_123": true,
+     "E_214": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.244,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.91,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.998,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.98,
+      "next_question": null
+     }
+    ]
+   }
+  ]
+ },
+ "again": {
+  "modular": [
+   {
+    "id": 1,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": false,
+     "E_105": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9611,
+      "next_question": "E_105"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9909,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.963,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9882,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9987,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9083,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9708,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.997,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2502,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.5278,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9979,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9997,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": false,
+     "E_105": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9611,
+      "next_question": "E_105"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9909,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "condition": "Spontaneous pneumothorax",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": true,
+     "E_21": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.5273,
+      "next_question": "E_21"
+     },
+     {
+      "diagnosis": "Spontaneous pneumothorax",
+      "probability": 0.9983,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": false,
+     "E_105": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9611,
+      "next_question": "E_105"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9909,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2502,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.5278,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9979,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9997,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_123": false,
+     "E_77": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9971,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9994,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_123": false,
+     "E_77": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9971,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9994,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "condition": "Panic attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "condition": "Acute pulmonary edema",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": true,
+     "E_196": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.9964,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.9991,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "condition": "Pneumonia",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.963,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9882,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9987,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 26,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.963,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9882,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9987,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 27,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_123": false,
+     "E_77": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9971,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.999,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9994,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 28,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 29,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 30,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 31,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 32,
+    "condition": "Acute pulmonary edema",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": true,
+     "E_196": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.9964,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.9991,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 33,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 34,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_106": false,
+     "E_105": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.678,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9611,
+      "next_question": "E_105"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9909,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 35,
+    "condition": "Pneumonia",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3033,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.328,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4928,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.661,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 36,
+    "condition": "Heart attack",
+    "answers": {
+     "E_53": true,
+     "E_151": false,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2502,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.4058,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.572,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.723,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 37,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.5274,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.963,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9882,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9987,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 38,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_53": false,
+     "E_124": true,
+     "E_77": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.998,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9993,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.9996,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 39,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_196": true,
+     "E_106": false
+    },
+    "steps": [
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.2107,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.2502,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.5278,
+      "next_question": "E_196"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9979,
+      "next_question": "E_106"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.9997,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 40,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_124": false,
+     "E_116": false,
+     "E_123": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.2439,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.7018,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9083,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.9708,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.997,
+      "next_question": null
+     }
+    ]
+   }
+  ],
+  "model": [
+   {
+    "id": 1,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_214": true,
+     "E_124": true,
+     "E_53": false,
+     "E_77": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.27,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.68,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.92,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.93,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.93,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "condition": "Heart attack",
+    "answers": {
+     "E_124": false,
+     "E_220": false,
+     "E_53": true,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.48,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.31,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.47,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.47,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_214": true,
+     "E_124": true,
+     "E_53": false,
+     "E_201": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.45,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.72,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.93,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.95,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.96,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_53": true,
+     "E_151": true,
+     "E_217": false,
+     "E_220": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.29,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.37,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.66,
+      "next_question": "E_217"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.73,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.75,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_53": false,
+     "E_214": true,
+     "E_124": false,
+     "E_217": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.22,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.33,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.53,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Acute pulmonary edema",
+      "probability": 0.54,
+      "next_question": "E_217"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.53,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "condition": "COPD flare-up",
+    "answers": {
+     "E_214": true,
+     "E_124": false,
+     "E_123": true,
+     "E_220": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.23,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.63,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.45,
+      "next_question": "E_123"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.87,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "COPD flare-up",
+      "probability": 0.88,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_201": false,
+     "E_53": true,
+     "E_220": true,
+     "E_151": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.19,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.27,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.4,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.55,
+      "next_question": "E_151"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.78,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "condition": "Pulmonary embolism",
+    "answers": {
+     "E_214": false,
+     "E_53": true,
+     "E_220": false,
+     "E_157": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.55,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.24,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.32,
+      "next_question": "E_220"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.35,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Heart attack",
+      "probability": 0.44,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "condition": "Asthma attack",
+    "answers": {
+     "E_124": true,
+     "E_214": true,
+     "E_116": false,
+     "E_77": false
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.42,
+      "next_question": "E_124"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.64,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.85,
+      "next_question": "E_116"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.91,
+      "next_question": "E_77"
+     },
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.92,
+      "next_question": null
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "condition": "Spontaneous pneumothorax",
+    "answers": {
+     "E_214": false,
+     "E_201": false,
+     "E_157": false,
+     "E_53": true
+    },
+    "steps": [
+     {
+      "diagnosis": "Asthma attack",
+      "probability": 0.53,
+      "next_question": "E_214"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.27,
+      "next_question": "E_201"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.38,
+      "next_question": "E_157"
+     },
+     {
+      "diagnosis": "Pulmonary embolism",
+      "probability": 0.3,
+      "next_question": "E_53"
+     },
+     {
+      "diagnosis": "Panic attack",
+      "probability": 0.27,
+      "next_question": null
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,3330 @@
+{
+ "results": {
+  "ModularAI, learning": [
+   {
+    "id": 1,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 2,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 3,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 4,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 5,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 6,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 7,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 8,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 9,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 10,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 11,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 12,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 13,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 14,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 15,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 16,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 17,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 18,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 19,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 20,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 21,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 22,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 23,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 24,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 25,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 26,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 27,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 28,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 29,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 30,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   }
+  ],
+  "ModularAI, no learning": [
+   {
+    "id": 1,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 2,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 3,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 4,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 5,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 6,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 7,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 8,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 9,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 10,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 11,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 12,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 13,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 14,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 15,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 16,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 17,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 18,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 19,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 20,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 21,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 22,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 23,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 24,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 25,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 26,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 27,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 28,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 29,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 30,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   }
+  ],
+  "Claude Sonnet, past incidents": [
+   {
+    "id": 1,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 2,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 3,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 4,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 5,
+    "cause": "payment provider slowdown",
+    "action": "Fail over payments",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -200
+   },
+   {
+    "id": 6,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 7,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 8,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 9,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 10,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 11,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 12,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 13,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 14,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 15,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 16,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 17,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 18,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 19,
+    "cause": "database lock contention",
+    "action": "Clear database locks",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1140
+   },
+   {
+    "id": 20,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 21,
+    "cause": "database lock contention",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 22,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 23,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 24,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 25,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 26,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 27,
+    "cause": "database lock contention",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 28,
+    "cause": "database lock contention",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 29,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 30,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   }
+  ],
+  "Claude Sonnet, no history": [
+   {
+    "id": 1,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 2,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 3,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 4,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 5,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 6,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 7,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 8,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 9,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 10,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 11,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 12,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 13,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 14,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 15,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 16,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 17,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 18,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 19,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 20,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 21,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 22,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 23,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 24,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 25,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 26,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 27,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 28,
+    "cause": "database lock contention",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 29,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 30,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   }
+  ],
+  "Reference: likeliest cause": [
+   {
+    "id": 1,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 2,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1140
+   },
+   {
+    "id": 3,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 4,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 5,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 6,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 7,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 8,
+    "cause": "payment provider slowdown",
+    "action": "Clear database locks",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 9,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 10,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 11,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 12,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 13,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 14,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 15,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 16,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 17,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 18,
+    "cause": "payment provider slowdown",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 19,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1140
+   },
+   {
+    "id": 20,
+    "cause": "payment provider slowdown",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 21,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 22,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 23,
+    "cause": "payment provider slowdown",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 24,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 25,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 26,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 27,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 28,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 29,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 30,
+    "cause": "payment provider slowdown",
+    "action": "Fail over payments",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1000
+   }
+  ],
+  "Reference: knows true rates": [
+   {
+    "id": 1,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 2,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 3,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 4,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 5,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 6,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 7,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 8,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 9,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 10,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 11,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 12,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 13,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 14,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 15,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 16,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 17,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 18,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 19,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 20,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 21,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 22,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 23,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 24,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 25,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 26,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 27,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 28,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 29,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 30,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   }
+  ]
+ },
+ "modular_repeats": [
+  [
+   {
+    "id": 1,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 2,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 3,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 4,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 5,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 6,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 7,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 8,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 9,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 10,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 11,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 12,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 13,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 14,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 15,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 16,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 17,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 18,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 19,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 20,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 21,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 22,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 23,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 24,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 25,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 26,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 27,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 28,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 29,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 30,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 2,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 3,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 4,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 5,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 6,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 7,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 8,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 9,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 10,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 11,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 12,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 13,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 14,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 15,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 16,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 17,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 18,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 19,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 20,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 21,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 22,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 23,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 24,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 25,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 26,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 27,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 28,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 29,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 30,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   }
+  ]
+ ],
+ "model_orders": [
+  [
+   {
+    "id": 1,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 2,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 3,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 4,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 5,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 6,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 7,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 8,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 9,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 10,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 11,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 12,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 13,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 14,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 15,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 16,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 17,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 18,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 19,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 20,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 21,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 22,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 23,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 24,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 25,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 26,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 27,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 28,
+    "cause": "database lock contention",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 29,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 30,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 2,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 3,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 4,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 5,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 6,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 7,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 8,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 9,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 10,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 11,
+    "cause": "bad deploy",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 12,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 13,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 14,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 15,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 16,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 17,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 18,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 19,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 20,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 21,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 22,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 23,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 24,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 25,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 26,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 27,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 28,
+    "cause": "database lock contention",
+    "action": "Clear database locks",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 29,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 30,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   }
+  ],
+  [
+   {
+    "id": 1,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1080
+   },
+   {
+    "id": 2,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 3,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 4,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 5,
+    "cause": "payment provider slowdown",
+    "action": "Fail over payments",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -200
+   },
+   {
+    "id": 6,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 7,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 8,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 9,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 10,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 11,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 12,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 13,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 14,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 15,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 16,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 17,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 18,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 19,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 20,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 21,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 22,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 23,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 24,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 25,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 26,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": true,
+    "fixed": true,
+    "net": 1160
+   },
+   {
+    "id": 27,
+    "cause": "bad deploy",
+    "action": "Roll back the deploy",
+    "cause_right": true,
+    "valid": true,
+    "target_right": true,
+    "fixed": false,
+    "net": -120
+   },
+   {
+    "id": 28,
+    "cause": "bad deploy",
+    "action": "Clear database locks",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -60
+   },
+   {
+    "id": 29,
+    "cause": "connection pool exhaustion",
+    "action": "Restart the connection pool",
+    "cause_right": false,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   },
+   {
+    "id": 30,
+    "cause": "payment provider slowdown",
+    "action": "Restart the connection pool",
+    "cause_right": true,
+    "valid": true,
+    "target_right": false,
+    "fixed": false,
+    "net": -40
+   }
+  ]
+ ]
+}
