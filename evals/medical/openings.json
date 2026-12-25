@@ -1,0 +1,1881 @@
+[
+{
+"id": 101,
+"age": 9,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_123": true
+},
+"text": "hi im 9 and its hard to breathe. the doctor says i have COPD, thats the lung thing. im using my moms tablet to type this",
+"checked": {
+"E_123": true
+}
+},
+{
+"id": 102,
+"age": 65,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_123": true,
+"E_77": true,
+"E_196": true
+},
+"text": "65 yr old man here. Short of breath. I've got COPD, and lately I'm coughing up more gunk than usual and it's a yellowy green. Had an operation about two weeks ago too.",
+"checked": {
+"E_123": true,
+"E_201": true,
+"E_77": true,
+"E_196": true
+}
+},
+{
+"id": 103,
+"age": 82,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_91": true,
+"E_106": true
+},
+"text": "Good afternoon. I am 82 years old and finding it difficult to breathe. I have heart failure, and the thermometer this morning showed I'm running a fever. My grandson is helping me send this.",
+"checked": {
+"E_106": true,
+"E_91": true
+}
+},
+{
+"id": 104,
+"age": 25,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_53": true,
+"E_217": false
+},
+"text": "yo im 25, cant catch my breath and theres a pain in my side thats part of why im messaging. lying flat or sitting up makes no difference, its the same either way",
+"checked": {
+"E_53": true,
+"E_217": false
+}
+},
+{
+"id": 105,
+"age": 8,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_214": true,
+"E_124": true
+},
+"text": "Hello, I'm typing for my daughter, she's 8. She's struggling to breathe and there's a whistly sound every time she breathes out. She has asthma and has had a blue puffer before.",
+"checked": {
+"E_214": true,
+"E_124": true
+}
+},
+{
+"id": 106,
+"age": 33,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_220": true
+},
+"text": "33m. short of breath and it hurts more when i take a big deep breath in. was just unpacking shopping and thought id ask here",
+"checked": {
+"E_53": true,
+"E_220": true
+}
+},
+{
+"id": 107,
+"age": 45,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_123": true,
+"E_79": true,
+"E_116": false
+},
+"text": "im 45 n cant breathe right. got copd and yeah i still smoke cigs. before u ask no i havent had a cold the past couple weeks",
+"checked": {
+"E_123": true,
+"E_79": true,
+"E_116": false
+}
+},
+{
+"id": 108,
+"age": 44,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_105": true,
+"E_53": true,
+"E_50": true,
+"E_34": false
+},
+"text": "I'm 44 and having trouble breathing. I've got pain in my chest and I'm sweating buckets, far more than normal. I had a heart attack in the past. No cancer going on with me, just so you know.",
+"checked": {
+"E_53": true,
+"E_50": true,
+"E_105": true,
+"E_34": false
+}
+},
+{
+"id": 109,
+"age": 26,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_53": true,
+"E_148": true,
+"E_50": true,
+"E_105": true,
+"E_110": false
+},
+"text": "hiya, im 26 and really struggling to breathe. my chest hurts, i feel like im gonna throw up and im sweating loads. ive got angina. i havent been stuck in bed for days or anything, been up and about as normal this month",
+"checked": {
+"E_53": true,
+"E_148": true,
+"E_50": true,
+"E_105": true,
+"E_110": false
+}
+},
+{
+"id": 110,
+"age": 45,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_123": true,
+"E_79": true,
+"E_94": false
+},
+"text": "Hi there, I'm a 45 year old woman and I'm feeling short of breath. I have COPD and I'm a cigarette smoker. No chills or shivering at all though. Can someone advise?",
+"checked": {
+"E_123": true,
+"E_79": true,
+"E_94": false
+}
+},
+{
+"id": 111,
+"age": 15,
+"sex": "M",
+"tuning": true,
+"told": {},
+"text": "hey im 15 and i cant catch my breath right now, was just sitting on my bed scrolling and it feels hard to breathe. what do i do",
+"checked": {}
+},
+{
+"id": 112,
+"age": 108,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_201": true,
+"E_124": true
+},
+"text": "Good afternoon. I am 108 years old and I find myself short of breath. I also have a cough. I have asthma, you see. My great-granddaughter is typing this for me.",
+"checked": {
+"E_201": true,
+"E_124": true
+}
+},
+{
+"id": 113,
+"age": 72,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_214": true,
+"E_111": false
+},
+"text": "Im 72, having trouble breathing and theres a whistly noise every time I breathe out. Not scared or anything, dont feel like Im on my way out, just want it looked at.",
+"checked": {
+"E_214": true,
+"E_111": false
+}
+},
+{
+"id": 114,
+"age": 49,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_45": true,
+"E_196": true,
+"E_220": true,
+"E_21": false
+},
+"text": "49 yr old bloke here. Short of breath, coughing up blood, and it hurts more when I take a big breath in. Had an operation a couple weeks ago. Never had a lung collapse on its own, in case you're asking.",
+"checked": {
+"E_45": true,
+"E_201": true,
+"E_53": true,
+"E_220": true,
+"E_196": true,
+"E_21": false
+}
+},
+{
+"id": 115,
+"age": 71,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_79": true,
+"E_220": true,
+"E_21": true
+},
+"text": "71 male. breathing is bad. hurts worse when i breath in deep. i smoke cigarettes and ive had a lung go down by itself before, no injury or nothing",
+"checked": {
+"E_53": true,
+"E_220": true,
+"E_79": true,
+"E_21": true
+}
+},
+{
+"id": 116,
+"age": 61,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_116": true,
+"E_124": true,
+"E_214": true
+},
+"text": "Hi there, I'm 61 and struggling to breathe. Had a cold last week, and now I wheeze when I breathe out. I've got asthma. Can someone advise?",
+"checked": {
+"E_116": true,
+"E_214": true,
+"E_124": true
+}
+},
+{
+"id": 117,
+"age": 80,
+"sex": "F",
+"tuning": true,
+"told": {},
+"text": "Hello dear, I am 80 years old and I'm getting rather short of breath. I was just pottering about with my crossword. Could somebody help me please?",
+"checked": {}
+},
+{
+"id": 118,
+"age": 37,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_214": true,
+"E_124": true,
+"E_116": true,
+"E_151": false
+},
+"text": "im 37, cant breathe properly!! wheezing on the out breath, ive got asthma and had a cold like a week ago. no swelling anywhere tho",
+"checked": {
+"E_214": true,
+"E_124": true,
+"E_116": true,
+"E_151": false
+}
+},
+{
+"id": 119,
+"age": 91,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_201": true,
+"E_77": true,
+"E_123": true
+},
+"text": "I am 91 and having difficulty breathing. I have COPD. I've been coughing, and bringing up more phlegm than I usually do, and it's a different colour. My son set up this chat for me.",
+"checked": {
+"E_123": true,
+"E_201": true,
+"E_77": true
+}
+},
+{
+"id": 120,
+"age": 44,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_77": true,
+"E_79": true,
+"E_123": true
+},
+"text": "44f, got copd and yeah i still smoke cigs. so short of breath today, coughing up way more gunk than normal and its a yellowy green. help?",
+"checked": {
+"E_123": true,
+"E_79": true,
+"E_201": true,
+"E_77": true
+}
+},
+{
+"id": 121,
+"age": 62,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_111": true,
+"E_157": true,
+"E_155": true,
+"E_53": true,
+"E_196": false
+},
+"text": "Please help, I'm 62, male, and I can't get my breath. I honestly think I'm dying. My heart is racing, my chest hurts, and both arms, both legs and round my mouth have gone numb and tingly. No, I haven't had any operation in the past month.",
+"checked": {
+"E_53": true,
+"E_111": true,
+"E_155": true,
+"E_157": true,
+"E_196": false
+}
+},
+{
+"id": 122,
+"age": 64,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_77": true,
+"E_79": true,
+"E_123": true,
+"E_201": true
+},
+"text": "64 yr old bloke here. got COPD and yes i still smoke. breathing's bad and im coughing up way more muck than normal, its gone a greeny yellow",
+"checked": {
+"E_123": true,
+"E_79": true,
+"E_201": true,
+"E_77": true
+}
+},
+{
+"id": 123,
+"age": 16,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_155": true,
+"E_124": true,
+"E_111": true
+},
+"text": "im 16 and i cant breathe properly, my heart is going crazy fast and i seriously think im gonna die. i have asthma. im a boy btw, im in my bedroom",
+"checked": {
+"E_155": true,
+"E_111": true,
+"E_124": true
+}
+},
+{
+"id": 124,
+"age": 45,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_155": true
+},
+"text": "Hello, I'm a 45-year-old woman. I've been feeling short of breath and my heart keeps fluttering and skipping beats. I noticed it while sorting the laundry. Could someone advise me?",
+"checked": {
+"E_155": true
+}
+},
+{
+"id": 125,
+"age": 34,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_155": true,
+"E_111": true
+},
+"text": "omg i cant breathe right and my heart is POUNDING. im 34, female, and i really feel like im about to die. please someone answer",
+"checked": {
+"E_155": true,
+"E_111": true
+}
+},
+{
+"id": 126,
+"age": 45,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_201": true,
+"E_151": false
+},
+"text": "Hi there, I'm 45 (female). I've got a cough and I'm finding it hard to breathe. I haven't got any swelling anywhere. Can I speak to someone today?",
+"checked": {
+"E_201": true,
+"E_151": false
+}
+},
+{
+"id": 127,
+"age": 40,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_45": true,
+"E_34": true
+},
+"text": "I am a 40 year old woman with cancer that is active at the moment. I am short of breath and I have been coughing up blood. Please tell me what I should do.",
+"checked": {
+"E_34": true,
+"E_45": true,
+"E_201": true
+}
+},
+{
+"id": 128,
+"age": 57,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_53": true,
+"E_67": true,
+"E_118": false
+},
+"text": "im 57, a lady. been short of breath and I keep waking in the night choking and gasping. my chest hurts with it too. never had pneumonia in my life",
+"checked": {
+"E_67": true,
+"E_53": true,
+"E_118": false
+}
+},
+{
+"id": 129,
+"age": 57,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_105": true,
+"E_53": true,
+"E_218": true,
+"E_81": false
+},
+"text": "Male, 57. I had a heart attack in the past. Now I get breathless with pain in my chest whenever I climb the stairs or dig the garden, and it eases once I sit down. I'm not an anxious sort and never have had ongoing anxiety.",
+"checked": {
+"E_105": true,
+"E_53": true,
+"E_218": true,
+"E_81": false
+}
+},
+{
+"id": 130,
+"age": 40,
+"sex": "M",
+"tuning": true,
+"told": {},
+"text": "Hiya, I'm 40 and I've been feeling short of breath today. Noticed it while I was making a cuppa. Can you help?",
+"checked": {}
+},
+{
+"id": 131,
+"age": 5,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_81": true,
+"E_155": true,
+"E_53": true,
+"E_124": true
+},
+"text": "Hi, I'm writing for my son, he's 5. He's having trouble breathing and says it hurts in his chest. His heart is racing. He has asthma, and he's also had anxiety for a long time. We were just building Lego when I messaged.",
+"checked": {
+"E_53": true,
+"E_124": true,
+"E_81": true,
+"E_155": true,
+"E_79": false,
+"E_123": false
+}
+},
+{
+"id": 132,
+"age": 43,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_214": true,
+"E_123": true,
+"E_91": false
+},
+"text": "I'm 43 and I've got COPD. Today I'm really short of breath and there's a whistling noise every time I breathe out. Checked my temperature, totally normal, no fever.",
+"checked": {
+"E_123": true,
+"E_214": true,
+"E_91": false
+}
+},
+{
+"id": 133,
+"age": 24,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_45": true,
+"E_196": true,
+"E_53": true
+},
+"text": "yo im 24, had an operation like 2 weeks ago and now i cant breathe right, coughin up blood and it hurts in my chest. what do i do",
+"checked": {
+"E_196": true,
+"E_201": true,
+"E_45": true,
+"E_53": true
+}
+},
+{
+"id": 134,
+"age": 18,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_77": true,
+"E_196": true,
+"E_45": true,
+"E_123": true
+},
+"text": "hey so im 18, i have copd and had surgery 3 weeks ago. now im struggling to breathe and coughing up way more gunk than normal, its greenish and theres blood in it too",
+"checked": {
+"E_123": true,
+"E_196": true,
+"E_201": true,
+"E_77": true,
+"E_45": true
+}
+},
+{
+"id": 135,
+"age": 45,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_67": true,
+"E_106": true,
+"E_151": true,
+"E_105": true
+},
+"text": "Good evening. I am a 45-year-old woman with heart failure, and I had a heart attack in the past. My ankles and legs have swollen up, and I keep waking at night gasping for breath. Could someone please advise me?",
+"checked": {
+"E_106": true,
+"E_105": true,
+"E_151": true,
+"E_67": true
+}
+},
+{
+"id": 136,
+"age": 60,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_53": true
+},
+"text": "Hello, I'm 60. I'm finding it hard to get my breath and I've got a pain in my chest along with it. I was only pottering in the garden.",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 137,
+"age": 63,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_201": true,
+"E_79": false
+},
+"text": "63 yr old man here. Short of breath and got a cough. Never been a smoker, before you ask. Wife made me message you while she puts the kettle on.",
+"checked": {
+"E_201": true,
+"E_79": false
+}
+},
+{
+"id": 138,
+"age": 80,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_124": true,
+"E_155": true,
+"E_81": true,
+"E_118": false
+},
+"text": "Dear clinic, I am 80 years old and rather short of breath. My heart is fluttering and skipping. I have used an inhaler for asthma before, and I've long suffered with my nerves and anxiety. I have never had pneumonia. My granddaughter helped me type this.",
+"checked": {
+"E_155": true,
+"E_124": true,
+"E_81": true,
+"E_118": false
+}
+},
+{
+"id": 139,
+"age": 61,
+"sex": "F",
+"tuning": true,
+"told": {
+"E_201": true,
+"E_214": true,
+"E_123": true,
+"E_79": true
+},
+"text": "im 61 n cant get my breath. got copd, coughing, and wheezing when i breathe out. and yes i still smoke ciggies, dont lecture me lol",
+"checked": {
+"E_123": true,
+"E_201": true,
+"E_214": true,
+"E_79": true
+}
+},
+{
+"id": 140,
+"age": 55,
+"sex": "M",
+"tuning": true,
+"told": {
+"E_214": true
+},
+"text": "Hi there, I'm 55 and I've been feeling short of breath, with a wheezy sound whenever I breathe out. Noticed it while watching the football. Can I get some advice?",
+"checked": {
+"E_214": true
+}
+},
+{
+"id": 141,
+"age": 48,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_53": true,
+"E_21": true,
+"E_220": true
+},
+"text": "Hi, 48 year old bloke here. Short of breath and got a pain that gets way worse when I take a big breath in. I've had a lung collapse on its own before, no injury or anything. Can someone advise?",
+"checked": {
+"E_53": true,
+"E_220": true,
+"E_21": true
+}
+},
+{
+"id": 142,
+"age": 63,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_77": true
+},
+"text": "Good morning. I am 63 and have been finding it hard to breathe. I'm also coughing up much more phlegm than is usual for me, and it's a yellowy green colour. I'd be grateful for your advice.",
+"checked": {
+"E_201": true,
+"E_77": true
+}
+},
+{
+"id": 143,
+"age": 53,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_118": true,
+"E_124": true
+},
+"text": "hiya im 53, struggling to breathe today. ive had pneumonia in the past and ive got asthma so ive used the blue inhaler before. can i get seen??",
+"checked": {
+"E_118": true,
+"E_124": true
+}
+},
+{
+"id": 144,
+"age": 71,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_201": true,
+"E_214": true,
+"E_116": true
+},
+"text": "I'm 71 and my breathing's not good. Had a cold this past week or so, I've got a cough, and there's a whistling noise when I breathe out. My wife made me message you.",
+"checked": {
+"E_116": true,
+"E_201": true,
+"E_214": true
+}
+},
+{
+"id": 145,
+"age": 21,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_53": true
+},
+"text": "hey so im 21 and i cant breathe properly and its hurting, like theres an actual pain thats why im messaging. was just sat watching tv lol",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 146,
+"age": 67,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_214": true,
+"E_79": true,
+"E_201": true
+},
+"text": "im 67 cant get my breath. coughing and theres a wheezy sound when i breath out. i do smoke cigarettes yes before you ask",
+"checked": {
+"E_201": true,
+"E_214": true,
+"E_79": true
+}
+},
+{
+"id": 147,
+"age": 28,
+"sex": "F",
+"tuning": false,
+"told": {},
+"text": "Hello, I'm 28 and I've been feeling short of breath. I noticed it while pottering around the flat this afternoon. Could I speak to someone about it?",
+"checked": {}
+},
+{
+"id": 148,
+"age": 77,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_201": true,
+"E_116": true,
+"E_109": false
+},
+"text": "Dear clinic, I am 77 years old and rather short of breath. I caught a cold last week and I have a cough. I have never had a blood clot in the deep veins of my leg. Kind regards.",
+"checked": {
+"E_116": true,
+"E_201": true,
+"E_109": false
+}
+},
+{
+"id": 149,
+"age": 54,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_116": true,
+"E_124": true,
+"E_214": true,
+"E_106": false
+},
+"text": "54m, breathing is tough. had a cold in the last week or so, wheezing when i breathe out. got asthma, have my inhaler. no heart failure, never had that",
+"checked": {
+"E_116": true,
+"E_214": true,
+"E_124": true,
+"E_106": false
+}
+},
+{
+"id": 150,
+"age": 70,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_21": true,
+"E_123": true
+},
+"text": "Hello dear, I'm 70 and I'm having trouble breathing. I have COPD, and years ago my lung collapsed all by itself. My grandson is typing this for me.",
+"checked": {
+"E_123": true,
+"E_21": true
+}
+},
+{
+"id": 151,
+"age": 53,
+"sex": "M",
+"tuning": false,
+"told": {},
+"text": "Hi there, I'm 53 and I've been having trouble breathing. Noticed it while I was pottering about in the garage this morning. Can someone advise me please?",
+"checked": {}
+},
+{
+"id": 152,
+"age": 56,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_50": true,
+"E_53": true,
+"E_157": true
+},
+"text": "56 yr old man here. Cant get my breath, sweating buckets way more than normal, and it hurts in my chest. Also got pins and needles in both arms, both legs and round my mouth. What should I do",
+"checked": {
+"E_53": true,
+"E_50": true,
+"E_157": true
+}
+},
+{
+"id": 153,
+"age": 68,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_116": true,
+"E_201": true,
+"E_155": false
+},
+"text": "Good morning. I am 68 and finding it hard to breathe. I caught a cold about a week ago and I've got a cough with it. My heart isn't racing or skipping beats or fluttering, though.",
+"checked": {
+"E_116": true,
+"E_201": true,
+"E_155": false
+}
+},
+{
+"id": 154,
+"age": 19,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_157": true,
+"E_111": true,
+"E_34": false
+},
+"text": "im 19 and i cant breathe properly, my arms and legs and around my mouth are all tingly and numb and i honestly thought i was gonna die. i dont have cancer or anything like that. pls help",
+"checked": {
+"E_157": true,
+"E_111": true,
+"E_34": false
+}
+},
+{
+"id": 155,
+"age": 30,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_151": true,
+"E_50": true
+},
+"text": "Alright mate, I'm 30. Struggling to breathe, sweating loads more than I usually would, and I've got some swelling come up. Was just sat watching the footy. Can I get seen?",
+"checked": {
+"E_50": true,
+"E_151": true
+}
+},
+{
+"id": 156,
+"age": 71,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_79": true,
+"E_21": true,
+"E_53": true
+},
+"text": "I am 71 years of age and short of breath. I have pain in the side of my chest. I've had a collapsed lung before that came on by itself, no injury. I still smoke cigarettes.",
+"checked": {
+"E_53": true,
+"E_21": true,
+"E_79": true
+}
+},
+{
+"id": 157,
+"age": 35,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_116": true,
+"E_124": true,
+"E_201": true
+},
+"text": "hey, 35m. had a cold last week or so, now got a cough and im really short of breath. ive got asthma so ive had inhalers for it. can i book in today?",
+"checked": {
+"E_116": true,
+"E_201": true,
+"E_124": true
+}
+},
+{
+"id": 158,
+"age": 56,
+"sex": "M",
+"tuning": false,
+"told": {},
+"text": "Hello, I'm a 56 year old gentleman and I have been feeling rather short of breath. I'd be grateful for some advice when someone is free. Many thanks.",
+"checked": {}
+},
+{
+"id": 159,
+"age": 19,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_53": true,
+"E_157": false
+},
+"text": "im 19, having trouble breathing and my chest hurts. no numbness or tingling in my arms or legs or round my mouth tho. was just at my mates flat when i started typing this",
+"checked": {
+"E_53": true,
+"E_157": false
+}
+},
+{
+"id": 160,
+"age": 40,
+"sex": "F",
+"tuning": false,
+"told": {},
+"text": "Hiya, 40 year old woman here, I'm feeling really out of breath today and it's bothering me. Just got back from the school run. Could I speak to someone?",
+"checked": {}
+},
+{
+"id": 161,
+"age": 70,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_123": true
+},
+"text": "Hello, I'm 70 and a man. I've got COPD, and today my breathing is bad. I got puffed just sitting here doing the crossword. What should I do?",
+"checked": {
+"E_123": true
+}
+},
+{
+"id": 162,
+"age": 27,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_50": true,
+"E_155": true,
+"E_81": true,
+"E_148": true
+},
+"text": "hey im 27, guy. cant catch my breath and my heart is pounding like crazy, skipping beats too. im sweating loads and feel like im gonna throw up. ive had anxiety for years fyi",
+"checked": {
+"E_155": true,
+"E_50": true,
+"E_148": true,
+"E_81": true
+}
+},
+{
+"id": 163,
+"age": 18,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_104": true,
+"E_105": true
+},
+"text": "im 18 f and im struggling to breathe rn. i have high blood pressure and ive had angina before, the chest pain thing. was just chilling watching tv with my mum",
+"checked": {
+"E_104": true,
+"E_105": true
+}
+},
+{
+"id": 164,
+"age": 29,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_53": true,
+"E_79": true,
+"E_220": true,
+"E_124": false
+},
+"text": "Hi, I'm 29, female. I'm short of breath and there's a pain in my chest that gets sharper when I take a deep breath in. I smoke cigarettes. I've never had asthma or needed an inhaler in my life.",
+"checked": {
+"E_53": true,
+"E_220": true,
+"E_79": true,
+"E_124": false
+}
+},
+{
+"id": 165,
+"age": 59,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_214": true,
+"E_124": true
+},
+"text": "59 yr old bloke here. Breathing's tight and there's a whistling noise every time I breathe out. I've got asthma. Was only pottering about in the shed.",
+"checked": {
+"E_214": true,
+"E_124": true
+}
+},
+{
+"id": 166,
+"age": 69,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_105": true,
+"E_151": true,
+"E_5": true,
+"E_218": true
+},
+"text": "Good afternoon. I am a 69-year-old man experiencing breathlessness. It worsens when I climb the stairs or walk the dog and eases once I sit down. My ankles are swollen. I have previously had a heart attack, and also fluid on my lungs.",
+"checked": {
+"E_218": true,
+"E_151": true,
+"E_105": true,
+"E_5": true
+}
+},
+{
+"id": 167,
+"age": 31,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_124": true,
+"E_116": true,
+"E_214": true,
+"E_21": false
+},
+"text": "hiya, 31F. struggling to breathe and im wheezy when i breathe out. had a cold last week. i've got asthma. never had a collapsed lung or anything like that x",
+"checked": {
+"E_214": true,
+"E_116": true,
+"E_124": true,
+"E_21": false
+}
+},
+{
+"id": 168,
+"age": 28,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_196": true,
+"E_220": true,
+"E_123": false
+},
+"text": "Yo I'm 28, dude. Had an operation like two weeks ago and now I'm short of breath, and it hurts more when I breathe in deep. Don't have COPD btw.",
+"checked": {
+"E_196": true,
+"E_53": true,
+"E_220": true,
+"E_123": false
+}
+},
+{
+"id": 169,
+"age": 63,
+"sex": "F",
+"tuning": false,
+"told": {},
+"text": "Dear clinic, I am 63 years old and I find I'm rather short of breath today. My grandson is helping me type this. Could someone advise me please?",
+"checked": {}
+},
+{
+"id": 170,
+"age": 54,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_116": true,
+"E_124": true,
+"E_214": true
+},
+"text": "Morning. 54, male. Had a cold about a week ago and now I'm struggling for breath, wheezing when I breathe out. I've used an inhaler for my asthma before. Any appointments today?",
+"checked": {
+"E_116": true,
+"E_214": true,
+"E_124": true
+}
+},
+{
+"id": 171,
+"age": 62,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_123": true,
+"E_116": false
+},
+"text": "Hello, I am a 62 year old man with COPD and I'm finding it hard to breathe today. I haven't had a cold at all in the last couple of weeks. Could someone advise me?",
+"checked": {
+"E_123": true,
+"E_116": false
+}
+},
+{
+"id": 172,
+"age": 10,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_155": true,
+"E_111": true
+},
+"text": "help im 10 and im a boy. i cant breathe good and my heart is going super fast like bumpbumpbump. im really scared im gonna die",
+"checked": {
+"E_155": true,
+"E_111": true
+}
+},
+{
+"id": 173,
+"age": 30,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_53": true,
+"E_50": true,
+"E_123": false
+},
+"text": "hey, 30m here. struggling to get my breath, got a pain in my chest thats part of why im messaging, and im sweating buckets, way more than normal. and no i dont have COPD",
+"checked": {
+"E_53": true,
+"E_50": true,
+"E_123": false
+}
+},
+{
+"id": 174,
+"age": 8,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_201": true,
+"E_124": true,
+"E_116": true
+},
+"text": "Hi, I'm writing for my daughter, she's 8. She's having trouble breathing and she's been coughing. She had a cold last week, and she has asthma. We were meant to be wrapping presents but I'd rather get this checked.",
+"checked": {
+"E_201": true,
+"E_116": true,
+"E_124": true
+}
+},
+{
+"id": 175,
+"age": 49,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_218": true,
+"E_106": true
+},
+"text": "I'm 49, female, and I have heart failure. I get short of breath when I do things like carry the washing upstairs, then it eases off once I sit down and rest.",
+"checked": {
+"E_106": true,
+"E_218": true
+}
+},
+{
+"id": 176,
+"age": 41,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_81": true,
+"E_50": true
+},
+"text": "41 yr old bloke. cant seem to catch my breath n im sweating loads, like proper dripping, way more than i ever do. ive had anxiety for years",
+"checked": {
+"E_50": true,
+"E_81": true
+}
+},
+{
+"id": 177,
+"age": 73,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_81": true,
+"E_157": true,
+"E_148": true
+},
+"text": "Good afternoon. I am 73, a gentleman, and short of breath. I have long suffered with anxiety. Just lately both my arms, both legs and the area round my mouth have gone tingly, and I feel rather sick.",
+"checked": {
+"E_81": true,
+"E_157": true,
+"E_148": true
+}
+},
+{
+"id": 178,
+"age": 9,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_201": true,
+"E_124": true
+},
+"text": "my little girl is 9 and shes having a hard time breathing, coughing too. she has asthma. what should i do??",
+"checked": {
+"E_201": true,
+"E_124": true
+}
+},
+{
+"id": 179,
+"age": 29,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_214": true
+},
+"text": "hiya im 29, female. bit short of breath and theres this whistly wheezy noise every time i breathe out. was just making a cuppa and thought id message you",
+"checked": {
+"E_214": true
+}
+},
+{
+"id": 180,
+"age": 56,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_148": true,
+"E_81": true,
+"E_53": true,
+"E_67": false
+},
+"text": "I'm a 56-year-old man and I'm short of breath. I've got chronic anxiety, I feel like I might throw up, and there's a pain in my stomach that's part of why I'm contacting you. I don't wake at night choking or breathless.",
+"checked": {
+"E_81": true,
+"E_148": true,
+"E_53": true,
+"E_67": false
+}
+},
+{
+"id": 181,
+"age": 52,
+"sex": "M",
+"tuning": false,
+"told": {},
+"text": "hey, im 52, male, and ive been having trouble breathing. noticed it while sorting stuff in the garage this morning. can someone help?",
+"checked": {}
+},
+{
+"id": 182,
+"age": 48,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_111": true,
+"E_81": true
+},
+"text": "I'm 48 and I can't get my breath, honestly I thought this was it, like I was going to die right there in the kitchen. I've had anxiety for years, it never really goes away. Please can someone answer me",
+"checked": {
+"E_81": true,
+"E_111": true
+}
+},
+{
+"id": 183,
+"age": 64,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_53": true
+},
+"text": "Good afternoon. I am a 64 year old woman and I am finding it difficult to breathe. I also have a pain in my side that is part of why I'm writing. Could I speak with someone?",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 184,
+"age": 47,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_214": true
+},
+"text": "hiya im 47 f, struggling to breathe a bit n theres this whistly noise every time i breathe out. my daughter can hear it from across the sofa lol",
+"checked": {
+"E_214": true
+}
+},
+{
+"id": 185,
+"age": 10,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_111": true
+},
+"text": "hi im 10 and im a boy. i cant breathe good and i got really scared i was gonna die. my mum is getting her phone",
+"checked": {
+"E_111": true
+}
+},
+{
+"id": 186,
+"age": 64,
+"sex": "M",
+"tuning": false,
+"told": {},
+"text": "Age 64, male. Short of breath. I was out watering the tomatoes and thought I had better message you.",
+"checked": {}
+},
+{
+"id": 187,
+"age": 76,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_214": true,
+"E_124": true
+},
+"text": "Hello dear, I'm 76 and my breathing is giving me bother. There's a wheeze when I let the air out. I do have asthma, have done for ages. Sorry for any typos, new tablet.",
+"checked": {
+"E_214": true,
+"E_124": true
+}
+},
+{
+"id": 188,
+"age": 51,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_201": true,
+"E_214": true,
+"E_124": true,
+"E_104": false
+},
+"text": "51yo female, short of breath, coughing, and wheezing when I breathe out. I have asthma. Blood pressure is normal and I take nothing for it, just so you know.",
+"checked": {
+"E_201": true,
+"E_214": true,
+"E_124": true,
+"E_104": false
+}
+},
+{
+"id": 189,
+"age": 45,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_105": true,
+"E_53": true,
+"E_50": true
+},
+"text": "Im 45, bloke, cant catch me breath. Had a heart attack before. Got pain in me chest now and im sweating buckets, way more than normal, and its not even warm in here",
+"checked": {
+"E_105": true,
+"E_53": true,
+"E_50": true
+}
+},
+{
+"id": 190,
+"age": 44,
+"sex": "M",
+"tuning": false,
+"told": {},
+"text": "Hi there, 44 year old man here. I've been feeling short of breath and wanted to check in with someone. I'm at home today if anyone needs to call.",
+"checked": {}
+},
+{
+"id": 191,
+"age": 21,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_94": true,
+"E_220": true,
+"E_45": true
+},
+"text": "hey im 21 and cant breathe right, keep getting the shivers, it hurts way more when i take a big breath and ive been coughing up blood. kinda freaking out",
+"checked": {
+"E_94": true,
+"E_220": true,
+"E_53": true,
+"E_45": true,
+"E_201": true
+}
+},
+{
+"id": 192,
+"age": 70,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_79": true,
+"E_214": true,
+"E_123": true,
+"E_155": false
+},
+"text": "I'm 70 and short of breath. I've had COPD for years, still smoke my cigarettes, and there's a whistling noise when I breathe out. My heart's beating nice and steady, no racing or skipping.",
+"checked": {
+"E_123": true,
+"E_79": true,
+"E_214": true,
+"E_155": false
+}
+},
+{
+"id": 193,
+"age": 28,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_104": true,
+"E_79": true,
+"E_53": true
+},
+"text": "28 yr old guy here. having trouble breathing and theres a pain that comes with it. i have high blood pressure and i smoke. can someone help",
+"checked": {
+"E_53": true,
+"E_104": true,
+"E_79": true
+}
+},
+{
+"id": 194,
+"age": 43,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_151": true,
+"E_220": true,
+"E_45": true,
+"E_118": false
+},
+"text": "Hello, I am 43 and struggling to breathe. Part of my body has puffed up, taking a deep breath makes the pain much worse, and I've been coughing up blood. I have never had pneumonia.",
+"checked": {
+"E_151": true,
+"E_220": true,
+"E_53": true,
+"E_45": true,
+"E_201": true,
+"E_118": false
+}
+},
+{
+"id": 195,
+"age": 8,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_148": true,
+"E_53": true
+},
+"text": "hi im 8 and its hard to breathe. my tummy feels sicky like im gonna throw up and something hurts too. mum is letting me type on her phone",
+"checked": {
+"E_148": true,
+"E_53": true
+}
+},
+{
+"id": 196,
+"age": 25,
+"sex": "F",
+"tuning": false,
+"told": {},
+"text": "heyy so I'm 25 and I've been really short of breath, noticed it while folding laundry earlier. can I talk to someone?",
+"checked": {}
+},
+{
+"id": 197,
+"age": 35,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_53": true,
+"E_148": true,
+"E_79": true
+},
+"text": "35m. cant catch my breath, got pain with it and feel like im gonna puke. yes i smoke before you ask",
+"checked": {
+"E_53": true,
+"E_148": true,
+"E_79": true
+}
+},
+{
+"id": 198,
+"age": 9,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_21": true,
+"E_196": false
+},
+"text": "Hi, this is my daughter's mum typing. She is 9 and having trouble breathing. She has had a collapsed lung before that happened out of nowhere. No operations at all in the past month.",
+"checked": {
+"E_21": true,
+"E_196": false
+}
+},
+{
+"id": 199,
+"age": 93,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_53": true
+},
+"text": "Good afternoon. I am 93 years of age and find myself rather short of breath, and I have some pain along with it. My grandson set up this chat for me. Kindly advise.",
+"checked": {
+"E_53": true
+}
+},
+{
+"id": 200,
+"age": 36,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_79": true,
+"E_196": true,
+"E_116": false
+},
+"text": "im 36, female, finding it hard to breathe. had an operation a couple weeks ago and yeah i still smoke. havent had a cold or anything like that in the last fortnight",
+"checked": {
+"E_196": true,
+"E_79": true,
+"E_116": false
+}
+},
+{
+"id": 201,
+"age": 37,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_116": true,
+"E_201": true,
+"E_77": false
+},
+"text": "hiya, I'm 37, female. had a cold last week and now I've got a cough, and I'm feeling short of breath. the cough isn't bringing up any more gunk than normal and nothing coloured. can someone advise? typing this on my lunch break",
+"checked": {
+"E_116": true,
+"E_201": true,
+"E_77": false
+}
+},
+{
+"id": 202,
+"age": 25,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_67": true,
+"E_105": true,
+"E_53": true,
+"E_123": false
+},
+"text": "im 25 f and i keep waking up at night choking and cant get my breath. i had a heart attack before and my chest is hurting now. just to say i dont have copd. pls help",
+"checked": {
+"E_67": true,
+"E_105": true,
+"E_53": true,
+"E_123": false
+}
+},
+{
+"id": 203,
+"age": 65,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_91": true,
+"E_111": false
+},
+"text": "Good afternoon. I am a 65 year old woman and I am having some trouble breathing. I also have a fever. I don't feel like I'm dying or anything so frightening, but I would appreciate some advice. My grandson helped me open this chat.",
+"checked": {
+"E_91": true,
+"E_111": false
+}
+},
+{
+"id": 204,
+"age": 52,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_50": true,
+"E_106": true,
+"E_53": true
+},
+"text": "52 male. Struggling to breathe, sweating way more than I normally do, and I've got pain in my chest. I have heart failure. What should I do?",
+"checked": {
+"E_50": true,
+"E_53": true,
+"E_106": true
+}
+},
+{
+"id": 205,
+"age": 41,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_155": true,
+"E_53": true
+},
+"text": "Hi!! I'm 41 (female) and I'm so out of breath, my heart keeps racing and skipping beats, and there's a pain in my chest too. Can I speak to someone today? I'm parked outside the school waiting for pickup.",
+"checked": {
+"E_155": true,
+"E_53": true
+}
+},
+{
+"id": 206,
+"age": 9,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_201": true,
+"E_116": true
+},
+"text": "hi im 9 and im a boy. its hard to breathe and i have a cough. i had a cold last week. my dad said i can type it myself",
+"checked": {
+"E_201": true,
+"E_116": true
+}
+},
+{
+"id": 207,
+"age": 12,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_148": true
+},
+"text": "im 12 and a girl, im finding it hard to breathe and i feel sick like im gonna throw up. mum is just in the kitchen",
+"checked": {
+"E_148": true
+}
+},
+{
+"id": 208,
+"age": 61,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_109": true,
+"E_53": true,
+"E_151": true
+},
+"text": "Age 61, bloke. Breathing's not right, short of puff. Got pain in my left leg and it's swollen up. I've had a clot in the deep veins before (DVT). Can the nurse get back to me?",
+"checked": {
+"E_53": true,
+"E_151": true,
+"E_109": true
+}
+},
+{
+"id": 209,
+"age": 40,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_123": true,
+"E_214": true
+},
+"text": "40 yr old man here. I've got COPD and today I'm really short of breath, with a wheezy whistling noise every time I breathe out. Any appointments going?",
+"checked": {
+"E_123": true,
+"E_214": true
+}
+},
+{
+"id": 210,
+"age": 71,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_105": true
+},
+"text": "Hello dear, I am 71 years old, a lady, and I'm finding it difficult to breathe. I had a heart attack some years ago, so I thought I had better write to you. Thank you.",
+"checked": {
+"E_105": true
+}
+},
+{
+"id": 211,
+"age": 79,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_110": true,
+"E_34": true,
+"E_53": true,
+"E_196": true
+},
+"text": "Hello dear, I'm 79 and I'm having trouble breathing. I have cancer, still active, and had an operation a fortnight ago. After that I was stuck in bed, couldn't get up for five days straight. I've got pain too, which is why I'm writing. My granddaughter set up this chat for me.",
+"checked": {
+"E_34": true,
+"E_196": true,
+"E_110": true,
+"E_53": true
+}
+},
+{
+"id": 212,
+"age": 30,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_148": true,
+"E_104": true,
+"E_53": true,
+"E_218": false
+},
+"text": "hi im 30F, short of breath n feeling like i might throw up. also hurting, thats part of why im messaging. i take tablets for high blood pressure. the breathing thing doesnt get worse when i move around or better when i rest, its the same either way",
+"checked": {
+"E_148": true,
+"E_53": true,
+"E_104": true,
+"E_218": false
+}
+},
+{
+"id": 213,
+"age": 25,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_201": true,
+"E_124": true,
+"E_214": true
+},
+"text": "heyy so im 25 and i cant breathe properly, theres this whistly noise when i breathe out and i keep coughing. ive got asthma. typing this from my sofa lol",
+"checked": {
+"E_214": true,
+"E_201": true,
+"E_124": true
+}
+},
+{
+"id": 214,
+"age": 49,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_79": true
+},
+"text": "I'm 49 and I've been feeling short of breath. I smoke cigarettes. Could someone tell me what I should do? I'm free after I pick up the shopping.",
+"checked": {
+"E_79": true
+}
+},
+{
+"id": 215,
+"age": 54,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_50": true,
+"E_218": true
+},
+"text": "Good morning. I am a 54-year-old woman experiencing breathlessness. It becomes worse when I exert myself, such as carrying laundry upstairs, and eases once I sit and rest. I have also been sweating considerably more than is normal for me.",
+"checked": {
+"E_218": true,
+"E_50": true
+}
+},
+{
+"id": 216,
+"age": 18,
+"sex": "F",
+"tuning": false,
+"told": {},
+"text": "um hi im 18 and im finding it hard to breathe?? not sure if im meant to message here but my mum said to",
+"checked": {}
+},
+{
+"id": 217,
+"age": 27,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_53": true,
+"E_79": true
+},
+"text": "27 yr old woman here. short of breath and in pain, thats why im on here. yes i smoke cigarettes before you ask. on my lunch break so reply quick if u can",
+"checked": {
+"E_53": true,
+"E_79": true
+}
+},
+{
+"id": 218,
+"age": 41,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_214": true,
+"E_79": true,
+"E_201": true
+},
+"text": "alright mate, 41 year old bloke, struggling to breathe. got a cough and there's a wheeze when I breathe out. I smoke cigs. cheers",
+"checked": {
+"E_201": true,
+"E_214": true,
+"E_79": true
+}
+},
+{
+"id": 219,
+"age": 37,
+"sex": "M",
+"tuning": false,
+"told": {
+"E_116": true,
+"E_201": true,
+"E_91": false
+},
+"text": "Hi, I'm 37, male. Had a cold within the past two weeks and now I've got a cough and I'm short of breath. No fever though, I checked with the thermometer. Thanks.",
+"checked": {
+"E_116": true,
+"E_201": true,
+"E_91": false
+}
+},
+{
+"id": 220,
+"age": 55,
+"sex": "F",
+"tuning": false,
+"told": {
+"E_50": true,
+"E_104": true
+},
+"text": "Hello, I am 55 years old, female, and having difficulty breathing. I've been sweating far more than usual, even just sitting with my crossword. I also have high blood pressure. Please advise.",
+"checked": {
+"E_50": true,
+"E_104": true
+}
+}
+]
