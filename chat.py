@@ -63,6 +63,8 @@ def main():
             print(exc, "Use /retry to reuse the same request ID.")
             continue
         pending = result["status"] == "pending"
+        if result["status"] == "asking" and result.get("explanation"):
+            print("ModularAI>", result["explanation"])
         print("ModularAI>", result.get("question") or result.get("explanation") or
               ("Waiting for " + result["waiting_for"] + ". Type /retry." if pending else
                " ".join(str(result.get(k, "")) for k in ("status", "entity", "effect", "reason"))))

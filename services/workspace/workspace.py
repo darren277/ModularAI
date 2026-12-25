@@ -3,6 +3,7 @@ import metacognition
 import sources
 import goals
 import hierarchy
+import interviews
 import json
 import os
 from pathlib import Path
@@ -103,6 +104,8 @@ class Item(BaseModel):
         if self.type == "constraint.v1" and "language_profile" in self.data.content:
             profile = LanguageProfile.model_validate(self.data.content["language_profile"])
             Decision(budget=0, actions=profile.actions)
+        if self.type == "constraint.v1" and "interview_profile" in self.data.content:
+            interviews.InterviewProfile.model_validate(self.data.content["interview_profile"])
         if self.type == "fact.v1" and "triple" in self.data.content:
             triple = self.data.content["triple"]
             if not isinstance(triple, dict) or "id" in triple:
@@ -244,5 +247,6 @@ if __name__ == "__main__":
 else:
     from episodes import register
     register(app)
+    interviews.register(app, connect)
     import conversations
     conversations.register(app)

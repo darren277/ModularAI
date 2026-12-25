@@ -1038,6 +1038,33 @@ decisions contribute trials but keep using the recorded payoffs.
 These reports have no actual_net, so their net_error is null. Post to the
 episode's outcome endpoint instead to include a measured value.
 
+### Interview about symptoms
+
+**Research demo on synthetic patients only. Not for real patients.**
+
+~~~sh
+python medical_demo.py                # one full interview
+python medical_demo.py --patients 40  # scored against the data
+~~~
+
+A workspace with an interview_profile can take a complaint, ask yes/no questions
+and read replies in plain words. Submit the profile as a constraint.v1 item. It
+holds the complaint, 2 to 8 conditions with starting odds, and the chance of a yes
+to each question for each condition. See services/workspace/interviews.py for the
+fields and medical_demo.py for an example built from evals/medical/patients.json.
+
+Each answer is saved as an observation whose Bayesian network starts from the
+previous belief, so derived_from links every belief back to the first message.
+The observation keeps the reply and how it was read. The next question is the one
+expected to leave the least uncertainty. A reply read as 10% to 90% yes is asked
+again once. The patient can also say "not sure", "you misread that", "stop" or
+"start over".
+
+Only the complaint and age are taken from the first message. Other symptoms
+mentioned there are not used. Findings are treated as independent once the
+condition is known, so the percentages run too confident. The profile's note is
+shown at the start and with the result.
+
 ## Semantic and associative memory
 
 Enable the optional semantic profile from ModularAI. The first run downloads
