@@ -43,6 +43,7 @@ services:
     build: ../linguistic
     environment:
       LLM_BASE_URL: http://language-model:8080/v1
+      LLM_MODEL: Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M
       WORKSPACE_URL: http://api:8000
       SEMANTIC_URL: http://semantic:8000
     ports: ["127.0.0.1:${LINGUISTIC_PORT:-18082}:8000"]
@@ -51,7 +52,7 @@ services:
     profiles: [language]
     image: ghcr.io/ggml-org/llama.cpp:server@sha256:d7bc6cb6d0c55b20fa7e61fc2dc1398190b89e8911b9cac146fe2aee7a9efcbe
     volumes: ["language-cache:/root/.cache"]
-    command: ["-hf", "Qwen/Qwen2.5-0.5B-Instruct-GGUF:Q4_K_M", "--host", "0.0.0.0", "-c", "4096", "-t", "4"]
+    command: ["-hf", "Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M", "--host", "0.0.0.0", "-c", "4096", "-t", "4"]
   simulator:
     profiles: [simulation]
     image: forward-simulation:local

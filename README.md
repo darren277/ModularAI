@@ -871,7 +871,7 @@ docker compose exec -T api python composition_smoke.py --routing --decision --si
 ## Local language explanations
 
 Keep the linguistic repository beside ModularAI. The optional language
-profile runs llama.cpp with a cached Qwen2.5 0.5B Instruct model and exposes
+profile runs llama.cpp with a cached Qwen2.5 1.5B Instruct model and exposes
 the explanation service at http://127.0.0.1:18082/docs. The first run needs
 internet access for the model download. Allow time for model initialization.
 

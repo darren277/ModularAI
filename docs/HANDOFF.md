@@ -53,7 +53,7 @@ Paths below are relative to ModularAI. Workspace Python files are under
 | Action selection | decision.py, optimization.py and ../optimal. Supplied payoffs or ../forward_simulation (SimPy) estimates feed expected utility optimization. A plan recommends at most one action. No physical execution. |
 | Experience | episodes.py and learning.py. A plan and a reported outcome are distinct. Only eligible verified reports update effectiveness. |
 | Motivation and control | goals.py, hierarchy.py, acquisition.py, metacognition.py, executive.py, routing.py. Evidence gaps can generate subgoals. Acquisition is separately budgeted. Forecasts and reviews support opt-in shadow or adaptive control. Cross-faculty routing uses bounded rules. |
-| Language | ../linguistic/app.py, comprehend.py, explain.py. Local Qwen2.5 0.5B via llama.cpp classifies intent and selects supported phrasing. Code binds numbers, citations, entity names, constraints and profile actions. |
+| Language | ../linguistic/app.py, comprehend.py, explain.py. Local Qwen2.5 1.5B via llama.cpp classifies intent and selects supported phrasing. Code binds numbers, citations, entity names, constraints and profile actions. |
 | Semantic recall | semantic.py, registry.py, compose.yaml. Local BGE small English v1.5 gives 384-dimensional embeddings. A separate PostgreSQL 16 pgvector cache indexes selected labels lazily. Ontology links carry supporting fact IDs. |
 
 ## Current interfaces and invariants
