@@ -23570,5 +23570,2970 @@
    0.060334744412915184
   ],
   "seconds_each": 0.52
+ },
+ "known facts": {
+  "51babca010f4b993d19f9162c906be6ea42748e2": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown"
+    },
+    "2": {
+     "1": "no",
+     "2": "no",
+     "3": "no",
+     "4": "no",
+     "5": "no"
+    },
+    "3": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "no",
+     "4": "yes",
+     "5": "yes"
+    },
+    "4": {
+     "1": "no",
+     "2": "no",
+     "3": "no",
+     "4": "yes",
+     "5": "yes"
+    },
+    "5": {
+     "1": "no",
+     "2": "no",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.018746,
+     "seconds": 8.521,
+     "output": 1167
+    }
+   ]
+  },
+  "f8460eb1e4b4bbceedc3e383752eefbe8e14d44f": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "yes",
+     "3": "unknown",
+     "4": "yes",
+     "5": "no",
+     "6": "yes",
+     "7": "unknown",
+     "8": "no",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown"
+    },
+    "2": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "yes",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "yes",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown"
+    },
+    "3": {
+     "1": "no",
+     "2": "no",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "no",
+     "6": "no",
+     "7": "unknown",
+     "8": "no",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown"
+    },
+    "4": {
+     "1": "no",
+     "2": "yes",
+     "3": "unknown",
+     "4": "no",
+     "5": "no",
+     "6": "yes",
+     "7": "unknown",
+     "8": "no",
+     "9": "unknown",
+     "10": "no",
+     "11": "no",
+     "12": "no",
+     "13": "no",
+     "14": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.016426,
+     "seconds": 6.49,
+     "output": 979
+    }
+   ]
+  },
+  "0b47842b7acbd8a4213a705cdb35d1b14a29da78": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "yes",
+     "3": "no",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "no",
+     "7": "no",
+     "8": "unknown",
+     "9": "yes",
+     "10": "no",
+     "11": "no"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "no",
+     "3": "no",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "no",
+     "7": "no",
+     "8": "unknown",
+     "9": "no",
+     "10": "no",
+     "11": "no"
+    },
+    "3": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.015519999999999999,
+     "seconds": 6.694,
+     "output": 946
+    }
+   ]
+  },
+  "dffa51d4440e80a48dcb08e50176d3a2d0da179a": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "no",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "yes",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown"
+    },
+    "3": {
+     "1": "unknown",
+     "2": "yes",
+     "3": "yes",
+     "4": "no",
+     "5": "yes"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.01275,
+     "seconds": 5.995,
+     "output": 741
+    }
+   ]
+  },
+  "8bd298614f6a9bab79ce22e9243c25f6ac1c7dab": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "no",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "no",
+     "7": "yes",
+     "8": "unknown",
+     "9": "unknown"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "no",
+     "3": "no",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "no",
+     "7": "no",
+     "8": "unknown",
+     "9": "unknown"
+    },
+    "3": {
+     "1": "unknown",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.016804,
+     "seconds": 7.725,
+     "output": 1126
+    }
+   ]
+  },
+  "804a82b02e80cced6150f5a4d2c4664e2079b3d4": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "yes",
+     "3": "yes",
+     "4": "yes",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "no",
+     "8": "yes",
+     "9": "yes",
+     "10": "unknown",
+     "11": "yes",
+     "12": "yes",
+     "13": "yes",
+     "14": "unknown",
+     "15": "yes"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "yes",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown"
+    },
+    "3": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "no",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.017578,
+     "seconds": 8.341,
+     "output": 1103
+    }
+   ]
+  },
+  "37df6e9609da4ab3ea30416c03a2e2057e4cb087": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "no",
+     "3": "yes",
+     "4": "no",
+     "5": "no"
+    },
+    "2": {
+     "1": "no",
+     "2": "unknown",
+     "3": "no",
+     "4": "unknown",
+     "5": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "yes",
+     "3": "yes",
+     "4": "yes",
+     "5": "yes"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.007596,
+     "seconds": 2.375,
+     "output": 238
+    }
+   ]
+  },
+  "11ffab95dea1307297bacc470bd950312f0752ae": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "no",
+     "3": "yes",
+     "4": "no",
+     "5": "no",
+     "6": "no",
+     "7": "no",
+     "8": "no",
+     "9": "yes",
+     "10": "no",
+     "11": "no",
+     "12": "no",
+     "13": "yes",
+     "14": "no"
+    },
+    "2": {
+     "1": "no",
+     "2": "no",
+     "3": "no",
+     "4": "yes",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "no",
+     "8": "no",
+     "9": "no",
+     "10": "yes",
+     "11": "no",
+     "12": "no",
+     "13": "no",
+     "14": "yes"
+    },
+    "3": {
+     "1": "no",
+     "2": "no",
+     "3": "no",
+     "4": "no",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "no",
+     "8": "no",
+     "9": "no",
+     "10": "no",
+     "11": "no",
+     "12": "no",
+     "13": "no",
+     "14": "no"
+    },
+    "4": {
+     "1": "no",
+     "2": "yes",
+     "3": "no",
+     "4": "no",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "no",
+     "8": "yes",
+     "9": "no",
+     "10": "no",
+     "11": "no",
+     "12": "yes",
+     "13": "no",
+     "14": "no"
+    },
+    "5": {
+     "1": "yes",
+     "2": "no",
+     "3": "no",
+     "4": "no",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "yes",
+     "8": "no",
+     "9": "no",
+     "10": "no",
+     "11": "yes",
+     "12": "no",
+     "13": "no",
+     "14": "no"
+    },
+    "6": {
+     "1": "no",
+     "2": "no",
+     "3": "yes",
+     "4": "no",
+     "5": "yes",
+     "6": "yes",
+     "7": "no",
+     "8": "no",
+     "9": "yes",
+     "10": "no",
+     "11": "no",
+     "12": "no",
+     "13": "yes",
+     "14": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.017392,
+     "seconds": 6.531,
+     "output": 966
+    }
+   ]
+  },
+  "6caf9133bae99483d1b08da7c20158a258a69eb6": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "yes",
+     "3": "yes",
+     "4": "yes",
+     "5": "yes",
+     "6": "yes",
+     "7": "yes",
+     "8": "yes",
+     "9": "yes",
+     "10": "yes",
+     "11": "yes"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "yes",
+     "3": "unknown",
+     "4": "yes",
+     "5": "yes",
+     "6": "unknown",
+     "7": "yes",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.015127999999999999,
+     "seconds": 6.896,
+     "output": 938
+    }
+   ]
+  },
+  "99b44e48be0094a0e470b1ad321af5eb912384d0": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "no",
+     "3": "unknown",
+     "4": "no",
+     "5": "no"
+    },
+    "2": {
+     "1": "no",
+     "2": "yes",
+     "3": "no",
+     "4": "yes",
+     "5": "yes"
+    },
+    "3": {
+     "1": "yes",
+     "2": "yes",
+     "3": "yes",
+     "4": "yes",
+     "5": "yes"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.008888,
+     "seconds": 3.29,
+     "output": 378
+    }
+   ]
+  },
+  "1c807a7f8f756278846600ce17b5f0277ef54381": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "yes",
+     "3": "unknown",
+     "4": "yes",
+     "5": "unknown",
+     "6": "yes",
+     "7": "yes",
+     "8": "unknown"
+    },
+    "2": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "no",
+     "5": "unknown",
+     "6": "no",
+     "7": "unknown",
+     "8": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "no",
+     "3": "no",
+     "4": "yes",
+     "5": "no",
+     "6": "yes",
+     "7": "no",
+     "8": "no"
+    },
+    "4": {
+     "1": "yes",
+     "2": "no",
+     "3": "yes",
+     "4": "yes",
+     "5": "unknown",
+     "6": "yes",
+     "7": "no",
+     "8": "yes"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.011005999999999998,
+     "seconds": 3.811,
+     "output": 539
+    }
+   ]
+  },
+  "a8e12279a8a53c1722767c4fbdbdd378e5e43313": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "yes",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "yes",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown",
+     "18": "unknown",
+     "19": "unknown",
+     "20": "unknown"
+    },
+    "2": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "no",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "no",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown",
+     "18": "unknown",
+     "19": "unknown",
+     "20": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "no",
+     "5": "yes",
+     "6": "yes",
+     "7": "unknown",
+     "8": "no",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "yes",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "no",
+     "17": "unknown",
+     "18": "unknown",
+     "19": "unknown",
+     "20": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.015394000000000001,
+     "seconds": 5.924,
+     "output": 865
+    }
+   ]
+  },
+  "ec02b514803c4ba4f91e21344054f0e9d3602a23": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "no",
+     "3": "no",
+     "4": "no",
+     "5": "yes",
+     "6": "no",
+     "7": "no",
+     "8": "no"
+    },
+    "2": {
+     "1": "no",
+     "2": "no",
+     "3": "no",
+     "4": "yes",
+     "5": "no",
+     "6": "no",
+     "7": "no",
+     "8": "yes"
+    },
+    "3": {
+     "1": "no",
+     "2": "no",
+     "3": "yes",
+     "4": "no",
+     "5": "no",
+     "6": "no",
+     "7": "yes",
+     "8": "no"
+    },
+    "4": {
+     "1": "no",
+     "2": "no",
+     "3": "no",
+     "4": "no",
+     "5": "no",
+     "6": "no",
+     "7": "no",
+     "8": "no"
+    },
+    "5": {
+     "1": "no",
+     "2": "yes",
+     "3": "no",
+     "4": "no",
+     "5": "no",
+     "6": "yes",
+     "7": "no",
+     "8": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.009914,
+     "seconds": 2.687,
+     "output": 375
+    }
+   ]
+  },
+  "0a5f519d6fc67082998702cce0c0d0be65875b16": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown",
+     "18": "unknown"
+    },
+    "2": {
+     "1": "no",
+     "2": "unknown",
+     "3": "yes",
+     "4": "yes",
+     "5": "yes",
+     "6": "unknown",
+     "7": "no",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "yes",
+     "11": "yes",
+     "12": "yes",
+     "13": "unknown",
+     "14": "no",
+     "15": "yes",
+     "16": "yes",
+     "17": "yes",
+     "18": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "yes",
+     "4": "yes",
+     "5": "yes",
+     "6": "unknown",
+     "7": "yes",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "yes",
+     "11": "yes",
+     "12": "yes",
+     "13": "unknown",
+     "14": "yes",
+     "15": "yes",
+     "16": "yes",
+     "17": "yes",
+     "18": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.017060000000000002,
+     "seconds": 6.704,
+     "output": 984
+    }
+   ]
+  },
+  "f0b84e1f721f15f5db13d4a6069db76650d6bf0d": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "no",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "no",
+     "7": "no",
+     "8": "yes",
+     "9": "yes",
+     "10": "no",
+     "11": "no"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown"
+    },
+    "3": {
+     "1": "no",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "no",
+     "7": "yes",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "yes",
+     "11": "no"
+    },
+    "4": {
+     "1": "no",
+     "2": "no",
+     "3": "no",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "no",
+     "7": "no",
+     "8": "no",
+     "9": "no",
+     "10": "no",
+     "11": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.013083999999999998,
+     "seconds": 4.978,
+     "output": 678
+    }
+   ]
+  },
+  "21ecb6d5b5856e513a78314773a1d98520850228": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "no",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "no",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown"
+    },
+    "2": {
+     "1": "yes",
+     "2": "yes",
+     "3": "yes",
+     "4": "unknown",
+     "5": "yes",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "yes",
+     "9": "yes",
+     "10": "yes",
+     "11": "unknown",
+     "12": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "no",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "yes",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "yes",
+     "9": "no",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown"
+    },
+    "4": {
+     "1": "yes",
+     "2": "yes",
+     "3": "no",
+     "4": "unknown",
+     "5": "yes",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "yes",
+     "9": "yes",
+     "10": "no",
+     "11": "unknown",
+     "12": "unknown"
+    },
+    "5": {
+     "1": "yes",
+     "2": "yes",
+     "3": "yes",
+     "4": "no",
+     "5": "yes",
+     "6": "no",
+     "7": "no",
+     "8": "yes",
+     "9": "yes",
+     "10": "yes",
+     "11": "no",
+     "12": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.016442000000000002,
+     "seconds": 6.658,
+     "output": 947
+    }
+   ]
+  },
+  "bcfffd52c77fe637de5068e37f22911ba28910fd": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "yes",
+     "3": "yes"
+    },
+    "2": {
+     "1": "yes",
+     "2": "no",
+     "3": "yes"
+    },
+    "3": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.01029,
+     "seconds": 4.376,
+     "output": 523
+    }
+   ]
+  },
+  "9e50dd5ac16aba9c7b61d2a051a3146fc182a203": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "yes",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "yes",
+     "9": "no",
+     "10": "yes",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "no",
+     "16": "unknown",
+     "17": "unknown"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "yes",
+     "9": "no",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "no",
+     "16": "unknown",
+     "17": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.015792,
+     "seconds": 6.727,
+     "output": 914
+    }
+   ]
+  },
+  "c310b78c0236d73937aa88bcb8f50f9fb76e02b2": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "no",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown"
+    },
+    "2": {
+     "1": "yes",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "no",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "no",
+     "9": "no",
+     "10": "no",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown"
+    },
+    "4": {
+     "1": "yes",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "yes",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "yes",
+     "9": "no",
+     "10": "no",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown"
+    },
+    "5": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown"
+    },
+    "6": {
+     "1": "yes",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "yes",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "no",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.020474,
+     "seconds": 8.476,
+     "output": 1163
+    }
+   ]
+  },
+  "0cf7287d9eaa8a88038d10d068e13b78cfecf0d5": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "no",
+     "3": "yes",
+     "4": "yes",
+     "5": "yes",
+     "6": "no",
+     "7": "yes"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "no",
+     "3": "yes",
+     "4": "no",
+     "5": "unknown",
+     "6": "no",
+     "7": "no"
+    },
+    "3": {
+     "1": "unknown",
+     "2": "yes",
+     "3": "no",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "yes",
+     "7": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.01043,
+     "seconds": 4.581,
+     "output": 515
+    }
+   ]
+  },
+  "e7e47ea8e2330ce7ed13e3bd2f082cf955e4e7a7": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "yes",
+     "3": "yes",
+     "4": "unknown",
+     "5": "no",
+     "6": "unknown",
+     "7": "yes",
+     "8": "yes",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "yes",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "no",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "yes",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "yes",
+     "17": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "yes",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "yes",
+     "12": "unknown",
+     "13": "yes",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown"
+    },
+    "4": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "no",
+     "5": "no",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "no",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.026284000000000002,
+     "seconds": 12.17,
+     "output": 1890
+    }
+   ]
+  },
+  "7df5767df863752bcaa573688dd09133944100ca": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown"
+    },
+    "2": {
+     "1": "yes",
+     "2": "no",
+     "3": "no",
+     "4": "no"
+    },
+    "3": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown"
+    },
+    "4": {
+     "1": "no",
+     "2": "no",
+     "3": "no",
+     "4": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.009899999999999999,
+     "seconds": 3.545,
+     "output": 422
+    }
+   ]
+  },
+  "d40b71a1a616e9099b8c7c11a9ae3da877b8240e": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "no",
+     "3": "yes",
+     "4": "no"
+    },
+    "2": {
+     "1": "no",
+     "2": "yes",
+     "3": "no",
+     "4": "yes"
+    },
+    "3": {
+     "1": "unknown",
+     "2": "yes",
+     "3": "unknown",
+     "4": "yes"
+    },
+    "4": {
+     "1": "no",
+     "2": "no",
+     "3": "no",
+     "4": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.00988,
+     "seconds": 3.728,
+     "output": 432
+    }
+   ]
+  },
+  "6e1a34c184b0bc6bdd033ad0780a5f6a66cbc633": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "no",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "no",
+     "4": "no",
+     "5": "unknown",
+     "6": "no",
+     "7": "no",
+     "8": "no",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "no",
+     "16": "no",
+     "17": "no"
+    },
+    "3": {
+     "1": "yes",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "yes",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.020124000000000003,
+     "seconds": 9.207,
+     "output": 1314
+    }
+   ]
+  },
+  "e61ae6e3d9eeb217d1a14a23296dcb45f1c99222": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "no",
+     "5": "yes",
+     "6": "yes",
+     "7": "unknown",
+     "8": "no",
+     "9": "yes",
+     "10": "yes",
+     "11": "unknown",
+     "12": "yes"
+    },
+    "2": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "no",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "no",
+     "12": "unknown"
+    },
+    "3": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "no",
+     "11": "unknown",
+     "12": "no"
+    },
+    "4": {
+     "1": "no",
+     "2": "yes",
+     "3": "yes",
+     "4": "yes",
+     "5": "unknown",
+     "6": "no",
+     "7": "yes",
+     "8": "yes",
+     "9": "unknown",
+     "10": "no",
+     "11": "yes",
+     "12": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.01627,
+     "seconds": 8.228,
+     "output": 989
+    }
+   ]
+  },
+  "73f3c09505d0fccc97a74a68b007e957139a5d45": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "no",
+     "3": "no",
+     "4": "unknown",
+     "5": "no",
+     "6": "unknown",
+     "7": "no"
+    },
+    "2": {
+     "1": "no",
+     "2": "yes",
+     "3": "yes",
+     "4": "yes",
+     "5": "yes",
+     "6": "yes",
+     "7": "yes"
+    },
+    "3": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.017026000000000003,
+     "seconds": 8.655,
+     "output": 1159
+    }
+   ]
+  },
+  "4c4ef3025b7a7f1faf1f5d6c0df40b1972cce03f": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "no",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "no",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "no",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown",
+     "18": "unknown"
+    },
+    "2": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown",
+     "18": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "yes",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "yes",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown",
+     "18": "unknown"
+    },
+    "4": {
+     "1": "yes",
+     "2": "no",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "yes",
+     "7": "yes",
+     "8": "no",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "yes",
+     "14": "no",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown",
+     "18": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.025902,
+     "seconds": 12.82,
+     "output": 1829
+    }
+   ]
+  },
+  "3d1d4fcbcf2bd8109cdbfba02be5af173d1618e5": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "yes",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "yes",
+     "15": "unknown",
+     "16": "unknown"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "no",
+     "3": "yes",
+     "4": "unknown",
+     "5": "yes",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "yes",
+     "12": "yes",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "yes",
+     "16": "yes"
+    },
+    "3": {
+     "1": "yes",
+     "2": "no",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "yes",
+     "7": "yes",
+     "8": "yes",
+     "9": "unknown",
+     "10": "no",
+     "11": "unknown",
+     "12": "no",
+     "13": "yes",
+     "14": "no",
+     "15": "unknown",
+     "16": "no"
+    },
+    "4": {
+     "1": "unknown",
+     "2": "no",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "no",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.024578,
+     "seconds": 10.642,
+     "output": 1715
+    }
+   ]
+  },
+  "d3e0e01354295bca50c59e1b6f7bf6dc093fe6ba": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown"
+    },
+    "2": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown"
+    },
+    "3": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.012146,
+     "seconds": 4.811,
+     "output": 673
+    }
+   ]
+  },
+  "3bd16db3b618a4b29fec60ebf8961131e9bf83bc": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown"
+    },
+    "3": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.012714,
+     "seconds": 5.722,
+     "output": 685
+    }
+   ]
+  },
+  "117ef3536eb23aabd03f420e058430f18781b361": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "yes",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown"
+    },
+    "2": {
+     "1": "yes",
+     "2": "no",
+     "3": "no",
+     "4": "unknown",
+     "5": "unknown"
+    },
+    "3": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "no",
+     "5": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.009158,
+     "seconds": 3.595,
+     "output": 383
+    }
+   ]
+  },
+  "e675e6273690fd2be00b04074feb65bd1b9be3cf": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown"
+    },
+    "2": {
+     "1": "yes",
+     "2": "yes",
+     "3": "no",
+     "4": "yes",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "yes",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown"
+    },
+    "4": {
+     "1": "yes",
+     "2": "yes",
+     "3": "no",
+     "4": "no",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.015428,
+     "seconds": 6.651,
+     "output": 960
+    }
+   ]
+  },
+  "7d01ebc13a82404a97147b31e8f435cf86a40a2d": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "no"
+    },
+    "2": {
+     "1": "yes",
+     "2": "no"
+    },
+    "3": {
+     "1": "no",
+     "2": "yes"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.006346000000000001,
+     "seconds": 1.693,
+     "output": 149
+    }
+   ]
+  },
+  "7231f332f094125962d475e0f31a2d63fb032edc": {
+   "reply": {
+    "1": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "yes",
+     "4": "no",
+     "5": "no",
+     "6": "unknown",
+     "7": "yes",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "yes",
+     "11": "no",
+     "12": "no",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "yes",
+     "16": "no",
+     "17": "no"
+    },
+    "2": {
+     "1": "no",
+     "2": "unknown",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "no",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "yes",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "yes",
+     "16": "unknown",
+     "17": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "yes",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "yes",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "yes",
+     "16": "unknown",
+     "17": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.016164,
+     "seconds": 6.989,
+     "output": 958
+    }
+   ]
+  },
+  "4a82abeca4b39fb6ada731389bf76480493b98a7": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "no",
+     "6": "yes",
+     "7": "yes",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "yes"
+    },
+    "2": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "no",
+     "6": "yes",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown"
+    },
+    "3": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "yes",
+     "6": "yes",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "yes",
+     "11": "yes",
+     "12": "unknown"
+    },
+    "4": {
+     "1": "no",
+     "2": "no",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "no",
+     "6": "no",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.021294,
+     "seconds": 10.2,
+     "output": 1523
+    }
+   ]
+  },
+  "a5a1987df8d343b2b026765f5da50326499f45f4": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "no",
+     "3": "yes",
+     "4": "yes",
+     "5": "unknown",
+     "6": "no",
+     "7": "no",
+     "8": "yes",
+     "9": "yes",
+     "10": "unknown",
+     "11": "no",
+     "12": "yes",
+     "13": "unknown"
+    },
+    "2": {
+     "1": "yes",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "yes",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "yes",
+     "12": "unknown",
+     "13": "unknown"
+    },
+    "3": {
+     "1": "no",
+     "2": "no",
+     "3": "unknown",
+     "4": "no",
+     "5": "no",
+     "6": "no",
+     "7": "no",
+     "8": "unknown",
+     "9": "no",
+     "10": "no",
+     "11": "no",
+     "12": "no",
+     "13": "no"
+    },
+    "4": {
+     "1": "no",
+     "2": "no",
+     "3": "unknown",
+     "4": "no",
+     "5": "yes",
+     "6": "no",
+     "7": "no",
+     "8": "unknown",
+     "9": "no",
+     "10": "yes",
+     "11": "no",
+     "12": "no",
+     "13": "yes"
+    },
+    "5": {
+     "1": "no",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "no",
+     "7": "yes",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "no",
+     "12": "unknown",
+     "13": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.018908,
+     "seconds": 7.953,
+     "output": 1124
+    }
+   ]
+  },
+  "f942e5c481ed293de83523f82c35cdb60d7b1c64": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "yes",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "yes",
+     "8": "no"
+    },
+    "2": {
+     "1": "no",
+     "2": "yes",
+     "3": "unknown",
+     "4": "no",
+     "5": "yes",
+     "6": "unknown",
+     "7": "no",
+     "8": "yes"
+    },
+    "3": {
+     "1": "no",
+     "2": "no",
+     "3": "unknown",
+     "4": "no",
+     "5": "no",
+     "6": "unknown",
+     "7": "no",
+     "8": "no"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.014956,
+     "seconds": 7.348,
+     "output": 890
+    }
+   ]
+  },
+  "d90548b369b253425a0463da3533a80885d1fb17": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "no",
+     "3": "no",
+     "4": "yes",
+     "5": "unknown",
+     "6": "no",
+     "7": "no",
+     "8": "no",
+     "9": "yes",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "no",
+     "14": "unknown"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "no",
+     "3": "no",
+     "4": "no",
+     "5": "yes",
+     "6": "no",
+     "7": "no",
+     "8": "no",
+     "9": "no",
+     "10": "yes",
+     "11": "yes",
+     "12": "unknown",
+     "13": "no",
+     "14": "yes"
+    },
+    "3": {
+     "1": "unknown",
+     "2": "no",
+     "3": "no",
+     "4": "no",
+     "5": "no",
+     "6": "no",
+     "7": "no",
+     "8": "no",
+     "9": "no",
+     "10": "no",
+     "11": "no",
+     "12": "unknown",
+     "13": "no",
+     "14": "no"
+    },
+    "4": {
+     "1": "unknown",
+     "2": "yes",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "yes",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown"
+    },
+    "5": {
+     "1": "no",
+     "2": "no",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "no",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "no",
+     "13": "unknown",
+     "14": "unknown"
+    },
+    "6": {
+     "1": "yes",
+     "2": "no",
+     "3": "yes",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "no",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "yes",
+     "13": "unknown",
+     "14": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.018614,
+     "seconds": 7.025,
+     "output": 1107
+    }
+   ]
+  },
+  "2884b38c52fb3b538569756bbac7269963aa638d": {
+   "reply": {
+    "1": {
+     "1": "no",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "no",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "no",
+     "10": "unknown"
+    },
+    "2": {
+     "1": "yes",
+     "2": "yes",
+     "3": "yes",
+     "4": "yes",
+     "5": "yes",
+     "6": "yes",
+     "7": "yes",
+     "8": "yes",
+     "9": "yes",
+     "10": "yes"
+    },
+    "3": {
+     "1": "yes",
+     "2": "yes",
+     "3": "yes",
+     "4": "no",
+     "5": "yes",
+     "6": "yes",
+     "7": "yes",
+     "8": "no",
+     "9": "yes",
+     "10": "yes"
+    },
+    "4": {
+     "1": "yes",
+     "2": "no",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "yes",
+     "6": "no",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "yes",
+     "10": "no"
+    },
+    "5": {
+     "1": "yes",
+     "2": "yes",
+     "3": "no",
+     "4": "unknown",
+     "5": "yes",
+     "6": "yes",
+     "7": "no",
+     "8": "unknown",
+     "9": "yes",
+     "10": "yes"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.014249999999999999,
+     "seconds": 4.827,
+     "output": 633
+    }
+   ]
+  },
+  "ae115361e50087714ca782052f02370e21b90227": {
+   "reply": {
+    "1": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "yes",
+     "9": "yes",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown",
+     "18": "unknown"
+    },
+    "2": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "yes",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown",
+     "18": "unknown"
+    },
+    "3": {
+     "1": "unknown",
+     "2": "unknown",
+     "3": "unknown",
+     "4": "unknown",
+     "5": "unknown",
+     "6": "unknown",
+     "7": "unknown",
+     "8": "unknown",
+     "9": "unknown",
+     "10": "unknown",
+     "11": "unknown",
+     "12": "unknown",
+     "13": "unknown",
+     "14": "unknown",
+     "15": "unknown",
+     "16": "unknown",
+     "17": "unknown",
+     "18": "unknown"
+    }
+   },
+   "calls": [
+    {
+     "usd": 0.019046,
+     "seconds": 8.002,
+     "output": 1179
+    }
+   ]
+  }
+ },
+ "known facts direct": {
+  "51babca010f4b993d19f9162c906be6ea42748e2": {
+   "reply": {
+    "1": "yes",
+    "2": "no",
+    "3": "yes",
+    "4": "yes",
+    "5": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0004937,
+     "seconds": 1.697,
+     "output": 283
+    }
+   ]
+  },
+  "f8460eb1e4b4bbceedc3e383752eefbe8e14d44f": {
+   "reply": {
+    "1": "yes",
+    "2": "yes",
+    "3": "no",
+    "4": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.0004156,
+     "seconds": 1.913,
+     "output": 254
+    }
+   ]
+  },
+  "0b47842b7acbd8a4213a705cdb35d1b14a29da78": {
+   "reply": {
+    "case 1": "yes",
+    "case 2": "no",
+    "case 3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0003865,
+     "seconds": 1.648,
+     "output": 243
+    }
+   ]
+  },
+  "dffa51d4440e80a48dcb08e50176d3a2d0da179a": {
+   "reply": {
+    "case 1": "no",
+    "case 2": "no",
+    "case 3": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.00039430000000000004,
+     "seconds": 1.616,
+     "output": 277
+    }
+   ]
+  },
+  "8bd298614f6a9bab79ce22e9243c25f6ac1c7dab": {
+   "reply": {
+    "1": "yes",
+    "2": "no",
+    "3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0004496,
+     "seconds": 2.21,
+     "output": 388
+    }
+   ]
+  },
+  "804a82b02e80cced6150f5a4d2c4664e2079b3d4": {
+   "reply": {
+    "1": "yes",
+    "2": "yes",
+    "3": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.00038409999999999996,
+     "seconds": 1.49,
+     "output": 225
+    }
+   ]
+  },
+  "37df6e9609da4ab3ea30416c03a2e2057e4cb087": {
+   "reply": {
+    "case number 1": "no",
+    "case number 2": "no",
+    "case number 3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0002952,
+     "seconds": 0.975,
+     "output": 106
+    }
+   ]
+  },
+  "11ffab95dea1307297bacc470bd950312f0752ae": {
+   "reply": {
+    "1": "no",
+    "2": "no",
+    "3": "no",
+    "4": "no",
+    "5": "no",
+    "6": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0005109,
+     "seconds": 2.074,
+     "output": 359
+    }
+   ]
+  },
+  "6caf9133bae99483d1b08da7c20158a258a69eb6": {
+   "reply": {
+    "1": "yes",
+    "2": "no",
+    "3": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.000353,
+     "seconds": 1.491,
+     "output": 190
+    }
+   ]
+  },
+  "99b44e48be0094a0e470b1ad321af5eb912384d0": {
+   "reply": {
+    "1": "no",
+    "2": "no",
+    "3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0003011,
+     "seconds": 0.913,
+     "output": 97
+    }
+   ]
+  },
+  "1c807a7f8f756278846600ce17b5f0277ef54381": {
+   "reply": {
+    "1": "yes",
+    "2": "no",
+    "3": "no",
+    "4": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0003415,
+     "seconds": 1.271,
+     "output": 159
+    }
+   ]
+  },
+  "a8e12279a8a53c1722767c4fbdbdd378e5e43313": {
+   "reply": {
+    "1": "no",
+    "2": "no",
+    "3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.00035820000000000003,
+     "seconds": 1.269,
+     "output": 158
+    }
+   ]
+  },
+  "ec02b514803c4ba4f91e21344054f0e9d3602a23": {
+   "reply": {
+    "1": "yes",
+    "2": "yes",
+    "3": "yes",
+    "4": "no",
+    "5": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.00045540000000000006,
+     "seconds": 1.738,
+     "output": 322
+    }
+   ]
+  },
+  "0a5f519d6fc67082998702cce0c0d0be65875b16": {
+   "reply": {
+    "case number": "no",
+    "case 2": "no",
+    "case 3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0004917,
+     "seconds": 2.504,
+     "output": 463
+    },
+    {
+     "usd": 0.00037147,
+     "seconds": 3.519,
+     "output": 446
+    }
+   ]
+  },
+  "f0b84e1f721f15f5db13d4a6069db76650d6bf0d": {
+   "reply": {
+    "1": "yes",
+    "2": "yes",
+    "3": "yes",
+    "4": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.0003792,
+     "seconds": 1.366,
+     "output": 210
+    }
+   ]
+  },
+  "21ecb6d5b5856e513a78314773a1d98520850228": {
+   "reply": {
+    "1": "no",
+    "2": "yes",
+    "3": "no",
+    "4": "yes",
+    "5": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.00047450000000000004,
+     "seconds": 2.115,
+     "output": 329
+    }
+   ]
+  },
+  "bcfffd52c77fe637de5068e37f22911ba28910fd": {
+   "reply": {
+    "case 1": "yes",
+    "case 2": "no",
+    "case 3": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.0002667,
+     "seconds": 0.67,
+     "output": 29
+    }
+   ]
+  },
+  "9e50dd5ac16aba9c7b61d2a051a3146fc182a203": {
+   "reply": {
+    "1": "yes",
+    "2": "no",
+    "3": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.0004485,
+     "seconds": 2.227,
+     "output": 355
+    }
+   ]
+  },
+  "c310b78c0236d73937aa88bcb8f50f9fb76e02b2": {
+   "reply": {
+    "1": "no",
+    "2": "no",
+    "3": "no",
+    "4": "yes",
+    "5": "no",
+    "6": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0009532,
+     "seconds": 9.049,
+     "output": 1184
+    }
+   ]
+  },
+  "0cf7287d9eaa8a88038d10d068e13b78cfecf0d5": {
+   "reply": {
+    "1": "yes",
+    "2": "no",
+    "3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0003475,
+     "seconds": 1.999,
+     "output": 191
+    }
+   ]
+  },
+  "e7e47ea8e2330ce7ed13e3bd2f082cf955e4e7a7": {
+   "reply": {
+    "1": "yes",
+    "2": "yes",
+    "3": "yes",
+    "4": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.0003639,
+     "seconds": 1.183,
+     "output": 155
+    }
+   ]
+  },
+  "7df5767df863752bcaa573688dd09133944100ca": {
+   "reply": {
+    "1": "yes",
+    "2": "no",
+    "3": "no",
+    "4": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.0003704,
+     "seconds": 1.285,
+     "output": 182
+    }
+   ]
+  },
+  "d40b71a1a616e9099b8c7c11a9ae3da877b8240e": {
+   "reply": {
+    "case 1": "yes",
+    "case 2": "yes",
+    "case 3": "yes",
+    "case 4": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.0004018,
+     "seconds": 1.672,
+     "output": 268
+    }
+   ]
+  },
+  "6e1a34c184b0bc6bdd033ad0780a5f6a66cbc633": {
+   "reply": {
+    "1": "no",
+    "2": "no",
+    "3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0003331,
+     "seconds": 2.461,
+     "output": 105
+    }
+   ]
+  },
+  "e61ae6e3d9eeb217d1a14a23296dcb45f1c99222": {
+   "reply": {
+    "1": "yes",
+    "2": "yes",
+    "3": "no",
+    "4": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.00035940000000000006,
+     "seconds": 2.746,
+     "output": 130
+    }
+   ]
+  },
+  "73f3c09505d0fccc97a74a68b007e957139a5d45": {
+   "reply": {
+    "case 1": "no",
+    "case 2": "yes",
+    "case 3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0003195,
+     "seconds": 2.145,
+     "output": 125
+    }
+   ]
+  },
+  "4c4ef3025b7a7f1faf1f5d6c0df40b1972cce03f": {
+   "reply": {
+    "1": "no",
+    "2": "no",
+    "3": "yes",
+    "4": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0005103,
+     "seconds": 2.744,
+     "output": 425
+    }
+   ]
+  },
+  "3d1d4fcbcf2bd8109cdbfba02be5af173d1618e5": {
+   "reply": {
+    "1": "yes",
+    "2": "yes",
+    "3": "yes",
+    "4": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.00033050000000000006,
+     "seconds": 0.84,
+     "output": 31
+    }
+   ]
+  },
+  "d3e0e01354295bca50c59e1b6f7bf6dc093fe6ba": {
+   "reply": {
+    "1": "yes",
+    "2": "no",
+    "3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0005397,
+     "seconds": 3.223,
+     "output": 601
+    }
+   ]
+  },
+  "3bd16db3b618a4b29fec60ebf8961131e9bf83bc": {
+   "reply": {
+    "case 1": "yes",
+    "case 2": "no",
+    "case 3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0004068,
+     "seconds": 1.629,
+     "output": 274
+    }
+   ]
+  },
+  "117ef3536eb23aabd03f420e058430f18781b361": {
+   "reply": {
+    "case 1": "yes",
+    "case 2": "no",
+    "case 3": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.0003231,
+     "seconds": 1.019,
+     "output": 135
+    }
+   ]
+  },
+  "e675e6273690fd2be00b04074feb65bd1b9be3cf": {
+   "reply": {
+    "1": "yes",
+    "2": "yes",
+    "3": "yes",
+    "4": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.0004251000000000001,
+     "seconds": 1.838,
+     "output": 315
+    }
+   ]
+  },
+  "7d01ebc13a82404a97147b31e8f435cf86a40a2d": {
+   "reply": {
+    "case 1": "no",
+    "case 2": "yes",
+    "case 3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0003078,
+     "seconds": 1.09,
+     "output": 128
+    }
+   ]
+  },
+  "7231f332f094125962d475e0f31a2d63fb032edc": {
+   "reply": {
+    "1": "no",
+    "2": "no",
+    "3": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0003548,
+     "seconds": 1.472,
+     "output": 174
+    }
+   ]
+  },
+  "4a82abeca4b39fb6ada731389bf76480493b98a7": {
+   "reply": {
+    "1": "yes",
+    "2": "no",
+    "3": "yes",
+    "4": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.00037870000000000004,
+     "seconds": 1.545,
+     "output": 215
+    }
+   ]
+  },
+  "a5a1987df8d343b2b026765f5da50326499f45f4": {
+   "reply": {
+    "1": "yes",
+    "2": "yes",
+    "3": "no",
+    "4": "yes",
+    "5": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0004595,
+     "seconds": 1.548,
+     "output": 245
+    }
+   ]
+  },
+  "f942e5c481ed293de83523f82c35cdb60d7b1c64": {
+   "reply": {
+    "1": "yes",
+    "2": "yes",
+    "3": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.0004037,
+     "seconds": 1.777,
+     "output": 297
+    }
+   ]
+  },
+  "d90548b369b253425a0463da3533a80885d1fb17": {
+   "reply": {
+    "case 1": "yes",
+    "case 2": "yes",
+    "case 3": "no",
+    "case 4": "yes",
+    "case 5": "no",
+    "case 6": "yes"
+   },
+   "calls": [
+    {
+     "usd": 0.0005817,
+     "seconds": 2.626,
+     "output": 485
+    }
+   ]
+  },
+  "2884b38c52fb3b538569756bbac7269963aa638d": {
+   "reply": {
+    "1": "no",
+    "2": "yes",
+    "3": "no",
+    "4": "no",
+    "5": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.000435,
+     "seconds": 1.337,
+     "output": 156
+    }
+   ]
+  },
+  "ae115361e50087714ca782052f02370e21b90227": {
+   "reply": {
+    "1": "yes",
+    "2": "no",
+    "3": "no"
+   },
+   "calls": [
+    {
+     "usd": 0.0004517,
+     "seconds": 2.003,
+     "output": 373
+    }
+   ]
+  }
  }
 }

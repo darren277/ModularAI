@@ -1,0 +1,2140 @@
+{
+ "51babca010f4b993d19f9162c906be6ea42748e2": [
+  {
+   "facts": [
+    [
+     "Are you a second preference immigrant worker, meaning: are you a member of a profession that requires an advanced degree?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you a second preference immigrant worker, meaning: are you a member of a profession that requires an advanced degree?",
+     "No"
+    ],
+    [
+     "Do you have exceptional ability in the sciences, arts, or business?",
+     "No"
+    ],
+    [
+     "Are you seeking a national interest waiver?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you a second preference immigrant worker, meaning: are you a member of a profession that requires an advanced degree?",
+     "No"
+    ],
+    [
+     "Do you have exceptional ability in the sciences, arts, or business?",
+     "No"
+    ],
+    [
+     "Are you seeking a national interest waiver?",
+     "Yes"
+    ],
+    [
+     "Are you a Are a member of a profession that requires an advanced degree",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you a second preference immigrant worker, meaning: are you a member of a profession that requires an advanced degree?",
+     "No"
+    ],
+    [
+     "Do you have exceptional ability in the sciences, arts, or business?",
+     "No"
+    ],
+    [
+     "Are you seeking a national interest waiver?",
+     "Yes"
+    ],
+    [
+     "Are you a Are a member of a profession that requires an advanced degree",
+     "No"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you a second preference immigrant worker, meaning: are you a member of a profession that requires an advanced degree?",
+     "No"
+    ],
+    [
+     "Do you have exceptional ability in the sciences, arts, or business?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "f8460eb1e4b4bbceedc3e383752eefbe8e14d44f": [
+  {
+   "facts": [
+    [
+     "Are you an agricultural producer?",
+     "No"
+    ],
+    [
+     "Are you an owner of non-industrial private forestland?",
+     "Yes"
+    ],
+    [
+     "Is the land cropland, rangeland, pastureland, non-industrial private forestland and other farm or ranch lands?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you an agricultural producer?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you an agricultural producer?",
+     "No"
+    ],
+    [
+     "Are you an owner of non-industrial private forestland?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you an agricultural producer?",
+     "No"
+    ],
+    [
+     "Are you an owner of non-industrial private forestland?",
+     "Yes"
+    ],
+    [
+     "Is the land cropland, rangeland, pastureland, non-industrial private forestland and other farm or ranch lands?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "0b47842b7acbd8a4213a705cdb35d1b14a29da78": [
+  {
+   "facts": [
+    [
+     "Do you want to purchase more than four plants and six ounces of usable marijuana?",
+     "Yes"
+    ],
+    [
+     "are you entered into the database?",
+     "Yes"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you want to purchase more than four plants and six ounces of usable marijuana?",
+     "Yes"
+    ],
+    [
+     "are you entered into the database?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you want to purchase more than four plants and six ounces of usable marijuana?",
+     "No"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "dffa51d4440e80a48dcb08e50176d3a2d0da179a": [
+  {
+   "facts": [
+    [
+     "Are your four plants for personal medical use?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are your four plants for personal medical use?",
+     "Yes"
+    ],
+    [
+     "Do you possess more than 6 ounces of usable marijuana produced from their plants?",
+     "No"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are your four plants for personal medical use?",
+     "Yes"
+    ],
+    [
+     "Do you possess more than 6 ounces of usable marijuana produced from their plants?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "8bd298614f6a9bab79ce22e9243c25f6ac1c7dab": [
+  {
+   "facts": [
+    [
+     "Do you live with your partner while they work abroad?",
+     "No"
+    ],
+    [
+     "Do you live in the UK while your partner works abroad?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Do you live with your partner while they work abroad?",
+     "No"
+    ],
+    [
+     "Do you live in the UK while your partner works abroad?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you live with your partner while they work abroad?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "804a82b02e80cced6150f5a4d2c4664e2079b3d4": [
+  {
+   "facts": [
+    [
+     "Are you an approved foster carer who is between placements but only for up to 52 weeks from the end of the last placement?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you an approved foster carer who is between placements but only for up to 52 weeks from the end of the last placement?",
+     "No"
+    ],
+    [
+     "Are you a newly appointment foster carer?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you an approved foster carer who is between placements but only for up to 52 weeks from the end of the last placement?",
+     "No"
+    ],
+    [
+     "Are you a newly appointment foster carer?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "37df6e9609da4ab3ea30416c03a2e2057e4cb087": [
+  {
+   "facts": [
+    [
+     "Is your business operated for profit?",
+     "Yes"
+    ],
+    [
+     "Does it fall within the size standards set by the SBA?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Is your business operated for profit?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Is your business operated for profit?",
+     "Yes"
+    ],
+    [
+     "Does it fall within the size standards set by the SBA?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "11ffab95dea1307297bacc470bd950312f0752ae": [
+  {
+   "facts": [
+    [
+     "Are you in Kosovo?",
+     "Yes"
+    ],
+    [
+     "Have you paid enough National Insurance contributions in the UK?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you in Kosovo?",
+     "No"
+    ],
+    [
+     "Are you in Macedonia?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you in Kosovo?",
+     "No"
+    ],
+    [
+     "Are you in Macedonia?",
+     "No"
+    ],
+    [
+     "Are you in the Channel Islands?",
+     "No"
+    ],
+    [
+     "Are you in Bosnia and Herzegovina?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you in Kosovo?",
+     "No"
+    ],
+    [
+     "Are you in Macedonia?",
+     "No"
+    ],
+    [
+     "Are you in the Channel Islands?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you in Kosovo?",
+     "No"
+    ],
+    [
+     "Are you in Macedonia?",
+     "No"
+    ],
+    [
+     "Are you in the Channel Islands?",
+     "No"
+    ],
+    [
+     "Are you in Bosnia and Herzegovina?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you in Kosovo?",
+     "Yes"
+    ],
+    [
+     "Have you paid enough National Insurance contributions in the UK?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "6caf9133bae99483d1b08da7c20158a258a69eb6": [
+  {
+   "facts": [
+    [
+     "Do you have limited income and resources?",
+     "Yes"
+    ],
+    [
+     "Do you have Medicare premiums, deductibles, copayments and coinsurance expenses?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Do you have limited income and resources?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you have limited income and resources?",
+     "Yes"
+    ],
+    [
+     "Do you have Medicare premiums, deductibles, copayments and coinsurance expenses?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "99b44e48be0094a0e470b1ad321af5eb912384d0": [
+  {
+   "facts": [
+    [
+     "Re you riding on public roads?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Re you riding on public roads?",
+     "Yes"
+    ],
+    [
+     "Are you 16 or under?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Re you riding on public roads?",
+     "Yes"
+    ],
+    [
+     "Are you 16 or under?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "1c807a7f8f756278846600ce17b5f0277ef54381": [
+  {
+   "facts": [
+    [
+     "Are you 25 or older?",
+     "Yes"
+    ],
+    [
+     "Are you a full time student?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you 25 or older?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you 25 or older?",
+     "Yes"
+    ],
+    [
+     "Are you a full time student?",
+     "No"
+    ],
+    [
+     "Are you an Australian Apprentice?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you 25 or older?",
+     "Yes"
+    ],
+    [
+     "Are you a full time student?",
+     "No"
+    ],
+    [
+     "Are you an Australian Apprentice?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "a8e12279a8a53c1722767c4fbdbdd378e5e43313": [
+  {
+   "facts": [
+    [
+     "Are you a resident of the state of Indiana?",
+     "Yes"
+    ],
+    [
+     "under 19 years of age or be a primary care giver with a child under the age of 19, not covered by health insurance (including Medicaid), and a U.S. national, citizen, legal alien, or permanent residen",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you a resident of the state of Indiana?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you a resident of the state of Indiana?",
+     "Yes"
+    ],
+    [
+     "under 19 years of age or be a primary care giver with a child under the age of 19, not covered by health insurance (including Medicaid), and a U.S. national, citizen, legal alien, or permanent residen",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "ec02b514803c4ba4f91e21344054f0e9d3602a23": [
+  {
+   "facts": [
+    [
+     "Are you in Cyprus?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you in Cyprus?",
+     "No"
+    ],
+    [
+     "Are you in Czech Republic?",
+     "No"
+    ],
+    [
+     "Are you in Denmark?",
+     "No"
+    ],
+    [
+     "Are you in Estonia?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you in Cyprus?",
+     "No"
+    ],
+    [
+     "Are you in Czech Republic?",
+     "No"
+    ],
+    [
+     "Are you in Denmark?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you in Cyprus?",
+     "No"
+    ],
+    [
+     "Are you in Czech Republic?",
+     "No"
+    ],
+    [
+     "Are you in Denmark?",
+     "No"
+    ],
+    [
+     "Are you in Estonia?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you in Cyprus?",
+     "No"
+    ],
+    [
+     "Are you in Czech Republic?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "0a5f519d6fc67082998702cce0c0d0be65875b16": [
+  {
+   "facts": [
+    [
+     "Is it under one ounce?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Is it under one ounce?",
+     "Yes"
+    ],
+    [
+     "Are you aged 21 or older?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Is it under one ounce?",
+     "Yes"
+    ],
+    [
+     "Are you aged 21 or older?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "f0b84e1f721f15f5db13d4a6069db76650d6bf0d": [
+  {
+   "facts": [
+    [
+     "Are you involved with the NRCS?",
+     "No"
+    ],
+    [
+     "Are you a conservation partner?",
+     "No"
+    ],
+    [
+     "Are you an agricultural producer?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you involved with the NRCS?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you involved with the NRCS?",
+     "No"
+    ],
+    [
+     "Are you a conservation partner?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you involved with the NRCS?",
+     "No"
+    ],
+    [
+     "Are you a conservation partner?",
+     "No"
+    ],
+    [
+     "Are you an agricultural producer?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "21ecb6d5b5856e513a78314773a1d98520850228": [
+  {
+   "facts": [
+    [
+     "Do you Reside in a state or the District of Columbia?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you Reside in a state or the District of Columbia?",
+     "Yes"
+    ],
+    [
+     "Are you age 65 or older?",
+     "Yes"
+    ],
+    [
+     "Do you receive Social Security Disability benefits?",
+     "Yes"
+    ],
+    [
+     "Do you have a disability or permanent kidney failure?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Do you Reside in a state or the District of Columbia?",
+     "Yes"
+    ],
+    [
+     "Are you age 65 or older?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you Reside in a state or the District of Columbia?",
+     "Yes"
+    ],
+    [
+     "Are you age 65 or older?",
+     "Yes"
+    ],
+    [
+     "Do you receive Social Security Disability benefits?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you Reside in a state or the District of Columbia?",
+     "Yes"
+    ],
+    [
+     "Are you age 65 or older?",
+     "Yes"
+    ],
+    [
+     "Do you receive Social Security Disability benefits?",
+     "Yes"
+    ],
+    [
+     "Do you have a disability or permanent kidney failure?",
+     "No"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "bcfffd52c77fe637de5068e37f22911ba28910fd": [
+  {
+   "facts": [
+    [
+     "Are you are aged 19 or over?",
+     "Yes"
+    ],
+    [
+     "Have you completed the first year of your apprenticeship?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you are aged 19 or over?",
+     "Yes"
+    ],
+    [
+     "Have you completed the first year of your apprenticeship?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you are aged 19 or over?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "9e50dd5ac16aba9c7b61d2a051a3146fc182a203": [
+  {
+   "facts": [
+    [
+     "Are you at least age 50 but not yet age 60?",
+     "Yes"
+    ],
+    [
+     "Have you been married to the deceased spousse for more than 9 months?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you at least age 50 but not yet age 60?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you at least age 50 but not yet age 60?",
+     "Yes"
+    ],
+    [
+     "Have you been married to the deceased spousse for more than 9 months?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "c310b78c0236d73937aa88bcb8f50f9fb76e02b2": [
+  {
+   "facts": [
+    [
+     "Are you a family farmer?",
+     "Yes"
+    ],
+    [
+     "Do you have a satisfactory history of meeting credit obligations?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you a family farmer?",
+     "Yes"
+    ],
+    [
+     "Do you have a satisfactory history of meeting credit obligations?",
+     "Yes"
+    ],
+    [
+     "Do you have a direct farm ownership loan?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you a family farmer?",
+     "Yes"
+    ],
+    [
+     "Do you have a satisfactory history of meeting credit obligations?",
+     "Yes"
+    ],
+    [
+     "Do you have a direct farm ownership loan?",
+     "Yes"
+    ],
+    [
+     "Are you a citizen?",
+     "No"
+    ],
+    [
+     "Are you a non-citizen national or legal resident alien of the United States",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you a family farmer?",
+     "Yes"
+    ],
+    [
+     "Do you have a satisfactory history of meeting credit obligations?",
+     "Yes"
+    ],
+    [
+     "Do you have a direct farm ownership loan?",
+     "Yes"
+    ],
+    [
+     "Are you a citizen?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you a family farmer?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you a family farmer?",
+     "Yes"
+    ],
+    [
+     "Do you have a satisfactory history of meeting credit obligations?",
+     "Yes"
+    ],
+    [
+     "Do you have a direct farm ownership loan?",
+     "Yes"
+    ],
+    [
+     "Are you a citizen?",
+     "No"
+    ],
+    [
+     "Are you a non-citizen national or legal resident alien of the United States",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "0cf7287d9eaa8a88038d10d068e13b78cfecf0d5": [
+  {
+   "facts": [
+    [
+     "Are you aged under 19?",
+     "No"
+    ],
+    [
+     "Are youaged 19 or over and in the first year of their apprenticeship",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you aged under 19?",
+     "No"
+    ],
+    [
+     "Are youaged 19 or over and in the first year of their apprenticeship",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you aged under 19?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "e7e47ea8e2330ce7ed13e3bd2f082cf955e4e7a7": [
+  {
+   "facts": [
+    [
+     "Are you an eligible veteran?",
+     "No"
+    ],
+    [
+     "Are you a Current Reserve and National Guard members (after 6 years of creditable service)?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you an eligible veteran?",
+     "No"
+    ],
+    [
+     "Are you a Current Reserve and National Guard members (after 6 years of creditable service)?",
+     "No"
+    ],
+    [
+     "Are you the surviving spouse of an eligible veteran or servicemember?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you an eligible veteran?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you an eligible veteran?",
+     "No"
+    ],
+    [
+     "Are you a Current Reserve and National Guard members (after 6 years of creditable service)?",
+     "No"
+    ],
+    [
+     "Are you the surviving spouse of an eligible veteran or servicemember?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "7df5767df863752bcaa573688dd09133944100ca": [
+  {
+   "facts": [
+    [
+     "Do you claim Marriage Allowance?",
+     "No"
+    ],
+    [
+     "Were you or your partner were born before 6 April 1935?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Do you claim Marriage Allowance?",
+     "Yes"
+    ],
+    [
+     "Were you or your partner born before 6 April 1935?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you claim Marriage Allowance?",
+     "Yes"
+    ],
+    [
+     "Were you or your partner born before 6 April 1935?",
+     "Yes"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you claim Marriage Allowance?",
+     "No"
+    ],
+    [
+     "Were you or your partner were born before 6 April 1935?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "d40b71a1a616e9099b8c7c11a9ae3da877b8240e": [
+  {
+   "facts": [
+    [
+     "Are you using a bluetooth device while driving?",
+     "No"
+    ],
+    [
+     "Is it an emergency call to 911?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you using a bluetooth device while driving?",
+     "Yes"
+    ],
+    [
+     "Is it an emergency call?",
+     "No"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you using a bluetooth device while driving?",
+     "Yes"
+    ],
+    [
+     "Is it an emergency call?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you using a bluetooth device while driving?",
+     "No"
+    ],
+    [
+     "Is it an emergency call to 911?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "6e1a34c184b0bc6bdd033ad0780a5f6a66cbc633": [
+  {
+   "facts": [
+    [
+     "Do you have a medical condition that has prevented you from working or is expected to prevent you from working for at least 12 months or end in death?",
+     "Yes"
+    ],
+    [
+     "Have you worked long enough?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you have a medical condition that has prevented you from working or is expected to prevent you from working for at least 12 months or end in death?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you have a medical condition that has prevented you from working or is expected to prevent you from working for at least 12 months or end in death?",
+     "Yes"
+    ],
+    [
+     "Have you worked long enough?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "e61ae6e3d9eeb217d1a14a23296dcb45f1c99222": [
+  {
+   "facts": [
+    [
+     "Are you the spouse of a U.S. citizen?",
+     "No"
+    ],
+    [
+     "Are you the parent of a U.S. citizen who is at least 21 years old?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you the spouse of a U.S. citizen?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you the spouse of a U.S. citizen?",
+     "No"
+    ],
+    [
+     "Are you the parent of a U.S. citizen who is at least 21 years old?",
+     "No"
+    ],
+    [
+     "Are you an unmarried child under the age of 21 of a U.S. citizen?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you the spouse of a U.S. citizen?",
+     "No"
+    ],
+    [
+     "Are you the parent of a U.S. citizen who is at least 21 years old?",
+     "No"
+    ],
+    [
+     "Are you an unmarried child under the age of 21 of a U.S. citizen?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "73f3c09505d0fccc97a74a68b007e957139a5d45": [
+  {
+   "facts": [
+    [
+     "Are you usually self-employed in the UK?",
+     "No"
+    ],
+    [
+     "Are you working abroad temporarily (for up to 2 years)?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you usually self-employed in the UK?",
+     "No"
+    ],
+    [
+     "Are you working abroad temporarily (for up to 2 years)?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you usually self-employed in the UK?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "4c4ef3025b7a7f1faf1f5d6c0df40b1972cce03f": [
+  {
+   "facts": [
+    [
+     "Are you a farmer?",
+     "Yes"
+    ],
+    [
+     "Do you meet the qualifications for a loan guarantee from a commercial lender?",
+     "No"
+    ],
+    [
+     "Do you need a direct loan?",
+     "No"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you a farmer?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you a farmer?",
+     "Yes"
+    ],
+    [
+     "Do you meet the qualifications for a loan guarantee from a commercial lender?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you a farmer?",
+     "Yes"
+    ],
+    [
+     "Do you meet the qualifications for a loan guarantee from a commercial lender?",
+     "No"
+    ],
+    [
+     "Do you need a direct loan?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "3d1d4fcbcf2bd8109cdbfba02be5af173d1618e5": [
+  {
+   "facts": [
+    [
+     "Did you serve as an Afghan or Iraqi translator for the U.S. government?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Did you serve as an Afghan or Iraqi translator for the U.S. government?",
+     "No"
+    ],
+    [
+     "Were employed by or for the U.S. government in Iraq on or after March 20, 2003, for at least one year?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Did you serve as an Afghan or Iraqi translator for the U.S. government?",
+     "No"
+    ],
+    [
+     "Were employed by or for the U.S. government in Iraq on or after March 20, 2003, for at least one year?",
+     "No"
+    ],
+    [
+     "Were you an Afghan employed by the International Security Assistance Force (ISAF)?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Did you serve as an Afghan or Iraqi translator for the U.S. government?",
+     "No"
+    ],
+    [
+     "Were employed by or for the U.S. government in Iraq on or after March 20, 2003, for at least one year?",
+     "No"
+    ],
+    [
+     "Were you an Afghan employed by the International Security Assistance Force (ISAF)?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "d3e0e01354295bca50c59e1b6f7bf6dc093fe6ba": [
+  {
+   "facts": [
+    [
+     "do you have a license?",
+     "No"
+    ],
+    [
+     "do you have 2 of the other 3?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "do you have a license?",
+     "No"
+    ],
+    [
+     "do you have 2 of the other 3?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "do you have a license?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "3bd16db3b618a4b29fec60ebf8961131e9bf83bc": [
+  {
+   "facts": [
+    [
+     "Are you a U.S citizen fiance(e)?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you a U.S citizen fiance(e)?",
+     "No"
+    ],
+    [
+     "Are you a child of a fiance(e) U.S citizen?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you a U.S citizen fiance(e)?",
+     "No"
+    ],
+    [
+     "Are you a child of a fiance(e) U.S citizen?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "117ef3536eb23aabd03f420e058430f18781b361": [
+  {
+   "facts": [
+    [
+     "Were you stationed in the United States as a foreign diplomat or high ranking official?",
+     "Yes"
+    ],
+    [
+     "Are you able to return home?",
+     "No"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Were you stationed in the United States as a foreign diplomat or high ranking official?",
+     "Yes"
+    ],
+    [
+     "Are you able to return home?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Were you stationed in the United States as a foreign diplomat or high ranking official?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "e675e6273690fd2be00b04074feb65bd1b9be3cf": [
+  {
+   "facts": [
+    [
+     "Are you single and under 35?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you single and under 35?",
+     "Yes"
+    ],
+    [
+     "Are you living in a bed sit accomodation?",
+     "No"
+    ],
+    [
+     "Do you live in a single room in shared accomodation?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you single and under 35?",
+     "Yes"
+    ],
+    [
+     "Are you living in a bed sit accomodation?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you single and under 35?",
+     "Yes"
+    ],
+    [
+     "Are you living in a bed sit accomodation?",
+     "No"
+    ],
+    [
+     "Do you live in a single room in shared accomodation?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "7d01ebc13a82404a97147b31e8f435cf86a40a2d": [
+  {
+   "facts": [
+    [
+     "Is this country Spain?",
+     "No"
+    ],
+    [
+     "Is this country Sweden?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Is this country Spain?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Is this country Spain?",
+     "No"
+    ],
+    [
+     "Is this country Sweden?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "7231f332f094125962d475e0f31a2d63fb032edc": [
+  {
+   "facts": [
+    [
+     "Are you over 21 years old?",
+     "Yes"
+    ],
+    [
+     "Do you own your property or have the owner's permission to grow the marijuana?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you over 21 years old?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you over 21 years old?",
+     "Yes"
+    ],
+    [
+     "Do you own your property or have the owner's permission to grow the marijuana?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "4a82abeca4b39fb6ada731389bf76480493b98a7": [
+  {
+   "facts": [
+    [
+     "Do you live outside the UK?",
+     "Yes"
+    ],
+    [
+     "Are you a crown servant posted overseas?",
+     "No"
+    ],
+    [
+     "Do you live abroad with your child and get UK benefits or the State Pension.",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Do you live outside the UK?",
+     "Yes"
+    ],
+    [
+     "Are you a crown servant posted overseas?",
+     "No"
+    ],
+    [
+     "Do you live abroad with your child and get UK benefits or the State Pension.",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Do you live outside the UK?",
+     "Yes"
+    ],
+    [
+     "Are you a crown servant posted overseas?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Do you live outside the UK?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "a5a1987df8d343b2b026765f5da50326499f45f4": [
+  {
+   "facts": [
+    [
+     "Are you from a country without a double-taxation agreement for students?",
+     "No"
+    ],
+    [
+     "Do you have other income that you don’t bring to the UK?",
+     "No"
+    ],
+    [
+     "Do you bring income to the UK and spend it on things other than living costs and course fees?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you from a country without a double-taxation agreement for students?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you from a country without a double-taxation agreement for students?",
+     "No"
+    ],
+    [
+     "Do you have other income that you don’t bring to the UK?",
+     "No"
+    ],
+    [
+     "Do you bring income to the UK and spend it on things other than living costs and course fees?",
+     "No"
+    ],
+    [
+     "Do you plan to stay in the UK as your permanent home (‘domicile’)?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you from a country without a double-taxation agreement for students?",
+     "No"
+    ],
+    [
+     "Do you have other income that you don’t bring to the UK?",
+     "No"
+    ],
+    [
+     "Do you bring income to the UK and spend it on things other than living costs and course fees?",
+     "No"
+    ],
+    [
+     "Do you plan to stay in the UK as your permanent home (‘domicile’)?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you from a country without a double-taxation agreement for students?",
+     "No"
+    ],
+    [
+     "Do you have other income that you don’t bring to the UK?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "f942e5c481ed293de83523f82c35cdb60d7b1c64": [
+  {
+   "facts": [
+    [
+     "Is it  within 30 days of getting your dispute decision letter?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Is it  within 30 days of getting your dispute decision letter?",
+     "No"
+    ],
+    [
+     "Were there exceptional circumstances?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Is it  within 30 days of getting your dispute decision letter?",
+     "No"
+    ],
+    [
+     "Were there exceptional circumstances?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "d90548b369b253425a0463da3533a80885d1fb17": [
+  {
+   "facts": [
+    [
+     "Are you the baby's father?",
+     "No"
+    ],
+    [
+     "Are you the husband or partner of the mother (or adopter)?",
+     "No"
+    ],
+    [
+     "Are you the child's adopter?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you the baby's father?",
+     "No"
+    ],
+    [
+     "Are you the husband or partner of the mother (or adopter)?",
+     "No"
+    ],
+    [
+     "Are you the child's adopter?",
+     "No"
+    ],
+    [
+     "Are you the the intended parent (if you’re having a baby through a surrogacy arrangement)",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you the baby's father?",
+     "No"
+    ],
+    [
+     "Are you the husband or partner of the mother (or adopter)?",
+     "No"
+    ],
+    [
+     "Are you the child's adopter?",
+     "No"
+    ],
+    [
+     "Are you the the intended parent (if you’re having a baby through a surrogacy arrangement)",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you the baby's father?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Are you the baby's father?",
+     "No"
+    ],
+    [
+     "Are you the husband or partner of the mother (or adopter)?",
+     "Yes"
+    ],
+    [
+     "Are you taking time off to look after the child?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Are you the baby's father?",
+     "No"
+    ],
+    [
+     "Are you the husband or partner of the mother (or adopter)?",
+     "Yes"
+    ],
+    [
+     "Are you taking time off to look after the child?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  }
+ ],
+ "2884b38c52fb3b538569756bbac7269963aa638d": [
+  {
+   "facts": [
+    [
+     "have you worked for your employer continuously for at least 26 weeks by the end of the 15th week before the expected week of childbirth (known as the ‘qualifying week’)?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "have you worked for your employer continuously for at least 26 weeks by the end of the 15th week before the expected week of childbirth (known as the ‘qualifying week’)?",
+     "Yes"
+    ],
+    [
+     "Have you been employed by your employer up to the date of birth?",
+     "Yes"
+    ],
+    [
+     "Did you earn at least £113 a week (before tax)?",
+     "Yes"
+    ],
+    [
+     "Did you give the correct notice?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "have you worked for your employer continuously for at least 26 weeks by the end of the 15th week before the expected week of childbirth (known as the ‘qualifying week’)?",
+     "Yes"
+    ],
+    [
+     "Have you been employed by your employer up to the date of birth?",
+     "Yes"
+    ],
+    [
+     "Did you earn at least £113 a week (before tax)?",
+     "Yes"
+    ],
+    [
+     "Did you give the correct notice?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "have you worked for your employer continuously for at least 26 weeks by the end of the 15th week before the expected week of childbirth (known as the ‘qualifying week’)?",
+     "Yes"
+    ],
+    [
+     "Have you been employed by your employer up to the date of birth?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "have you worked for your employer continuously for at least 26 weeks by the end of the 15th week before the expected week of childbirth (known as the ‘qualifying week’)?",
+     "Yes"
+    ],
+    [
+     "Have you been employed by your employer up to the date of birth?",
+     "Yes"
+    ],
+    [
+     "Did you earn at least £113 a week (before tax)?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ],
+ "ae115361e50087714ca782052f02370e21b90227": [
+  {
+   "facts": [
+    [
+     "Is it less than  2 1/2 ounces?",
+     "Yes"
+    ],
+    [
+     "Is it less than 5 grams of marijuana concentrate?",
+     "Yes"
+    ]
+   ],
+   "yes": true
+  },
+  {
+   "facts": [
+    [
+     "Is it less than  2 1/2 ounces?",
+     "Yes"
+    ],
+    [
+     "Is it less than 5 grams of marijuana concentrate?",
+     "No"
+    ]
+   ],
+   "yes": false
+  },
+  {
+   "facts": [
+    [
+     "Is it less than  2 1/2 ounces?",
+     "No"
+    ]
+   ],
+   "yes": false
+  }
+ ]
+}
